@@ -1,1 +1,0 @@
-Author & Developer, Tommo J. Armytage

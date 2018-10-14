@@ -1,1 +1,1 @@
-Arthur & Developer, Tommo J. Armytage
+Author & Developer, Tommo J. Armytage

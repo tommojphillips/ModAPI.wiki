@@ -10,8 +10,8 @@ public static class ModClient
 ### Properties
 Name         | Description
 ------------ | ----------------
-version | Represents the version of the api.
-assembleAudio | Represents the assemble audio source.
+[version](https://github.com/tommojphillips/ModAPI/wiki/ModApi.ModClient.version-Property) | Represents the version of the api.
+[assembleAudio](https://github.com/tommojphillips/ModAPI/wiki/ModApi.ModClient.assembleAudio-Property) | Represents the assemble audio source.
 disassembleAudio | Represents the disassemble audio source.
 guiAssemble | Represents whether the gui assemble icon is shown or not. (Tick Symbol)
 guiUse | Represents whether or not the gui use icon is shown. (Hand Symbol)

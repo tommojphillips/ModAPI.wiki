@@ -75,9 +75,9 @@
 >    GameObject truckEngineGo = bundle.LoadAsset("truckengine.prefab") as GameObject;
 >    // Get an instance of the parent for the part; The object that the part 'installs' to. (in this case, the satsuma)
 >    GameObject parent = GameObject.Find("SATSUMA(557kg, 248)");
->    // Create a trigger for the part. _**NOTE ModAPI expects the part to have a collider and rigidbody attached before passing to the derived class.**_
+>    // Create a trigger for the part. 
 >    Trigger trigger = new Trigger("TruckEngineTrigger", parent, new Vector3(0.0f, 1.3f, -0.3f), Quaternion.Euler(0, 0, 0), new Vector3(1f, 1f, 1f), false);
->    // Create the truck engine part: 
+>    // Create the truck engine part: expects the part to have a collider and rigidbody
 >    TruckEnginePart truckEnginePart = new TruckEnginePart(null, trigger, new Vector3(0.0f, 0.63f, 1.5f), new Quaternion(0, 90, 90, 0), truckEngineGo, parent);
 >}
 >```

@@ -65,7 +65,7 @@
 >}
 >```
 ***
->* After creating a new class that derives from `ModApi.Attachable.Part` and implementing abstract class, head over to your `Mod` and 'OnLoad' you should load the asset and create a new instance of the new class you created, "TruckEngine"
+>* After creating a new class that derives from `ModApi.Attachable.Part` and implementing abstract class, head over to your `Mod` and 'OnLoad' you should load the asset and create a new instance of the new class you created, "TruckEngine" _**NOTE ModAPI expects the part to have a collider and rigidbody attached before passing to the derived class.**_
 >```csharp
 >public override void OnLoad()
 >{

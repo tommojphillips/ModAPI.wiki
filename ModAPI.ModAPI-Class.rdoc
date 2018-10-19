@@ -1,7 +1,0 @@
-Represents useful properties for interacting with My Summer Car and PlayMaker.
-
-# Properties
-
-<html>
-<h3>TtT</h3>
-</html>

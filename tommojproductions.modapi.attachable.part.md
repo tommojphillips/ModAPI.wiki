@@ -1,3 +1,7 @@
+[`< Back`](./)
+
+---
+
 # Part
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -8,8 +12,8 @@ Represents an installable and boltable part.
 public class Part : UnityEngine.MonoBehaviour, IHasBolts
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Part](./tommojproductions.modapi.attachable.part.md)<br>
-Implements [IHasBolts](./tommojproductions.modapi.attachable.ihasbolts.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Part](./tommojproductions.modapi.attachable.part)<br>
+Implements [IHasBolts](./tommojproductions.modapi.attachable.ihasbolts)
 
 ## Properties
 
@@ -23,7 +27,7 @@ public PartSaveInfo defaultSaveInfo { get; set; }
 
 #### Property Value
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
 
 ### **partSettings**
 
@@ -35,7 +39,7 @@ public PartSettings partSettings { get; }
 
 #### Property Value
 
-[PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+[PartSettings](./tommojproductions.modapi.attachable.partsettings)<br>
 
 ### **partID**
 
@@ -147,7 +151,7 @@ public float tightnessStep { get; }
 
 ### **maxTightnessTotal**
 
-Represents max tightness of all bolts.(8 * [Part.bolts](./tommojproductions.modapi.attachable.part.md#bolts).Length). if any present on part. ([Part.hasBolts](./tommojproductions.modapi.attachable.part.md#hasbolts))
+Represents max tightness of all bolts.(8 * [Part.bolts](./tommojproductions.modapi.attachable.part#bolts).Length). if any present on part. ([Part.hasBolts](./tommojproductions.modapi.attachable.part#hasbolts))
 
 ```csharp
 public float maxTightnessTotal { get; }
@@ -159,7 +163,7 @@ public float maxTightnessTotal { get; }
 
 ### **tightnessTotal**
 
-Represents tightness of all bolts ([BoltSaveInfo.boltTightness](./tommojproductions.modapi.attachable.boltsaveinfo.md#bolttightness) * [Part.bolts](./tommojproductions.modapi.attachable.part.md#bolts).Length). if any present on part. ([Part.hasBolts](./tommojproductions.modapi.attachable.part.md#hasbolts))
+Represents tightness of all bolts ([BoltSaveInfo.boltTightness](./tommojproductions.modapi.attachable.boltsaveinfo#bolttightness) * [Part.bolts](./tommojproductions.modapi.attachable.part#bolts).Length). if any present on part. ([Part.hasBolts](./tommojproductions.modapi.attachable.part#hasbolts))
 
 ```csharp
 public float tightnessTotal { get; }
@@ -191,7 +195,7 @@ public Bolt[] bolts { get; }
 
 #### Property Value
 
-[Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+[Bolt[]](./tommojproductions.modapi.attachable.bolt)<br>
 
 ### **boltParent**
 
@@ -207,7 +211,7 @@ GameObject<br>
 
 ### **triggerData**
 
-Represents the Parts Trigger type. The part will be installable to any Trigger with the same trigger type. ([TriggerData](./tommojproductions.modapi.attachable.triggerdata.md))
+Represents the Parts Trigger type. The part will be installable to any Trigger with the same trigger type. ([TriggerData](./tommojproductions.modapi.attachable.triggerdata))
 
 ```csharp
 public TriggerData triggerData { get; }
@@ -215,11 +219,11 @@ public TriggerData triggerData { get; }
 
 #### Property Value
 
-[TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)<br>
+[TriggerData](./tommojproductions.modapi.attachable.triggerdata)<br>
 
 ### **joint**
 
-Represents the fixed joint when using [AssembleType.joint](./tommojproductions.modapi.attachable.assembletype.md#joint) and installed.
+Represents the fixed joint when using [AssembleType.joint](./tommojproductions.modapi.attachable.assembletype#joint) and installed.
 
 ```csharp
 public FixedJoint joint { get; }
@@ -251,7 +255,7 @@ public Trigger installPoint { get; }
 
 #### Property Value
 
-[Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+[Trigger](./tommojproductions.modapi.attachable.trigger)<br>
 
 ### **transform**
 
@@ -389,7 +393,7 @@ public IEnumerator partInTrigger(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger)<br>
 The trigger callback that invoked this call.
 
 #### Returns
@@ -406,16 +410,16 @@ public void initPart(PartSaveInfo saveInfo, TriggerData triggerData, PartSetting
 
 #### Parameters
 
-`saveInfo` [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+`saveInfo` [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
 The save info to load this part with.
 
-`triggerData` [TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)<br>
+`triggerData` [TriggerData](./tommojproductions.modapi.attachable.triggerdata)<br>
 The Trigger Data. This Part can be installed to triggers that have the same Trigger Data.
 
-`partSettingsRef` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+`partSettingsRef` [PartSettings](./tommojproductions.modapi.attachable.partsettings)<br>
 The part settings to load this part with.
 
-`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt)<br>
 The bolts for this part
 
 ### **initPart(TriggerData, PartSettings, Bolt[])**
@@ -428,13 +432,13 @@ public void initPart(TriggerData triggerData, PartSettings partSettingsRef, Bolt
 
 #### Parameters
 
-`triggerData` [TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)<br>
+`triggerData` [TriggerData](./tommojproductions.modapi.attachable.triggerdata)<br>
 The Trigger Data. This Part can be installed to triggers that have the same Trigger Data.
 
-`partSettingsRef` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+`partSettingsRef` [PartSettings](./tommojproductions.modapi.attachable.partsettings)<br>
 The part settings to load this part with.
 
-`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt)<br>
 The bolts for this part
 
 ### **initPart(PartInitData)**
@@ -447,7 +451,7 @@ public void initPart(PartInitData data)
 
 #### Parameters
 
-`data` [PartInitData](./tommojproductions.modapi.attachable.partinitdata.md)<br>
+`data` [PartInitData](./tommojproductions.modapi.attachable.partinitdata)<br>
 The data to load this part with.
 
 ### **assemble(Trigger, Boolean)**
@@ -460,7 +464,7 @@ public void assemble(Trigger installPoint, bool playSound)
 
 #### Parameters
 
-`installPoint` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`installPoint` [Trigger](./tommojproductions.modapi.attachable.trigger)<br>
 The install point
 
 `playSound` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
@@ -492,7 +496,7 @@ public PartSaveInfo getSaveInfo(bool getBoltInfo)
 
 #### Returns
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
 
 ### **enableDisassembleLogic(Boolean)**
 
@@ -558,7 +562,7 @@ public bool doesSaveDataExist()
 
 ### **vaildiatePart(PartSettings)**
 
-Vaildates the part and reports to mod console. called at: [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./tommojproductions.modapi.attachable.part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt).
+Vaildates the part and reports to mod console. called at: [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./tommojproductions.modapi.attachable.part#initpartpartsaveinfo-triggerdata-partsettings-bolt).
 
 ```csharp
 protected void vaildiatePart(PartSettings partSettings)
@@ -566,11 +570,11 @@ protected void vaildiatePart(PartSettings partSettings)
 
 #### Parameters
 
-`partSettings` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+`partSettings` [PartSettings](./tommojproductions.modapi.attachable.partsettings)<br>
 
 ### **updateTotalBoltTightness()**
 
-Updates  from current state of . see: [BoltSaveInfo.boltTightness](./tommojproductions.modapi.attachable.boltsaveinfo.md#bolttightness) and [BoltSaveInfo.addNutTightness](./tommojproductions.modapi.attachable.boltsaveinfo.md#addnuttightness)
+Updates  from current state of . see: [BoltSaveInfo.boltTightness](./tommojproductions.modapi.attachable.boltsaveinfo#bolttightness) and [BoltSaveInfo.addNutTightness](./tommojproductions.modapi.attachable.boltsaveinfo#addnuttightness)
 
 ```csharp
 protected internal void updateTotalBoltTightness()
@@ -594,9 +598,9 @@ protected internal void updateJointBreakForce()
 
 ### **boltTightnessCheck()**
 
-checks all bolts for their [Bolt.tightness](./tommojproductions.modapi.attachable.bolt.md#tightness).
- invokes, [Part.enableDisassembleLogic(Boolean)](./tommojproductions.modapi.attachable.part.md#enabledisassemblelogicboolean) and
- invokes [Part.onPartBolted](./tommojproductions.modapi.attachable.part.md#onpartbolted), [Part.onPartUnBolted](./tommojproductions.modapi.attachable.part.md#onpartunbolted) events.
+checks all bolts for their [Bolt.tightness](./tommojproductions.modapi.attachable.bolt#tightness).
+ invokes, [Part.enableDisassembleLogic(Boolean)](./tommojproductions.modapi.attachable.part#enabledisassemblelogicboolean) and
+ invokes [Part.onPartBolted](./tommojproductions.modapi.attachable.part#onpartbolted), [Part.onPartUnBolted](./tommojproductions.modapi.attachable.part#onpartunbolted) events.
 
 ```csharp
 protected void boltTightnessCheck()
@@ -612,7 +616,7 @@ protected bool vaildiateBolts(Bolt[] boltRefs)
 
 #### Parameters
 
-`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt)<br>
 the bolt refs to vaildiate.
 
 #### Returns
@@ -630,7 +634,7 @@ protected bool colliderCheck(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger)<br>
 the trigger.
 
 #### Returns
@@ -639,7 +643,7 @@ the trigger.
 
 ### **holdingCheck(Trigger)**
 
-Represents the holding check for a [Part](./tommojproductions.modapi.attachable.part.md). Used for starting and checking trigger routine. [Part.partInTrigger(Trigger)](./tommojproductions.modapi.attachable.part.md#partintriggertrigger)
+Represents the holding check for a [Part](./tommojproductions.modapi.attachable.part). Used for starting and checking trigger routine. [Part.partInTrigger(Trigger)](./tommojproductions.modapi.attachable.part#partintriggertrigger)
 
 ```csharp
 protected bool holdingCheck(Trigger trigger)
@@ -647,7 +651,7 @@ protected bool holdingCheck(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger)<br>
 The trigger
 
 #### Returns
@@ -664,7 +668,7 @@ public void initBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt)<br>
 
 ### **onTriggerEnter(Trigger)**
 
@@ -676,7 +680,7 @@ protected internal void onTriggerEnter(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger)<br>
 the trigger callback that invoked this.
 
 ### **onTriggerExit(Trigger)**
@@ -689,7 +693,7 @@ protected internal void onTriggerExit(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger)<br>
 the trigger callback that invoked this.
 
 ### **boltOnScrew()**
@@ -732,7 +736,7 @@ internal static bool <disassemble>g__func|117_1(Bolt b)
 
 #### Parameters
 
-`b` [Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+`b` [Bolt](./tommojproductions.modapi.attachable.bolt)<br>
 
 #### Returns
 
@@ -843,3 +847,7 @@ Represents the on joint break event. occurs when this parts Joint breaks. invoke
 ```csharp
 public event Action<float> onJointBreak;
 ```
+
+---
+
+[`< Back`](./)

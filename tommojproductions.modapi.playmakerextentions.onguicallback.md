@@ -1,0 +1,212 @@
+[`< Back`](./)
+
+---
+
+# OnGuiCallback
+
+Namespace: TommoJProductions.ModApi.PlaymakerExtentions
+
+Represents the on gui fsm state action callback.
+
+```csharp
+public class OnGuiCallback : FsmStateActionCallback, HutongGames.PlayMaker.IFsmStateAction
+```
+
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback) → [OnGuiCallback](./tommojproductions.modapi.playmakerextentions.onguicallback)<br>
+Implements IFsmStateAction
+
+## Fields
+
+### **action**
+
+The current delegate.
+
+```csharp
+public Delegate action;
+```
+
+### **everyFrame**
+
+Represents if should loop this untill state is inactive.
+
+```csharp
+public bool everyFrame;
+```
+
+### **debugActionName**
+
+caches the action method name that is subbed to this action callback.
+
+```csharp
+public string debugActionName;
+```
+
+## Properties
+
+### **callbackType**
+
+Represents the callback type. ON GUI
+
+```csharp
+public CallbackType callbackType { get; }
+```
+
+#### Property Value
+
+[CallbackType](./tommojproductions.modapi.callbacktype)<br>
+
+### **Name**
+
+```csharp
+public string Name { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+### **Fsm**
+
+```csharp
+public Fsm Fsm { get; set; }
+```
+
+#### Property Value
+
+Fsm<br>
+
+### **Owner**
+
+```csharp
+public GameObject Owner { get; set; }
+```
+
+#### Property Value
+
+GameObject<br>
+
+### **State**
+
+```csharp
+public FsmState State { get; set; }
+```
+
+#### Property Value
+
+FsmState<br>
+
+### **Enabled**
+
+```csharp
+public bool Enabled { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+
+### **IsOpen**
+
+```csharp
+public bool IsOpen { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+
+### **Entered**
+
+```csharp
+public bool Entered { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+
+### **Finished**
+
+```csharp
+public bool Finished { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+
+### **Active**
+
+```csharp
+public bool Active { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+
+## Constructors
+
+### **OnGuiCallback(Action, Boolean)**
+
+constructor
+
+```csharp
+public OnGuiCallback(Action onGuiAction, bool everyFrame)
+```
+
+#### Parameters
+
+`onGuiAction` [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action)<br>
+the action to perfrom on gui.
+
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+should this on gui call be invoked every frame?
+
+### **OnGuiCallback(Func&lt;Boolean&gt;, Boolean)**
+
+constructor
+
+```csharp
+public OnGuiCallback(Func<bool> func, bool everyFrame)
+```
+
+#### Parameters
+
+`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.func-1)<br>
+the action to perfrom on gui. returns weather this state action is finished or not.
+
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+should this on gui call be invoked every frame?
+
+## Methods
+
+### **OnGUI()**
+
+GUI Method
+
+```csharp
+public void OnGUI()
+```
+
+## Events
+
+### **onInvokeAction**
+
+The action to invoke.
+
+```csharp
+public event Action onInvokeAction;
+```
+
+### **inInvokeAction**
+
+The func to invoke.
+
+```csharp
+public event Func<bool> inInvokeAction;
+```
+
+---
+
+[`< Back`](./)

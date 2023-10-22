@@ -1,0 +1,35 @@
+# ModApiLoader
+
+Namespace: TommoJProductions.ModApi
+
+```csharp
+public static class ModApiLoader
+```
+
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [ModApiLoader](./ModApiLoader)
+
+## Methods
+
+### **loadModApi()**
+
+```csharp
+internal static IEnumerator loadModApi()
+```
+
+#### Returns
+
+[IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
+
+### **injectModApi()**
+
+Loads modapi.
+
+```csharp
+internal static void injectModApi()
+```
+
+### **addDevMode()**
+
+```csharp
+internal static void addDevMode()
+```

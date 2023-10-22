@@ -1,0 +1,190 @@
+# OnUpdateCallback
+
+Namespace: TommoJProductions.ModApi.PlaymakerExtentions
+
+```csharp
+public class OnUpdateCallback : FsmStateActionCallback, HutongGames.PlayMaker.IFsmStateAction
+```
+
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → FsmStateAction → [FsmStateActionCallback](./FsmStateActionCallback) → [OnUpdateCallback](./OnUpdateCallback)<br>
+Implements IFsmStateAction
+
+## Fields
+
+### **action**
+
+```csharp
+public Delegate action;
+```
+
+### **everyFrame**
+
+```csharp
+public bool everyFrame;
+```
+
+### **debugActionName**
+
+```csharp
+public string debugActionName;
+```
+
+## Properties
+
+### **callbackType**
+
+```csharp
+public CallbackType callbackType { get; }
+```
+
+#### Property Value
+
+[CallbackType](./CallbackType)<br>
+
+### **Name**
+
+```csharp
+public string Name { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+### **Fsm**
+
+```csharp
+public Fsm Fsm { get; set; }
+```
+
+#### Property Value
+
+Fsm<br>
+
+### **Owner**
+
+```csharp
+public GameObject Owner { get; set; }
+```
+
+#### Property Value
+
+GameObject<br>
+
+### **State**
+
+```csharp
+public FsmState State { get; set; }
+```
+
+#### Property Value
+
+FsmState<br>
+
+### **Enabled**
+
+```csharp
+public bool Enabled { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **IsOpen**
+
+```csharp
+public bool IsOpen { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **Entered**
+
+```csharp
+public bool Entered { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **Finished**
+
+```csharp
+public bool Finished { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **Active**
+
+```csharp
+public bool Active { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+## Constructors
+
+### **OnUpdateCallback(Action, Boolean)**
+
+constructor
+
+```csharp
+public OnUpdateCallback(Action onUpdateAction, bool everyFrame)
+```
+
+#### Parameters
+
+`onUpdateAction` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
+the action to perfrom on update.
+
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+should this on update call be invoked every frame?
+
+### **OnUpdateCallback(Func&lt;Boolean&gt;, Boolean)**
+
+constructor
+
+```csharp
+public OnUpdateCallback(Func<bool> func, bool everyFrame)
+```
+
+#### Parameters
+
+`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
+the action to perfrom on update. return weather this state action is finished or not.
+
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+should this on update call be invoked every frame?
+
+## Methods
+
+### **OnUpdate()**
+
+update method.
+
+```csharp
+public void OnUpdate()
+```
+
+## Events
+
+### **onInvokeAction**
+
+```csharp
+public event Action onInvokeAction;
+```
+
+### **inInvokeAction**
+
+```csharp
+public event Func<bool> inInvokeAction;
+```

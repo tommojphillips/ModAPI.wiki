@@ -1,0 +1,190 @@
+# OnGuiCallback
+
+Namespace: TommoJProductions.ModApi.PlaymakerExtentions
+
+```csharp
+public class OnGuiCallback : FsmStateActionCallback, HutongGames.PlayMaker.IFsmStateAction
+```
+
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → FsmStateAction → [FsmStateActionCallback](./FsmStateActionCallback) → [OnGuiCallback](./OnGuiCallback)<br>
+Implements IFsmStateAction
+
+## Fields
+
+### **action**
+
+```csharp
+public Delegate action;
+```
+
+### **everyFrame**
+
+```csharp
+public bool everyFrame;
+```
+
+### **debugActionName**
+
+```csharp
+public string debugActionName;
+```
+
+## Properties
+
+### **callbackType**
+
+```csharp
+public CallbackType callbackType { get; }
+```
+
+#### Property Value
+
+[CallbackType](./CallbackType)<br>
+
+### **Name**
+
+```csharp
+public string Name { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+### **Fsm**
+
+```csharp
+public Fsm Fsm { get; set; }
+```
+
+#### Property Value
+
+Fsm<br>
+
+### **Owner**
+
+```csharp
+public GameObject Owner { get; set; }
+```
+
+#### Property Value
+
+GameObject<br>
+
+### **State**
+
+```csharp
+public FsmState State { get; set; }
+```
+
+#### Property Value
+
+FsmState<br>
+
+### **Enabled**
+
+```csharp
+public bool Enabled { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **IsOpen**
+
+```csharp
+public bool IsOpen { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **Entered**
+
+```csharp
+public bool Entered { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **Finished**
+
+```csharp
+public bool Finished { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **Active**
+
+```csharp
+public bool Active { get; set; }
+```
+
+#### Property Value
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+## Constructors
+
+### **OnGuiCallback(Action, Boolean)**
+
+constructor
+
+```csharp
+public OnGuiCallback(Action onGuiAction, bool everyFrame)
+```
+
+#### Parameters
+
+`onGuiAction` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
+the action to perfrom on gui.
+
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+should this on gui call be invoked every frame?
+
+### **OnGuiCallback(Func&lt;Boolean&gt;, Boolean)**
+
+constructor
+
+```csharp
+public OnGuiCallback(Func<bool> func, bool everyFrame)
+```
+
+#### Parameters
+
+`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
+the action to perfrom on gui. returns weather this state action is finished or not.
+
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+should this on gui call be invoked every frame?
+
+## Methods
+
+### **OnGUI()**
+
+GUI Method
+
+```csharp
+public void OnGUI()
+```
+
+## Events
+
+### **onInvokeAction**
+
+```csharp
+public event Action onInvokeAction;
+```
+
+### **inInvokeAction**
+
+```csharp
+public event Func<bool> inInvokeAction;
+```

@@ -1,0 +1,398 @@
+# SaveManager
+
+Namespace: TommoJProductions.ModApi
+
+```csharp
+public static class SaveManager
+```
+
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [SaveManager](./SaveManager)
+
+## Fields
+
+### **positionTag**
+
+```csharp
+public static string positionTag;
+```
+
+### **rotationTag**
+
+```csharp
+public static string rotationTag;
+```
+
+### **installedTag**
+
+```csharp
+public static string installedTag;
+```
+
+### **installPointIDTag**
+
+```csharp
+public static string installPointIDTag;
+```
+
+### **boltTag**
+
+```csharp
+public static string boltTag;
+```
+
+### **noneTag**
+
+```csharp
+public static string noneTag;
+```
+
+### **saveFile**
+
+```csharp
+public static string saveFile;
+```
+
+## Properties
+
+### **identifier**
+
+```csharp
+public static string identifier { get; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+## Methods
+
+### **loadValue&lt;T&gt;(Part, String)**
+
+Loads a value using the s PartID combined with the . Creates an ES2Reader
+
+```csharp
+public static T loadValue<T>(Part part, string id)
+```
+
+#### Type Parameters
+
+`T`<br>
+The save type to load.
+
+#### Parameters
+
+`part` [Part](./Part)<br>
+The part to use its PartID.
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+The id of the value to load
+
+#### Returns
+
+T<br>
+If value id is found returns the loaded value otherwise returns null.
+
+### **loadValue&lt;T&gt;(Part, String, ES2Reader)**
+
+```csharp
+public static T loadValue<T>(Part part, string id, ES2Reader reader)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`part` [Part](./Part)<br>
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+`reader` ES2Reader<br>
+
+#### Returns
+
+T<br>
+
+### **saveValue&lt;T&gt;(Part, String, T)**
+
+Saves a value using the s PartID combined with the . creates a writer.
+
+```csharp
+public static void saveValue<T>(Part part, string id, T value)
+```
+
+#### Type Parameters
+
+`T`<br>
+The save type to Save.
+
+#### Parameters
+
+`part` [Part](./Part)<br>
+The part to use its PartID.
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+The id of the value to save
+
+`value` T<br>
+The value to save.
+
+### **saveValue&lt;T&gt;(Part, String, T, ES2Writer)**
+
+```csharp
+public static void saveValue<T>(Part part, string id, T value, ES2Writer writer)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`part` [Part](./Part)<br>
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+`value` T<br>
+
+`writer` ES2Writer<br>
+
+### **saveValue&lt;T&gt;(String, T, ES2Writer)**
+
+```csharp
+public static void saveValue<T>(string id, T value, ES2Writer writer)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+`value` T<br>
+
+`writer` ES2Writer<br>
+
+### **saveValue&lt;T&gt;(String, T)**
+
+Saves a value. Creates an ES2Writer
+
+```csharp
+public static void saveValue<T>(string id, T value)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+The Identifier to save as
+
+`value` T<br>
+the value to save.
+
+### **loadValue&lt;T&gt;(String)**
+
+loads a value. Creates an ES2Reader
+
+```csharp
+public static T loadValue<T>(string id)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+The Identifier to save as
+
+#### Returns
+
+T<br>
+
+### **loadValue&lt;T&gt;(String, ES2Reader)**
+
+```csharp
+public static T loadValue<T>(string id, ES2Reader reader)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+`reader` ES2Reader<br>
+
+#### Returns
+
+T<br>
+
+### **loadValue&lt;T&gt;(String, T&, ES2Reader)**
+
+```csharp
+public static bool loadValue<T>(string id, T& value, ES2Reader reader)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+`value` T&<br>
+
+`reader` ES2Reader<br>
+
+#### Returns
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **exists(String)**
+
+if the identifier exists in the es2 modapi save file.
+
+```csharp
+public static bool exists(string id)
+```
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+#### Returns
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
+
+### **loadPart(String)**
+
+Loads Part save info. if does not exist. returns .
+
+```csharp
+public static PartSaveInfo loadPart(string id)
+```
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+The identifier of the part save info to get.
+
+#### Returns
+
+[PartSaveInfo](./PartSaveInfo)<br>
+found part save info or .
+
+### **readOrDefault&lt;T&gt;(String, ES2Reader)**
+
+```csharp
+public static T readOrDefault<T>(string id, ES2Reader reader)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+`reader` ES2Reader<br>
+
+#### Returns
+
+T<br>
+
+### **savePart(Part, ES2Writer)**
+
+```csharp
+internal static void savePart(Part part, ES2Writer writer)
+```
+
+#### Parameters
+
+`part` [Part](./Part)<br>
+
+`writer` ES2Writer<br>
+
+### **saveTrigger(Trigger, ES2Writer)**
+
+```csharp
+internal static void saveTrigger(Trigger trigger, ES2Writer writer)
+```
+
+#### Parameters
+
+`trigger` [Trigger](./Trigger)<br>
+
+`writer` ES2Writer<br>
+
+### **loadBolts(String)**
+
+Loads bolts from es2 using the Tag . Creates an ES2Reader.
+
+```csharp
+internal static Int32[] loadBolts(string id)
+```
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+The id of the bolts to load.
+
+#### Returns
+
+[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
+If found returns loaded bolts, Otherwise returns .
+
+### **loadBolts(String, ES2Reader)**
+
+```csharp
+internal static Int32[] loadBolts(string id, ES2Reader reader)
+```
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+`reader` ES2Reader<br>
+
+#### Returns
+
+[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
+
+### **saveBolts(String, Int32[])**
+
+```csharp
+internal static void saveBolts(string id, Int32[] boltTightness)
+```
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+`boltTightness` [Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
+
+### **saveBolts(String, Int32[], ES2Writer)**
+
+```csharp
+internal static void saveBolts(string id, Int32[] boltTightness, ES2Writer writer)
+```
+
+#### Parameters
+
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
+`boltTightness` [Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
+
+`writer` ES2Writer<br>

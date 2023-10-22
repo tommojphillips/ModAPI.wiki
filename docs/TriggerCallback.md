@@ -151,7 +151,7 @@ internal void setPart(Part part)
 checks all parts that have this trigger to see if  is a [Part](./Part) and that it can be installed to this trigger.
 
 ```csharp
-protected bool triggerCheck(Collider col, Part& part)
+protected virtual bool triggerCheck(Collider col, Part& part)
 ```
 
 #### Parameters
@@ -171,7 +171,7 @@ the [Part](./Part) that was in the trigger, null if  wasn't a [Part](./Part) or 
 Occurs when a collider exits this trigger.
 
 ```csharp
-protected void OnTriggerExit(Collider collider)
+protected virtual void OnTriggerExit(Collider collider)
 ```
 
 #### Parameters
@@ -184,7 +184,7 @@ the collider that invoked this
 Occurs when a collider enters this trigger.
 
 ```csharp
-protected void OnTriggerEnter(Collider collider)
+protected virtual void OnTriggerEnter(Collider collider)
 ```
 
 #### Parameters

@@ -108,7 +108,7 @@ GameObject<br>
 Represents all for the trigger.
 
 ```csharp
-public Bolt[] bolts { get; }
+public virtual Bolt[] bolts { get; }
 ```
 
 #### Property Value
@@ -120,7 +120,7 @@ public Bolt[] bolts { get; }
 Represents if this trigger has any bolts!
 
 ```csharp
-public bool hasBolts { get; }
+public virtual bool hasBolts { get; }
 ```
 
 #### Property Value
@@ -261,7 +261,7 @@ Trigger settings.
 Gets trigger save info
 
 ```csharp
-public TriggerSaveInfo getSaveInfo()
+public virtual TriggerSaveInfo getSaveInfo()
 ```
 
 #### Returns
@@ -299,7 +299,7 @@ Set enabled or not
 initializes bolts.
 
 ```csharp
-public void initBolts(Bolt[] bolts)
+public virtual void initBolts(Bolt[] bolts)
 ```
 
 #### Parameters

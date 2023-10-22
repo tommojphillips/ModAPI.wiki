@@ -29,7 +29,7 @@ public bool ignoreInput;
 The base bolt settings for this bolt
 
 ```csharp
-public BoltSettings settings { get; }
+public virtual BoltSettings settings { get; }
 ```
 
 #### Property Value
@@ -54,7 +54,7 @@ The bolt waiting value. when true, the bolt has been tightened/loosened and is w
  update the model transform, play the bolt audio, invoke events bolt tighten/loosen events.
 
 ```csharp
-public bool wait { get; set; }
+public virtual bool wait { get; set; }
 ```
 
 #### Property Value
@@ -66,7 +66,7 @@ public bool wait { get; set; }
 The last scroll input.
 
 ```csharp
-public int scrollInput { get; set; }
+public virtual int scrollInput { get; set; }
 ```
 
 #### Property Value
@@ -78,7 +78,7 @@ public int scrollInput { get; set; }
 The bolts tightness (0 - 8)
 
 ```csharp
-public int tightness { get; set; }
+public virtual int tightness { get; set; }
 ```
 
 #### Property Value
@@ -90,7 +90,7 @@ public int tightness { get; set; }
 Returns true if this bolt is tight.
 
 ```csharp
-public bool isTight { get; }
+public virtual bool isTight { get; }
 ```
 
 #### Property Value
@@ -102,7 +102,7 @@ public bool isTight { get; }
 Returns true if this bolt is loose.
 
 ```csharp
-public bool isLoose { get; }
+public virtual bool isLoose { get; }
 ```
 
 #### Property Value
@@ -114,7 +114,7 @@ public bool isLoose { get; }
 The start position of the bolt.
 
 ```csharp
-public Vector3 startPosition { get; set; }
+public virtual Vector3 startPosition { get; set; }
 ```
 
 #### Property Value
@@ -126,7 +126,7 @@ Vector3<br>
 The start rotation of the bolt.
 
 ```csharp
-public Vector3 startEulerAngles { get; set; }
+public virtual Vector3 startEulerAngles { get; set; }
 ```
 
 #### Property Value
@@ -138,7 +138,7 @@ Vector3<br>
 The position vector step (direction * step). How much and in what direction does the bolt move per tightness step.
 
 ```csharp
-public Vector3 positionVectorStep { get; }
+public virtual Vector3 positionVectorStep { get; }
 ```
 
 #### Property Value
@@ -150,7 +150,7 @@ Vector3<br>
 The rotation vector (direction * step). How much and in what direction does the bolt rotate per tightness step.
 
 ```csharp
-public Vector3 rotationVectorStep { get; }
+public virtual Vector3 rotationVectorStep { get; }
 ```
 
 #### Property Value
@@ -162,7 +162,7 @@ Vector3<br>
 The max tightness of the bolt.
 
 ```csharp
-public int maxTightness { get; }
+public virtual int maxTightness { get; }
 ```
 
 #### Property Value

@@ -26,7 +26,7 @@ public MethodBase TargetSite { get; }
 ### **Message**
 
 ```csharp
-public string Message { get; }
+public virtual string Message { get; }
 ```
 
 #### Property Value
@@ -36,7 +36,7 @@ public string Message { get; }
 ### **Data**
 
 ```csharp
-public IDictionary Data { get; }
+public virtual IDictionary Data { get; }
 ```
 
 #### Property Value
@@ -56,7 +56,7 @@ public Exception InnerException { get; }
 ### **HelpLink**
 
 ```csharp
-public string HelpLink { get; set; }
+public virtual string HelpLink { get; set; }
 ```
 
 #### Property Value
@@ -66,7 +66,7 @@ public string HelpLink { get; set; }
 ### **Source**
 
 ```csharp
-public string Source { get; set; }
+public virtual string Source { get; set; }
 ```
 
 #### Property Value
@@ -86,7 +86,7 @@ public int HResult { get; set; }
 ### **StackTrace**
 
 ```csharp
-public string StackTrace { get; }
+public virtual string StackTrace { get; }
 ```
 
 #### Property Value

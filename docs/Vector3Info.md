@@ -111,7 +111,7 @@ new instance Vector3Info
 Determines if object is a vector 3 info and if that instance equals this instance.
 
 ```csharp
-public bool Equals(object obj)
+public virtual bool Equals(object obj)
 ```
 
 #### Parameters
@@ -128,7 +128,7 @@ the object to test.
 gets the vector3 hashcode.
 
 ```csharp
-public int GetHashCode()
+public virtual int GetHashCode()
 ```
 
 #### Returns

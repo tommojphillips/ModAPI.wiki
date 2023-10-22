@@ -33,7 +33,7 @@ public float seconds;
 Reps the current
 
 ```csharp
-public object Current { get; }
+public virtual object Current { get; }
 ```
 
 #### Property Value
@@ -62,7 +62,7 @@ The number of seconds to wait in realtime for.
 Moves next
 
 ```csharp
-public bool MoveNext()
+public virtual bool MoveNext()
 ```
 
 #### Returns
@@ -74,5 +74,5 @@ public bool MoveNext()
 Resets the wait.
 
 ```csharp
-public void Reset()
+public virtual void Reset()
 ```

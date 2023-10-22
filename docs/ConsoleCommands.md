@@ -17,7 +17,7 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Con
 Represents the name of the base command.
 
 ```csharp
-public string Name { get; }
+public virtual string Name { get; }
 ```
 
 #### Property Value
@@ -29,7 +29,7 @@ public string Name { get; }
 Represents the base help message.
 
 ```csharp
-public string Help { get; }
+public virtual string Help { get; }
 ```
 
 #### Property Value
@@ -39,7 +39,7 @@ public string Help { get; }
 ### **ShowInHelp**
 
 ```csharp
-public bool ShowInHelp { get; }
+public virtual bool ShowInHelp { get; }
 ```
 
 #### Property Value
@@ -49,7 +49,7 @@ public bool ShowInHelp { get; }
 ### **Alias**
 
 ```csharp
-public string Alias { get; }
+public virtual string Alias { get; }
 ```
 
 #### Property Value
@@ -83,7 +83,7 @@ public void invokeRun(String[] args)
 Represents the main entry for the command.
 
 ```csharp
-public void Run(String[] args)
+public virtual void Run(String[] args)
 ```
 
 #### Parameters

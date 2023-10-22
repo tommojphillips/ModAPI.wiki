@@ -78,7 +78,7 @@ public bool installed { get; }
 Represents if this part has any bolts!
 
 ```csharp
-public bool hasBolts { get; }
+public virtual bool hasBolts { get; }
 ```
 
 #### Property Value
@@ -186,7 +186,7 @@ public float cachedMass { get; }
 Represents all bolts for the part.
 
 ```csharp
-public Bolt[] bolts { get; }
+public virtual Bolt[] bolts { get; }
 ```
 
 #### Property Value
@@ -372,7 +372,7 @@ public Part()
 Represents the joint break runtime call
 
 ```csharp
-protected void OnJointBreak(float breakForce)
+protected virtual void OnJointBreak(float breakForce)
 ```
 
 #### Parameters
@@ -384,7 +384,7 @@ protected void OnJointBreak(float breakForce)
 Represents the part in a trigger logic.
 
 ```csharp
-public IEnumerator partInTrigger(Trigger trigger)
+public virtual IEnumerator partInTrigger(Trigger trigger)
 ```
 
 #### Parameters
@@ -401,7 +401,7 @@ The trigger callback that invoked this call.
 Initializes this part. with save info reference
 
 ```csharp
-public void initPart(PartSaveInfo saveInfo, TriggerData triggerData, PartSettings partSettingsRef, Bolt[] boltRefs)
+public virtual void initPart(PartSaveInfo saveInfo, TriggerData triggerData, PartSettings partSettingsRef, Bolt[] boltRefs)
 ```
 
 #### Parameters
@@ -423,7 +423,7 @@ The bolts for this part
 Initializes this part with bolts and without save info reference.
 
 ```csharp
-public void initPart(TriggerData triggerData, PartSettings partSettingsRef, Bolt[] boltRefs)
+public virtual void initPart(TriggerData triggerData, PartSettings partSettingsRef, Bolt[] boltRefs)
 ```
 
 #### Parameters
@@ -442,7 +442,7 @@ The bolts for this part
 Initializes this part.
 
 ```csharp
-public void initPart(PartInitData data)
+public virtual void initPart(PartInitData data)
 ```
 
 #### Parameters
@@ -455,7 +455,7 @@ The data to load this part with.
 installs this part to the install point.
 
 ```csharp
-public void assemble(Trigger installPoint, bool playSound)
+public virtual void assemble(Trigger installPoint, bool playSound)
 ```
 
 #### Parameters
@@ -471,7 +471,7 @@ Play assemble sound?
 Disassemble this part from the installed point
 
 ```csharp
-public void disassemble(bool playSound)
+public virtual void disassemble(bool playSound)
 ```
 
 #### Parameters
@@ -483,7 +483,7 @@ public void disassemble(bool playSound)
 Gets save info for this part and its bolts (if the part has any). (pos, rot, installed, install index, tightness)
 
 ```csharp
-public PartSaveInfo getSaveInfo(bool getBoltInfo)
+public virtual PartSaveInfo getSaveInfo(bool getBoltInfo)
 ```
 
 #### Parameters
@@ -499,7 +499,7 @@ public PartSaveInfo getSaveInfo(bool getBoltInfo)
 Sets the triggers disasemble logic enable (install point).
 
 ```csharp
-public void enableDisassembleLogic(bool active)
+public virtual void enableDisassembleLogic(bool active)
 ```
 
 #### Parameters
@@ -512,7 +512,7 @@ active or not [part]
 caches and stores a reference to the parts rigidbody.
 
 ```csharp
-public void cacheRigidbody()
+public virtual void cacheRigidbody()
 ```
 
 ### **makePartPickable(Boolean)**
@@ -561,7 +561,7 @@ public bool doesSaveDataExist()
 Vaildates the part and reports to mod console. called at: [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./Part#initpartpartsaveinfo-triggerdata-partsettings-bolt).
 
 ```csharp
-protected void vaildiatePart(PartSettings partSettings)
+protected virtual void vaildiatePart(PartSettings partSettings)
 ```
 
 #### Parameters
@@ -573,7 +573,7 @@ protected void vaildiatePart(PartSettings partSettings)
 Updates  from current state of . see: [BoltSaveInfo.boltTightness](./BoltSaveInfo#bolttightness) and [BoltSaveInfo.addNutTightness](./BoltSaveInfo#addnuttightness)
 
 ```csharp
-protected internal void updateTotalBoltTightness()
+protected internal virtual void updateTotalBoltTightness()
 ```
 
 ### **updateMaxTotalBoltTightness()**
@@ -581,7 +581,7 @@ protected internal void updateTotalBoltTightness()
 updates the max tightness of the bolts.
 
 ```csharp
-protected void updateMaxTotalBoltTightness()
+protected virtual void updateMaxTotalBoltTightness()
 ```
 
 ### **updateJointBreakForce()**
@@ -589,7 +589,7 @@ protected void updateMaxTotalBoltTightness()
 Updates joint breakforce. (bolts)
 
 ```csharp
-protected internal void updateJointBreakForce()
+protected internal virtual void updateJointBreakForce()
 ```
 
 ### **boltTightnessCheck()**
@@ -599,7 +599,7 @@ checks all bolts for their [Bolt.tightness](./Bolt#tightness).
  invokes [Part.onPartBolted](./Part#onpartbolted), [Part.onPartUnBolted](./Part#onpartunbolted) events.
 
 ```csharp
-protected void boltTightnessCheck()
+protected virtual void boltTightnessCheck()
 ```
 
 ### **vaildiateBolts(Bolt[])**
@@ -607,7 +607,7 @@ protected void boltTightnessCheck()
 Vaildiates bolt refs. called prior to initialization of bolts on the part.
 
 ```csharp
-protected bool vaildiateBolts(Bolt[] boltRefs)
+protected virtual bool vaildiateBolts(Bolt[] boltRefs)
 ```
 
 #### Parameters
@@ -625,7 +625,7 @@ True if no issues were detected with the bolt references.
 Check for deciding if part is in trigger to be installed
 
 ```csharp
-protected bool colliderCheck(Trigger trigger)
+protected virtual bool colliderCheck(Trigger trigger)
 ```
 
 #### Parameters
@@ -642,7 +642,7 @@ the trigger.
 Represents the holding check for a [Part](./Part). Used for starting and checking trigger routine. [Part.partInTrigger(Trigger)](./Part#partintriggertrigger)
 
 ```csharp
-protected bool holdingCheck(Trigger trigger)
+protected virtual bool holdingCheck(Trigger trigger)
 ```
 
 #### Parameters
@@ -659,7 +659,7 @@ The trigger
 initializes the bolts.
 
 ```csharp
-public void initBolts(Bolt[] bolts)
+public virtual void initBolts(Bolt[] bolts)
 ```
 
 #### Parameters
@@ -671,7 +671,7 @@ public void initBolts(Bolt[] bolts)
 invoked when this part enters one of its triggers.
 
 ```csharp
-protected internal void onTriggerEnter(Trigger trigger)
+protected internal virtual void onTriggerEnter(Trigger trigger)
 ```
 
 #### Parameters
@@ -684,7 +684,7 @@ the trigger callback that invoked this.
 invoked when this part exits one of its triggers.
 
 ```csharp
-protected internal void onTriggerExit(Trigger trigger)
+protected internal virtual void onTriggerExit(Trigger trigger)
 ```
 
 #### Parameters
@@ -697,7 +697,7 @@ the trigger callback that invoked this.
 invoked when any bolt on this part is screwed in or out.
 
 ```csharp
-protected internal void boltOnScrew()
+protected internal virtual void boltOnScrew()
 ```
 
 ### **invokePickedUpEvent()**

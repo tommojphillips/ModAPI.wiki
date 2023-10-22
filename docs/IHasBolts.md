@@ -15,7 +15,7 @@ public interface IHasBolts
 The bolts.
 
 ```csharp
-public abstract Bolt[] bolts { get; }
+public abstract virtual Bolt[] bolts { get; }
 ```
 
 #### Property Value
@@ -27,7 +27,7 @@ public abstract Bolt[] bolts { get; }
 if this object has bolts.
 
 ```csharp
-public abstract bool hasBolts { get; }
+public abstract virtual bool hasBolts { get; }
 ```
 
 #### Property Value

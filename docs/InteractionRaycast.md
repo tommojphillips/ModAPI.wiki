@@ -18,7 +18,7 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Obj
 Represents the string to use.
 
 ```csharp
-public string interactionString { get; }
+public virtual string interactionString { get; }
 ```
 
 #### Property Value
@@ -112,7 +112,7 @@ HideFlags<br>
 Invokes on interaction enter.
 
 ```csharp
-public void onInteractionEnter()
+public virtual void onInteractionEnter()
 ```
 
 ### **onInteractionUpdate()**
@@ -120,7 +120,7 @@ public void onInteractionEnter()
 Invokes on interaction update.
 
 ```csharp
-public void onInteractionUpdate()
+public virtual void onInteractionUpdate()
 ```
 
 ### **onInteractionExit()**
@@ -128,7 +128,7 @@ public void onInteractionUpdate()
 Invokes on interaction exit.
 
 ```csharp
-public void onInteractionExit()
+public virtual void onInteractionExit()
 ```
 
 ### **OnDisable()**
@@ -136,5 +136,5 @@ public void onInteractionExit()
 Unity runtime on disable.
 
 ```csharp
-public void OnDisable()
+public virtual void OnDisable()
 ```

@@ -124,7 +124,7 @@ public ToolTip()
 ### **OnPointerEnter(PointerEventData)**
 
 ```csharp
-public void OnPointerEnter(PointerEventData eventData)
+public virtual void OnPointerEnter(PointerEventData eventData)
 ```
 
 #### Parameters
@@ -134,7 +134,7 @@ public void OnPointerEnter(PointerEventData eventData)
 ### **OnPointerExit(PointerEventData)**
 
 ```csharp
-public void OnPointerExit(PointerEventData eventData)
+public virtual void OnPointerExit(PointerEventData eventData)
 ```
 
 #### Parameters

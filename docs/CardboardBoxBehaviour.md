@@ -27,7 +27,7 @@ public CardboardBox cardboardBox;
 Represents the string to use.
 
 ```csharp
-public string interactionString { get; }
+public virtual string interactionString { get; }
 ```
 
 #### Property Value
@@ -129,7 +129,7 @@ public CardboardBoxBehaviour()
 Occurs when the player is looking at this interaction every update.
 
 ```csharp
-public void onInteractionUpdate()
+public virtual void onInteractionUpdate()
 ```
 
 ### **onInteractionExit()**
@@ -137,5 +137,5 @@ public void onInteractionUpdate()
 Occurs when the player was looking at this interaction then exited.
 
 ```csharp
-public void onInteractionExit()
+public virtual void onInteractionExit()
 ```

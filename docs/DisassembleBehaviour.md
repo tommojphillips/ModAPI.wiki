@@ -35,7 +35,7 @@ public static bool guiCheck { get; }
 Represents the string to use.
 
 ```csharp
-public string interactionString { get; }
+public virtual string interactionString { get; }
 ```
 
 #### Property Value
@@ -137,7 +137,7 @@ public DisassembleBehaviour()
 unityruntime on disable.
 
 ```csharp
-public void OnDisable()
+public virtual void OnDisable()
 ```
 
 ### **onInteractionUpdate()**
@@ -145,7 +145,7 @@ public void OnDisable()
 Occurs when the player looks at this interaction.
 
 ```csharp
-public void onInteractionUpdate()
+public virtual void onInteractionUpdate()
 ```
 
 ### **onInteractionExit()**
@@ -153,7 +153,7 @@ public void onInteractionUpdate()
 Occurs when the player was looking at this interaction but now isnt.
 
 ```csharp
-public void onInteractionExit()
+public virtual void onInteractionExit()
 ```
 
 ### **colliderCheck()**
@@ -162,7 +162,7 @@ Checks if the player is looking at a collider. (eg =&gt; parts collider). used f
  if [PartSettings.disassembleCollider](./PartSettings#disassemblecollider) does not equal , uses that collider, otherwise uses the parts collider.
 
 ```csharp
-protected bool colliderCheck()
+protected virtual bool colliderCheck()
 ```
 
 #### Returns

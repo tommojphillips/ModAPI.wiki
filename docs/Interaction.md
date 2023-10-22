@@ -17,7 +17,7 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Obj
 Represents the string to use.
 
 ```csharp
-public string interactionString { get; }
+public virtual string interactionString { get; }
 ```
 
 #### Property Value

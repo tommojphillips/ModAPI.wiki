@@ -27,7 +27,7 @@ public PryBehaviour behaviour;
 The wooden crate prefab.
 
 ```csharp
-public GameObject packagePrefab { get; }
+public virtual GameObject packagePrefab { get; }
 ```
 
 #### Property Value
@@ -170,7 +170,7 @@ public Crate(PackageSettings packageSettings)
 Opens the package.
 
 ```csharp
-public void openPackage()
+public virtual void openPackage()
 ```
 
 ### **createPackage(GameObject[])**
@@ -178,7 +178,7 @@ public void openPackage()
 Creates the wooden crate.
 
 ```csharp
-public void createPackage(GameObject[] objects)
+public virtual void createPackage(GameObject[] objects)
 ```
 
 #### Parameters

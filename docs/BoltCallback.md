@@ -53,7 +53,7 @@ public bool highlighted { get; set; }
 Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./BoltCallback#boltsize) (if [BoltSize.hand](./BoltSize#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
 
 ```csharp
-public bool boltCheck { get; }
+public virtual bool boltCheck { get; }
 ```
 
 #### Property Value
@@ -155,7 +155,7 @@ public BoltCallback()
 awake
 
 ```csharp
-protected void Awake()
+protected virtual void Awake()
 ```
 
 ### **onBoltEnter()**
@@ -163,7 +163,7 @@ protected void Awake()
 The bolt on enter logic
 
 ```csharp
-protected internal void onBoltEnter()
+protected internal virtual void onBoltEnter()
 ```
 
 ### **onBoltExit()**
@@ -171,7 +171,7 @@ protected internal void onBoltEnter()
 The bolt on exit logic
 
 ```csharp
-protected internal void onBoltExit()
+protected internal virtual void onBoltExit()
 ```
 
 ### **doBoltCheck()**
@@ -179,7 +179,7 @@ protected internal void onBoltExit()
 executes stock bolt check.
 
 ```csharp
-protected bool doBoltCheck()
+protected virtual bool doBoltCheck()
 ```
 
 #### Returns
@@ -192,7 +192,7 @@ returns true if player is holding correct tool for the bolt.
 vaildates this bolt callback
 
 ```csharp
-protected void vaildate()
+protected virtual void vaildate()
 ```
 
 #### Exceptions

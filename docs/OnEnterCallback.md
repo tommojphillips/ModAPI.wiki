@@ -44,7 +44,7 @@ public string debugActionName;
 Represents the callback type. ON ENTER
 
 ```csharp
-public CallbackType callbackType { get; }
+public virtual CallbackType callbackType { get; }
 ```
 
 #### Property Value
@@ -94,7 +94,7 @@ FsmState<br>
 ### **Enabled**
 
 ```csharp
-public bool Enabled { get; set; }
+public virtual bool Enabled { get; set; }
 ```
 
 #### Property Value
@@ -182,7 +182,7 @@ should this on fixed enter call be invoked every frame?
 On Enter Method.
 
 ```csharp
-public void OnEnter()
+public virtual void OnEnter()
 ```
 
 ## Events

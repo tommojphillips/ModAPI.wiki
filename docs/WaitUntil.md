@@ -22,7 +22,7 @@ Implements [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator
 current
 
 ```csharp
-public object Current { get; }
+public virtual object Current { get; }
 ```
 
 #### Property Value
@@ -50,7 +50,7 @@ public WaitUntil(Func<bool> predicate)
 
 
 ```csharp
-public bool MoveNext()
+public virtual bool MoveNext()
 ```
 
 #### Returns
@@ -62,5 +62,5 @@ public bool MoveNext()
 
 
 ```csharp
-public void Reset()
+public virtual void Reset()
 ```

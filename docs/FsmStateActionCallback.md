@@ -44,7 +44,7 @@ public string debugActionName;
 The callback type.
 
 ```csharp
-public abstract CallbackType callbackType { get; }
+public abstract virtual CallbackType callbackType { get; }
 ```
 
 #### Property Value
@@ -94,7 +94,7 @@ FsmState<br>
 ### **Enabled**
 
 ```csharp
-public bool Enabled { get; set; }
+public virtual bool Enabled { get; set; }
 ```
 
 #### Property Value
@@ -190,7 +190,7 @@ protected void invokeAction()
 Returns the name of the state action.
 
 ```csharp
-public string ToString()
+public virtual string ToString()
 ```
 
 #### Returns

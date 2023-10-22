@@ -43,7 +43,7 @@ public static float rachetWaitTime;
 The bolts settings.
 
 ```csharp
-public BoltSettings settings { get; protected set; }
+public virtual BoltSettings settings { get; protected set; }
 ```
 
 #### Property Value
@@ -56,7 +56,7 @@ The bolt waiting value. when true, the bolt has been tightened/loosened and is w
  update the model transform, play the bolt audio, invoke events bolt tighten/loosen events.
 
 ```csharp
-public bool wait { get; set; }
+public virtual bool wait { get; set; }
 ```
 
 #### Property Value
@@ -68,7 +68,7 @@ public bool wait { get; set; }
 The last scroll input.
 
 ```csharp
-public int scrollInput { get; set; }
+public virtual int scrollInput { get; set; }
 ```
 
 #### Property Value
@@ -80,7 +80,7 @@ public int scrollInput { get; set; }
 The bolts tightness (0 - 8)
 
 ```csharp
-public int tightness { get; set; }
+public virtual int tightness { get; set; }
 ```
 
 #### Property Value
@@ -92,7 +92,7 @@ public int tightness { get; set; }
 Returns true if this bolt is tight.
 
 ```csharp
-public bool isTight { get; }
+public virtual bool isTight { get; }
 ```
 
 #### Property Value
@@ -104,7 +104,7 @@ public bool isTight { get; }
 Returns true if this bolt is loose.
 
 ```csharp
-public bool isLoose { get; }
+public virtual bool isLoose { get; }
 ```
 
 #### Property Value
@@ -116,7 +116,7 @@ public bool isLoose { get; }
 The start position of the bolt.
 
 ```csharp
-public Vector3 startPosition { get; set; }
+public virtual Vector3 startPosition { get; set; }
 ```
 
 #### Property Value
@@ -128,7 +128,7 @@ Vector3<br>
 The start rotation of the bolt.
 
 ```csharp
-public Vector3 startEulerAngles { get; set; }
+public virtual Vector3 startEulerAngles { get; set; }
 ```
 
 #### Property Value
@@ -140,7 +140,7 @@ Vector3<br>
 The position vector step (direction * step). How much and in what direction does the bolt move per tightness step.
 
 ```csharp
-public Vector3 positionVectorStep { get; }
+public virtual Vector3 positionVectorStep { get; }
 ```
 
 #### Property Value
@@ -152,7 +152,7 @@ Vector3<br>
 The rotation vector (direction * step). How much and in what direction does the bolt rotate per tightness step.
 
 ```csharp
-public Vector3 rotationVectorStep { get; }
+public virtual Vector3 rotationVectorStep { get; }
 ```
 
 #### Property Value
@@ -164,7 +164,7 @@ Vector3<br>
 The max tightness of the bolt.
 
 ```csharp
-public int maxTightness { get; }
+public virtual int maxTightness { get; }
 ```
 
 #### Property Value
@@ -275,7 +275,7 @@ the rotation of the bolt.
 Waits specified time then updates model transform, invokes events, plays bolt sound.
 
 ```csharp
- IEnumerator updateTightness(float waitTime, int tightness)
+ virtual IEnumerator updateTightness(float waitTime, int tightness)
 ```
 
 #### Parameters
@@ -296,7 +296,7 @@ USAGE:
 The bolt logic. runs continuously while looking at the bolt. Stops every bolt from having a UnityEngine Update call.
 
 ```csharp
- IEnumerator boltFunction(BoltCallback bcb)
+ virtual IEnumerator boltFunction(BoltCallback bcb)
 ```
 
 #### Parameters
@@ -314,7 +314,7 @@ USAGE:
 Steps the current step by 1 in either direction and returns the value. clamped between 0 - 8.
 
 ```csharp
-public int stepTightness(int direction)
+public virtual int stepTightness(int direction)
 ```
 
 #### Parameters
@@ -331,7 +331,7 @@ Increase or decrease the tightness.
 Assigns bolt values. (tightness, settings, start (initial) transform.
 
 ```csharp
-public void init(int tightness, BoltSettings baseSettings, Vector3 position, Vector3 eulerAngles)
+public virtual void init(int tightness, BoltSettings baseSettings, Vector3 position, Vector3 eulerAngles)
 ```
 
 #### Parameters
@@ -353,7 +353,7 @@ the rotation of the bolt.
 Sets up the bolt model base on the settings. (model type, transform)
 
 ```csharp
-protected void setupBoltModel()
+protected virtual void setupBoltModel()
 ```
 
 ### **setTightnessAndUpdateModel(Int32)**
@@ -361,7 +361,7 @@ protected void setupBoltModel()
 Sets tightness and updates the model postion.
 
 ```csharp
-public void setTightnessAndUpdateModel(int tightnessValue)
+public virtual void setTightnessAndUpdateModel(int tightnessValue)
 ```
 
 #### Parameters
@@ -374,7 +374,7 @@ bolt tightness
 Updates the model position and rotation based on start and tightness values.
 
 ```csharp
-public void updateModelPosition()
+public virtual void updateModelPosition()
 ```
 
 ### **createBolt(Int32, Transform)**
@@ -382,7 +382,7 @@ public void updateModelPosition()
 Initializes this bolt. setups model and sets the parent to param, .
 
 ```csharp
-public void createBolt(int tightness, Transform parent)
+public virtual void createBolt(int tightness, Transform parent)
 ```
 
 #### Parameters
@@ -398,7 +398,7 @@ The parent of the bolt.
 Destorys the bolt.
 
 ```csharp
-public void destoryBolt()
+public virtual void destoryBolt()
 ```
 
 ### **activateBolt(Boolean)**
@@ -406,7 +406,7 @@ public void destoryBolt()
 De/Activates the model.
 
 ```csharp
-public void activateBolt(bool active)
+public virtual void activateBolt(bool active)
 ```
 
 #### Parameters
@@ -419,7 +419,7 @@ activate or not.
 Enables / Disables bolt logic.
 
 ```csharp
-public void enableBoltLogic(bool enabled)
+public virtual void enableBoltLogic(bool enabled)
 ```
 
 #### Parameters
@@ -432,7 +432,7 @@ Set enabled or not
 On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./Bolt#routine) to that coroutine.
 
 ```csharp
-public void bcb_mouseEnter(BoltCallback bcb)
+public virtual void bcb_mouseEnter(BoltCallback bcb)
 ```
 
 #### Parameters
@@ -445,7 +445,7 @@ The callback that invoked the bolt mouse enter event.
 On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./Bolt#routine) to .
 
 ```csharp
-public void bcb_mouseExit(BoltCallback bcb)
+public virtual void bcb_mouseExit(BoltCallback bcb)
 ```
 
 #### Parameters
@@ -458,7 +458,7 @@ The callback that invoked the mouse exit event.
 Invokes the [Bolt.onScrew](./Bolt#onscrew) event.
 
 ```csharp
-public void invokeOnScrew()
+public virtual void invokeOnScrew()
 ```
 
 ### **invokeOnTight()**
@@ -466,7 +466,7 @@ public void invokeOnScrew()
 Invokes the [Bolt.onTight](./Bolt#ontight) event.
 
 ```csharp
-public void invokeOnTight()
+public virtual void invokeOnTight()
 ```
 
 ### **invokeOnLoose()**
@@ -474,7 +474,7 @@ public void invokeOnTight()
 Invokes the [Bolt.onLoose](./Bolt#onloose) event.
 
 ```csharp
-public void invokeOnLoose()
+public virtual void invokeOnLoose()
 ```
 
 ### **invokeOutTight()**
@@ -482,7 +482,7 @@ public void invokeOnLoose()
 Invokes the [Bolt.outTight](./Bolt#outtight) event.
 
 ```csharp
-public void invokeOutTight()
+public virtual void invokeOutTight()
 ```
 
 ### **invokeOutLoose()**
@@ -490,7 +490,7 @@ public void invokeOutTight()
 Invokes the [Bolt.outLoose](./Bolt#outloose) event.
 
 ```csharp
-public void invokeOutLoose()
+public virtual void invokeOutLoose()
 ```
 
 ### **validateBolts(Bolt[])**

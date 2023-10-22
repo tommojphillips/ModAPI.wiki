@@ -43,7 +43,7 @@ public int index;
 Represents the string to use.
 
 ```csharp
-public string interactionString { get; }
+public virtual string interactionString { get; }
 ```
 
 #### Property Value
@@ -143,17 +143,17 @@ public PryBehaviour()
 ### **onInteractionEnter()**
 
 ```csharp
-public void onInteractionEnter()
+public virtual void onInteractionEnter()
 ```
 
 ### **onInteractionUpdate()**
 
 ```csharp
-public void onInteractionUpdate()
+public virtual void onInteractionUpdate()
 ```
 
 ### **onInteractionExit()**
 
 ```csharp
-public void onInteractionExit()
+public virtual void onInteractionExit()
 ```

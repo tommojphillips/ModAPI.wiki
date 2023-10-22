@@ -17,7 +17,7 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Pa
 The package prefab.
 
 ```csharp
-public abstract GameObject packagePrefab { get; }
+public abstract virtual GameObject packagePrefab { get; }
 ```
 
 #### Property Value
@@ -160,7 +160,7 @@ public Package(PackageSettings packageSettings)
 createPackage phase 2. Destroys all part rigidbodies. Waits until rigidbody is Destroyed, Deactivates part and sets the parts parent to the package.
 
 ```csharp
-protected IEnumerator createFunction()
+protected virtual IEnumerator createFunction()
 ```
 
 #### Returns
@@ -172,7 +172,7 @@ protected IEnumerator createFunction()
 The part spawn logic. enables the parts inside the package.
 
 ```csharp
-protected void spawnParts()
+protected virtual void spawnParts()
 ```
 
 ### **createPackage(GameObject[])**
@@ -180,7 +180,7 @@ protected void spawnParts()
 Creates a package with  within.
 
 ```csharp
-public void createPackage(GameObject[] objects)
+public virtual void createPackage(GameObject[] objects)
 ```
 
 #### Parameters
@@ -193,5 +193,5 @@ the gameobjects to pack into the created box.
 Opens the package.
 
 ```csharp
-public abstract void openPackage()
+public abstract virtual void openPackage()
 ```

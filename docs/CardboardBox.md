@@ -65,7 +65,7 @@ public CardboardBoxBehaviour behaviour { get; }
 The cardboard box prefab.
 
 ```csharp
-public GameObject packagePrefab { get; }
+public virtual GameObject packagePrefab { get; }
 ```
 
 #### Property Value
@@ -208,7 +208,7 @@ public CardboardBox(PackageSettings packageSettings)
 Waits then picks a random child and destorys it. Repeats until there arent anymore sheets.
 
 ```csharp
-protected IEnumerator sheetVanish()
+protected virtual IEnumerator sheetVanish()
 ```
 
 #### Returns
@@ -221,7 +221,7 @@ USAGE: StartCoroutine()
 Opens the cardboard box.
 
 ```csharp
-public void openPackage()
+public virtual void openPackage()
 ```
 
 ### **createPackage(GameObject[])**
@@ -229,7 +229,7 @@ public void openPackage()
 Creates the cardboard box.
 
 ```csharp
-public void createPackage(GameObject[] objects)
+public virtual void createPackage(GameObject[] objects)
 ```
 
 #### Parameters

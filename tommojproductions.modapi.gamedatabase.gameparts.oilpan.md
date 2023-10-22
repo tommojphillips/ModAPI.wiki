@@ -12,7 +12,7 @@ reps the oil pan game part.
 public class OilPan : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart) → [OilPan](./tommojproductions.modapi.gamedatabase.gameparts.oilpan)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [OilPan](./tommojproductions.modapi.gamedatabase.gameparts.oilpan.md)
 
 ## Properties
 

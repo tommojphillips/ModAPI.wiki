@@ -12,7 +12,7 @@ Namespace: TommoJProductions.ModApi.Attachable
 public class BoltWithNut : Bolt
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt) → [BoltWithNut](./tommojproductions.modapi.attachable.boltwithnut)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md) → [BoltWithNut](./tommojproductions.modapi.attachable.boltwithnut.md)
 
 ## Fields
 
@@ -36,7 +36,7 @@ public Bolt nut { get; }
 
 #### Property Value
 
-[Bolt](./tommojproductions.modapi.attachable.bolt)<br>
+[Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
 
 ### **settings**
 
@@ -48,11 +48,11 @@ public BoltSettings settings { get; }
 
 #### Property Value
 
-[BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
 
 ### **boltWithNutSettings**
 
-Bolt with Nut specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings).
+Bolt with Nut specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md).
 
 ```csharp
 public BoltWithNutSettings boltWithNutSettings { get; }
@@ -60,7 +60,7 @@ public BoltWithNutSettings boltWithNutSettings { get; }
 
 #### Property Value
 
-[BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+[BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
 
 ### **tightness**
 
@@ -217,7 +217,7 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
-[BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
 
 ### **routine**
 
@@ -243,7 +243,7 @@ public BoltWithNut(BoltWithNutSettings settings, Vector3 position, Vector3 euler
 
 #### Parameters
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -265,7 +265,7 @@ public BoltWithNut(int tightness, BoltWithNutSettings settings, Vector3 position
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 The the tightness of the bolt.
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -284,7 +284,7 @@ public BoltWithNut(BoltWithNutSettings settings, Vector3 position, Vector3 euler
 
 #### Parameters
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -309,7 +309,7 @@ public BoltWithNut(int tightness, BoltWithNutSettings settings, Vector3 position
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 The the tightness of the bolt.
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -334,7 +334,7 @@ Initializes this bolt. assigns field values with an option of setting a overload
 
 #### Parameters
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
 The settings for the bolt.
 
 `position` Vector3<br>
@@ -390,7 +390,7 @@ public void updateModelPosition()
 
 ### **onScrew**
 
-Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt#ontight).
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
 
 ```csharp
 public event Action onScrew;

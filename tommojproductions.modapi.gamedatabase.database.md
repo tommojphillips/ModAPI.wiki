@@ -12,7 +12,7 @@ Represents the game database.
 public class Database
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Database](./tommojproductions.modapi.gamedatabase.database)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Database](./tommojproductions.modapi.gamedatabase.database.md)
 
 ## Properties
 
@@ -26,7 +26,7 @@ public static DatabaseMotor databaseMotor { get; }
 
 #### Property Value
 
-[DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor)<br>
+[DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor.md)<br>
 
 ### **databaseMechanics**
 
@@ -38,7 +38,7 @@ public static DatabaseMechanics databaseMechanics { get; }
 
 #### Property Value
 
-[DatabaseMechanics](./tommojproductions.modapi.gamedatabase.databasemechanics)<br>
+[DatabaseMechanics](./tommojproductions.modapi.gamedatabase.databasemechanics.md)<br>
 
 ### **databaseOrders**
 
@@ -50,7 +50,7 @@ public static DatabaseOrders databaseOrders { get; }
 
 #### Property Value
 
-[DatabaseOrders](./tommojproductions.modapi.gamedatabase.databaseorders)<br>
+[DatabaseOrders](./tommojproductions.modapi.gamedatabase.databaseorders.md)<br>
 
 ### **partsStatus**
 
@@ -62,7 +62,7 @@ public static Status partsStatus { get; }
 
 #### Property Value
 
-[Status](./tommojproductions.modapi.gamedatabase.status)<br>
+[Status](./tommojproductions.modapi.gamedatabase.status.md)<br>
 
 ### **databaseVehicles**
 
@@ -74,7 +74,7 @@ public static DatabaseVehicles databaseVehicles { get; }
 
 #### Property Value
 
-[DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles)<br>
+[DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md)<br>
 
 ## Constructors
 

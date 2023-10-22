@@ -12,7 +12,7 @@ Represents the interaction manager.
 public class InteractionManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [InteractionManager](./tommojproductions.modapi.interactions.interactionmanager)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [InteractionManager](./tommojproductions.modapi.interactions.interactionmanager.md)
 
 ## Constructors
 

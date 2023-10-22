@@ -12,7 +12,7 @@ Represents a only x, y, z from a Vector3
 public class Vector3Info
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Vector3Info](./tommojproductions.modapi.vector3info)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Vector3Info](./tommojproductions.modapi.vector3info.md)
 
 ## Properties
 
@@ -107,7 +107,7 @@ the vector3 to convert.
 
 #### Returns
 
-[Vector3Info](./tommojproductions.modapi.vector3info)<br>
+[Vector3Info](./tommojproductions.modapi.vector3info.md)<br>
 new instance Vector3Info
 
 ### **Equals(Object)**

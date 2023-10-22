@@ -12,13 +12,13 @@ Represents the Parts Manager. Handles Part AutoSave, Drop, Throw and Pick up Log
 public class PartManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartManager](./tommojproductions.modapi.attachable.partmanager)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartManager](./tommojproductions.modapi.attachable.partmanager.md)
 
 ## Properties
 
 ### **inherentlyPickedParts**
 
-All parts that were set in . Reps all [Part](./tommojproductions.modapi.attachable.part) children in root [PartManager.pickedPart](./tommojproductions.modapi.attachable.partmanager#pickedpart).
+All parts that were set in . Reps all [Part](./tommojproductions.modapi.attachable.part.md) children in root [PartManager.pickedPart](./tommojproductions.modapi.attachable.partmanager.md#pickedpart).
 
 ```csharp
 public Part[] inherentlyPickedParts { get; }
@@ -26,7 +26,7 @@ public Part[] inherentlyPickedParts { get; }
 
 #### Property Value
 
-[Part[]](./tommojproductions.modapi.attachable.part)<br>
+[Part[]](./tommojproductions.modapi.attachable.part.md)<br>
 
 ### **pickedPart**
 
@@ -38,7 +38,7 @@ public Part pickedPart { get; }
 
 #### Property Value
 
-[Part](./tommojproductions.modapi.attachable.part)<br>
+[Part](./tommojproductions.modapi.attachable.part.md)<br>
 
 ### **pickedObject**
 

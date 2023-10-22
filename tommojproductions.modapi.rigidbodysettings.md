@@ -12,7 +12,7 @@ Represents the rigidbody settings.
 public class RigidbodySettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [RigidbodySettings](./tommojproductions.modapi.rigidbodysettings)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [RigidbodySettings](./tommojproductions.modapi.rigidbodysettings.md)
 
 ## Fields
 

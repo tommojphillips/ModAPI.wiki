@@ -12,7 +12,7 @@ Represents Bolt Manager. Logic.
 public class BoltManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BoltManager](./tommojproductions.modapi.attachable.boltmanager)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BoltManager](./tommojproductions.modapi.attachable.boltmanager.md)
 
 ## Fields
 

@@ -10,7 +10,7 @@ Namespace: TommoJProductions.ModApi
 public class ToolTipManager : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [ToolTipManager](./tommojproductions.modapi.tooltipmanager)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [ToolTipManager](./tommojproductions.modapi.tooltipmanager.md)
 
 ## Properties
 

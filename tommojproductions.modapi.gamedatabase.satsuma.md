@@ -12,7 +12,7 @@ Represents the satsuma.
 public class Satsuma : DatabaseVehicle
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle) → [Satsuma](./tommojproductions.modapi.gamedatabase.satsuma)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md) → [Satsuma](./tommojproductions.modapi.gamedatabase.satsuma.md)
 
 ## Fields
 

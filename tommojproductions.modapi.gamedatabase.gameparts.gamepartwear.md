@@ -12,7 +12,7 @@ reps a game part that has a wear member.
 public class GamePartWear : GamePartTime
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart) → [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime) → [GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md) → [GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear.md)
 
 ## Properties
 

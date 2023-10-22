@@ -12,7 +12,7 @@ Namespace: TommoJProductions.ModApi.PlaymakerExtentions
 public abstract class FsmStateActionCallback : HutongGames.PlayMaker.FsmStateAction, HutongGames.PlayMaker.IFsmStateAction
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
 Implements IFsmStateAction
 
 ## Fields
@@ -53,7 +53,7 @@ public abstract CallbackType callbackType { get; }
 
 #### Property Value
 
-[CallbackType](./tommojproductions.modapi.callbacktype)<br>
+[CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
 
 ### **Name**
 
@@ -183,7 +183,7 @@ call action every frame?
 
 ### **invokeAction()**
 
-exposes the event [FsmStateActionCallback.onInvokeAction](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback#oninvokeaction)
+exposes the event [FsmStateActionCallback.onInvokeAction](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md#oninvokeaction)
 
 ```csharp
 protected void invokeAction()

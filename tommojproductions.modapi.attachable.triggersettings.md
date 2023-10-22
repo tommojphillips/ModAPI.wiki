@@ -12,7 +12,7 @@ Represents settings for Triggers.
 public class TriggerSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings.md)
 
 ## Fields
 
@@ -74,7 +74,7 @@ public Vector3 pivotEuler;
 
 ### **useTriggerTransformData**
 
-If , [TriggerSettings.triggerPosition](./tommojproductions.modapi.attachable.triggersettings#triggerposition) and [TriggerSettings.triggerEuler](./tommojproductions.modapi.attachable.triggersettings#triggereuler) will be used in place of [TriggerSettings.pivotPosition](./tommojproductions.modapi.attachable.triggersettings#pivotposition) and [TriggerSettings.pivotEuler](./tommojproductions.modapi.attachable.triggersettings#pivoteuler). 
+If , [TriggerSettings.triggerPosition](./tommojproductions.modapi.attachable.triggersettings.md#triggerposition) and [TriggerSettings.triggerEuler](./tommojproductions.modapi.attachable.triggersettings.md#triggereuler) will be used in place of [TriggerSettings.pivotPosition](./tommojproductions.modapi.attachable.triggersettings.md#pivotposition) and [TriggerSettings.pivotEuler](./tommojproductions.modapi.attachable.triggersettings.md#pivoteuler). 
  To position where the part will be when installed.
 
 ```csharp
@@ -101,7 +101,7 @@ public TriggerSettings(TriggerSettings s)
 
 #### Parameters
 
-`s` [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings)<br>
+`s` [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings.md)<br>
 The Setting instance to replicate.
 
 ---

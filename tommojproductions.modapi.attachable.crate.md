@@ -6,13 +6,13 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
-Represents The Crate ([Package](./tommojproductions.modapi.attachable.package)). Can hold multiple parts. Can be unpacked. Use the Digging Bar to pry open the crate!
+Represents The Crate ([Package](./tommojproductions.modapi.attachable.package.md)). Can hold multiple parts. Can be unpacked. Use the Digging Bar to pry open the crate!
 
 ```csharp
 public class Crate : Package
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package) → [Crate](./tommojproductions.modapi.attachable.crate)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md) → [Crate](./tommojproductions.modapi.attachable.crate.md)
 
 ## Fields
 
@@ -84,7 +84,7 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
-[PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
 
 ### **packageRigidBody**
 
@@ -165,7 +165,7 @@ public Crate(PackageSettings packageSettings)
 
 #### Parameters
 
-`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
 
 ## Methods
 

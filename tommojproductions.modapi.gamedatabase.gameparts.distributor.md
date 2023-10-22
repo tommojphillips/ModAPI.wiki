@@ -12,7 +12,7 @@ The Distributor game part.
 public class Distributor : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart) → [Distributor](./tommojproductions.modapi.gamedatabase.gameparts.distributor)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [Distributor](./tommojproductions.modapi.gamedatabase.gameparts.distributor.md)
 
 ## Properties
 

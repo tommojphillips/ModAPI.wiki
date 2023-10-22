@@ -12,7 +12,7 @@ Represents the Physics matrix UI
 public class PhysicsMatrixUI : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [PhysicsMatrixUI](./tommojproductions.modapi.physicsmatrixui)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [PhysicsMatrixUI](./tommojproductions.modapi.physicsmatrixui.md)
 
 ## Properties
 

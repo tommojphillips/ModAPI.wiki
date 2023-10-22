@@ -12,7 +12,7 @@ The Base Bolt. All basic bolt function of a bolt. Overridable.
 public class Bolt
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md)
 
 ## Fields
 
@@ -52,7 +52,7 @@ public BoltSettings settings { get; protected set; }
 
 #### Property Value
 
-[BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
 
 ### **wait**
 
@@ -209,7 +209,7 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
-[BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
 
 ### **routine**
 
@@ -241,7 +241,7 @@ public Bolt(BoltSettings settings, Vector3 position, Vector3 eulerAngles)
 
 #### Parameters
 
-`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -263,7 +263,7 @@ public Bolt(int tightness, BoltSettings settings, Vector3 position, Vector3 eule
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 The the tightness of the bolt.
 
-`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -305,7 +305,7 @@ The bolt logic. runs continuously while looking at the bolt. Stops every bolt fr
 
 #### Parameters
 
-`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
 The callback that invoked this.
 
 #### Returns
@@ -343,7 +343,7 @@ public void init(int tightness, BoltSettings baseSettings, Vector3 position, Vec
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 The tightness of the bolt.
 
-`baseSettings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+`baseSettings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
 the bolt settings.
 
 `position` Vector3<br>
@@ -433,7 +433,7 @@ Set enabled or not
 
 ### **bcb_mouseEnter(BoltCallback)**
 
-On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt#routine) to that coroutine.
+On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt.md#routine) to that coroutine.
 
 ```csharp
 public void bcb_mouseEnter(BoltCallback bcb)
@@ -441,12 +441,12 @@ public void bcb_mouseEnter(BoltCallback bcb)
 
 #### Parameters
 
-`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
 The callback that invoked the bolt mouse enter event.
 
 ### **bcb_mouseExit(BoltCallback)**
 
-On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt#routine) to .
+On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt.md#routine) to .
 
 ```csharp
 public void bcb_mouseExit(BoltCallback bcb)
@@ -454,12 +454,12 @@ public void bcb_mouseExit(BoltCallback bcb)
 
 #### Parameters
 
-`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
 The callback that invoked the mouse exit event.
 
 ### **invokeOnScrew()**
 
-Invokes the [Bolt.onScrew](./tommojproductions.modapi.attachable.bolt#onscrew) event.
+Invokes the [Bolt.onScrew](./tommojproductions.modapi.attachable.bolt.md#onscrew) event.
 
 ```csharp
 public void invokeOnScrew()
@@ -467,7 +467,7 @@ public void invokeOnScrew()
 
 ### **invokeOnTight()**
 
-Invokes the [Bolt.onTight](./tommojproductions.modapi.attachable.bolt#ontight) event.
+Invokes the [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight) event.
 
 ```csharp
 public void invokeOnTight()
@@ -475,7 +475,7 @@ public void invokeOnTight()
 
 ### **invokeOnLoose()**
 
-Invokes the [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt#onloose) event.
+Invokes the [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose) event.
 
 ```csharp
 public void invokeOnLoose()
@@ -483,7 +483,7 @@ public void invokeOnLoose()
 
 ### **invokeOutTight()**
 
-Invokes the [Bolt.outTight](./tommojproductions.modapi.attachable.bolt#outtight) event.
+Invokes the [Bolt.outTight](./tommojproductions.modapi.attachable.bolt.md#outtight) event.
 
 ```csharp
 public void invokeOutTight()
@@ -491,7 +491,7 @@ public void invokeOutTight()
 
 ### **invokeOutLoose()**
 
-Invokes the [Bolt.outLoose](./tommojproductions.modapi.attachable.bolt#outloose) event.
+Invokes the [Bolt.outLoose](./tommojproductions.modapi.attachable.bolt.md#outloose) event.
 
 ```csharp
 public void invokeOutLoose()
@@ -507,7 +507,7 @@ public static bool validateBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt)<br>
+`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
 
 #### Returns
 
@@ -529,7 +529,7 @@ public static Int32[] getBoltSaveInfo(Bolt[] bolts, bool hasBolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt)<br>
+`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
 
 `hasBolts` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
@@ -542,7 +542,7 @@ All tightness values in an int array.
 
 ### **onScrew**
 
-Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt#ontight).
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
 
 ```csharp
 public event Action onScrew;

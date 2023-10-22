@@ -12,7 +12,7 @@ Represents debug behaviour for mod api.
 public class DevMode : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./tommojproductions.modapi.devmode)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./tommojproductions.modapi.devmode.md)
 
 ## Properties
 
@@ -114,7 +114,7 @@ internal void setInspectionPart(Part part)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part)<br>
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
 
 ### **setInspectionBolt(Bolt)**
 
@@ -124,7 +124,7 @@ internal void setInspectionBolt(Bolt bolt)
 
 #### Parameters
 
-`bolt` [Bolt](./tommojproductions.modapi.attachable.bolt)<br>
+`bolt` [Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
 
 ---
 

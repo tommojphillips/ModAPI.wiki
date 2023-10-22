@@ -6,13 +6,13 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
-Represents The Cardboard Box ([Package](./tommojproductions.modapi.attachable.package)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
+Represents The Cardboard Box ([Package](./tommojproductions.modapi.attachable.package.md)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
 
 ```csharp
 public class CardboardBox : Package
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package) → [CardboardBox](./tommojproductions.modapi.attachable.cardboardbox)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md) → [CardboardBox](./tommojproductions.modapi.attachable.cardboardbox.md)
 
 ## Properties
 
@@ -62,7 +62,7 @@ public CardboardBoxBehaviour behaviour { get; }
 
 #### Property Value
 
-[CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour)<br>
+[CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour.md)<br>
 
 ### **packagePrefab**
 
@@ -122,7 +122,7 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
-[PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
 
 ### **packageRigidBody**
 
@@ -203,7 +203,7 @@ public CardboardBox(PackageSettings packageSettings)
 
 #### Parameters
 
-`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
 
 ## Methods
 

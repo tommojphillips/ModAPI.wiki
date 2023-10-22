@@ -12,7 +12,7 @@ Represents a callback for bolts.
 public class BoltCallback : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [BoltCallback](./tommojproductions.modapi.attachable.boltcallback)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)
 
 ## Properties
 
@@ -26,7 +26,7 @@ public Bolt bolt { get; internal set; }
 
 #### Property Value
 
-[Bolt](./tommojproductions.modapi.attachable.bolt)<br>
+[Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
 
 ### **boltSize**
 
@@ -38,7 +38,7 @@ public BoltSize boltSize { get; internal set; }
 
 #### Property Value
 
-[BoltSize](./tommojproductions.modapi.attachable.boltsize)<br>
+[BoltSize](./tommojproductions.modapi.attachable.boltsize.md)<br>
 
 ### **highlighted**
 
@@ -54,7 +54,7 @@ public bool highlighted { get; set; }
 
 ### **boltCheck**
 
-Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./tommojproductions.modapi.attachable.boltcallback#boltsize) (if [BoltSize.hand](./tommojproductions.modapi.attachable.boltsize#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
+Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./tommojproductions.modapi.attachable.boltcallback.md#boltsize) (if [BoltSize.hand](./tommojproductions.modapi.attachable.boltsize.md#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
 
 ```csharp
 public bool boltCheck { get; }

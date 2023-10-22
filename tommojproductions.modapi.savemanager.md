@@ -12,7 +12,7 @@ Represents save and load logic.
 public static class SaveManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SaveManager](./tommojproductions.modapi.savemanager)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SaveManager](./tommojproductions.modapi.savemanager.md)
 
 ## Fields
 
@@ -103,7 +103,7 @@ The save type to load.
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part)<br>
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
 The part to use its PartID.
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
@@ -126,7 +126,7 @@ public static T loadValue<T>(Part part, string id, ES2Reader reader)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part)<br>
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
@@ -151,7 +151,7 @@ The save type to Save.
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part)<br>
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
 The part to use its PartID.
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
@@ -172,7 +172,7 @@ public static void saveValue<T>(Part part, string id, T value, ES2Writer writer)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part)<br>
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
@@ -312,7 +312,7 @@ The identifier of the part save info to get.
 
 #### Returns
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
+[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
 found part save info or .
 
 ### **readOrDefault&lt;T&gt;(String, ES2Reader)**
@@ -343,7 +343,7 @@ internal static void savePart(Part part, ES2Writer writer)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part)<br>
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
 
 `writer` ES2Writer<br>
 
@@ -355,7 +355,7 @@ internal static void saveTrigger(Trigger trigger, ES2Writer writer)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger)<br>
+`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
 
 `writer` ES2Writer<br>
 

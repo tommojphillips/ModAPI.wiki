@@ -12,7 +12,7 @@ Represents all console commands for modapi.
 public class ConsoleCommands : MSCLoader.ConsoleCommand
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ConsoleCommand → [ConsoleCommands](./tommojproductions.modapi.consolecommands)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ConsoleCommand → [ConsoleCommands](./tommojproductions.modapi.consolecommands.md)
 
 ## Properties
 

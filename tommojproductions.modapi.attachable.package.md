@@ -12,7 +12,7 @@ Represents a package that can hold multiple parts. Can be unpacked.
 public abstract class Package
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md)
 
 ## Properties
 
@@ -74,7 +74,7 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
-[PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
 
 ### **packageRigidBody**
 
@@ -155,7 +155,7 @@ public Package(PackageSettings packageSettings)
 
 #### Parameters
 
-`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
 
 ## Methods
 

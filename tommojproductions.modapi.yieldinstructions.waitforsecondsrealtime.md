@@ -17,7 +17,7 @@ yield return StartCoroutine(new )
 public class WaitForSecondsRealTime : System.Collections.IEnumerator
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WaitForSecondsRealTime](./tommojproductions.modapi.yieldinstructions.waitforsecondsrealtime)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WaitForSecondsRealTime](./tommojproductions.modapi.yieldinstructions.waitforsecondsrealtime.md)<br>
 Implements [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)
 
 ## Fields

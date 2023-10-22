@@ -12,7 +12,7 @@ Package settings.
 public class PackageSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)
 
 ## Fields
 

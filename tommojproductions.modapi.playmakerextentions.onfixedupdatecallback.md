@@ -12,7 +12,7 @@ Represents the on fixed update state action callback
 public class OnFixedUpdateCallback : FsmStateActionCallback, HutongGames.PlayMaker.IFsmStateAction
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback) → [OnFixedUpdateCallback](./tommojproductions.modapi.playmakerextentions.onfixedupdatecallback)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md) → [OnFixedUpdateCallback](./tommojproductions.modapi.playmakerextentions.onfixedupdatecallback.md)<br>
 Implements IFsmStateAction
 
 ## Fields
@@ -53,7 +53,7 @@ public CallbackType callbackType { get; }
 
 #### Property Value
 
-[CallbackType](./tommojproductions.modapi.callbacktype)<br>
+[CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
 
 ### **Name**
 

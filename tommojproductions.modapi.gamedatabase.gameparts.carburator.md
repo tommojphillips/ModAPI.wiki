@@ -12,7 +12,7 @@ Represents the Stock Carburator game part.
 public class Carburator : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart) → [Carburator](./tommojproductions.modapi.gamedatabase.gameparts.carburator)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [Carburator](./tommojproductions.modapi.gamedatabase.gameparts.carburator.md)
 
 ## Properties
 

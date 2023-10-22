@@ -12,7 +12,7 @@ Represents The Physics Collision Matrix look up table UI logic.
 public class MatrixLookUpTableUI : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [MatrixLookUpTableUI](./tommojproductions.modapi.matrixlookuptableui)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [MatrixLookUpTableUI](./tommojproductions.modapi.matrixlookuptableui.md)
 
 ## Properties
 

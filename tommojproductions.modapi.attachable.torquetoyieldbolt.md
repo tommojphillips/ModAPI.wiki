@@ -14,7 +14,7 @@ Represents a Torque to yield bolt. When this bolt becomes completely tight, it c
 public class TorqueToYieldBolt : Bolt
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt) → [TorqueToYieldBolt](./tommojproductions.modapi.attachable.torquetoyieldbolt)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md) → [TorqueToYieldBolt](./tommojproductions.modapi.attachable.torquetoyieldbolt.md)
 
 ## Fields
 
@@ -38,11 +38,11 @@ public BoltSettings settings { get; }
 
 #### Property Value
 
-[BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
 
 ### **torqueToYieldBolt**
 
-Bolt specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings).
+Bolt specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md).
 
 ```csharp
 public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
@@ -50,7 +50,7 @@ public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
 
 #### Property Value
 
-[TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings)<br>
+[TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)<br>
 
 ### **wait**
 
@@ -207,7 +207,7 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
-[BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
 
 ### **routine**
 
@@ -233,7 +233,7 @@ public TorqueToYieldBolt()
 
 ### **onScrew**
 
-Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt#ontight).
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
 
 ```csharp
 public event Action onScrew;

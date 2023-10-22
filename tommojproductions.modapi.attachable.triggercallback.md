@@ -12,7 +12,7 @@ Represents call back for triggers.
 public class TriggerCallback : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [TriggerCallback](./tommojproductions.modapi.attachable.triggercallback)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [TriggerCallback](./tommojproductions.modapi.attachable.triggercallback.md)
 
 ## Fields
 
@@ -36,7 +36,7 @@ public Part part { get; }
 
 #### Property Value
 
-[Part](./tommojproductions.modapi.attachable.part)<br>
+[Part](./tommojproductions.modapi.attachable.part.md)<br>
 
 ### **trigger**
 
@@ -48,7 +48,7 @@ public Trigger trigger { get; internal set; }
 
 #### Property Value
 
-[Trigger](./tommojproductions.modapi.attachable.trigger)<br>
+[Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
 
 ### **useGUILayout**
 
@@ -148,11 +148,11 @@ internal void setPart(Part part)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part)<br>
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
 
 ### **triggerCheck(Collider, Part&)**
 
-checks all parts that have this trigger to see if  is a [Part](./tommojproductions.modapi.attachable.part) and that it can be installed to this trigger.
+checks all parts that have this trigger to see if  is a [Part](./tommojproductions.modapi.attachable.part.md) and that it can be installed to this trigger.
 
 ```csharp
 protected bool triggerCheck(Collider col, Part& part)
@@ -163,8 +163,8 @@ protected bool triggerCheck(Collider col, Part& part)
 `col` Collider<br>
 The collider that was in the trigger.
 
-`part` [Part&](./tommojproductions.modapi.attachable.part&)<br>
-the [Part](./tommojproductions.modapi.attachable.part) that was in the trigger, null if  wasn't a [Part](./tommojproductions.modapi.attachable.part) or if the part can't be installed to this trigger.
+`part` [Part&](./tommojproductions.modapi.attachable.part&.md)<br>
+the [Part](./tommojproductions.modapi.attachable.part.md) that was in the trigger, null if  wasn't a [Part](./tommojproductions.modapi.attachable.part.md) or if the part can't be installed to this trigger.
 
 #### Returns
 

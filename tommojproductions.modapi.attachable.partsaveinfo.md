@@ -12,7 +12,7 @@ Represents save info about a particluar part.
 public class PartSaveInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)
 
 ## Properties
 
@@ -90,7 +90,7 @@ public PartSaveInfo()
 
 ### **copy()**
 
-Copies fields of [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo) to a new instance and returns.
+Copies fields of [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md) to a new instance and returns.
 
 ```csharp
 public PartSaveInfo copy()
@@ -98,7 +98,7 @@ public PartSaveInfo copy()
 
 #### Returns
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
+[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
 
 ### **copy(PartSaveInfo)**
 
@@ -110,12 +110,12 @@ public static PartSaveInfo copy(PartSaveInfo save)
 
 #### Parameters
 
-`save` [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
+`save` [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
 The save info to replicate
 
 #### Returns
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
+[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
 
 ---
 

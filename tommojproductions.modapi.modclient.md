@@ -14,7 +14,7 @@ Caches references for interacting with My Summer Car and PlayMaker. via Lazy Ini
 public class ModClient
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ModClient](./tommojproductions.modapi.modclient)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ModClient](./tommojproductions.modapi.modclient.md)
 
 ## Fields
 
@@ -30,7 +30,7 @@ public static string VERSION;
 
 ### **instance**
 
-Gets the current [ModClient](./tommojproductions.modapi.modclient) instance.
+Gets the current [ModClient](./tommojproductions.modapi.modclient.md) instance.
 
 ```csharp
 public static ModClient instance { get; }
@@ -38,7 +38,7 @@ public static ModClient instance { get; }
 
 #### Property Value
 
-[ModClient](./tommojproductions.modapi.modclient)<br>
+[ModClient](./tommojproductions.modapi.modclient.md)<br>
 
 ### **assembleAudio**
 
@@ -242,7 +242,7 @@ public static PlayerMode getMode { get; }
 
 #### Property Value
 
-[PlayerMode](./tommojproductions.modapi.playermode)<br>
+[PlayerMode](./tommojproductions.modapi.playermode.md)<br>
 
 ### **loadedParts**
 
@@ -307,7 +307,7 @@ FsmGameObject<br>
 
 ### **isInHandMode**
 
-Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./tommojproductions.modapi.modclient#gethandpickupfsm).Active.
+Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./tommojproductions.modapi.modclient.md#gethandpickupfsm).Active.
 
 ```csharp
 public static bool isInHandMode { get; }
@@ -355,7 +355,7 @@ public static string getModsFolder { get; }
 
 ### **getToolWrenchSize_boltSize**
 
-Cache. gets the currently used wrench size casted to a [BoltSize](./tommojproductions.modapi.attachable.boltsize)
+Cache. gets the currently used wrench size casted to a [BoltSize](./tommojproductions.modapi.attachable.boltsize.md)
 
 ```csharp
 public static BoltSize getToolWrenchSize_boltSize { get; }
@@ -363,7 +363,7 @@ public static BoltSize getToolWrenchSize_boltSize { get; }
 
 #### Property Value
 
-[BoltSize](./tommojproductions.modapi.attachable.boltsize)<br>
+[BoltSize](./tommojproductions.modapi.attachable.boltsize.md)<br>
 
 ### **getToolWrenchSize_float**
 
@@ -519,7 +519,7 @@ public static DevMode devModeBehaviour { get; internal set; }
 
 #### Property Value
 
-[DevMode](./tommojproductions.modapi.devmode)<br>
+[DevMode](./tommojproductions.modapi.devmode.md)<br>
 
 ### **levelManager**
 
@@ -531,7 +531,7 @@ public static LevelManager levelManager { get; internal set; }
 
 #### Property Value
 
-[LevelManager](./tommojproductions.modapi.levelmanager)<br>
+[LevelManager](./tommojproductions.modapi.levelmanager.md)<br>
 
 ### **getBoltManager**
 
@@ -543,7 +543,7 @@ public static BoltManager getBoltManager { get; }
 
 #### Property Value
 
-[BoltManager](./tommojproductions.modapi.attachable.boltmanager)<br>
+[BoltManager](./tommojproductions.modapi.attachable.boltmanager.md)<br>
 
 ### **getInteractionManager**
 
@@ -555,7 +555,7 @@ public static InteractionManager getInteractionManager { get; }
 
 #### Property Value
 
-[InteractionManager](./tommojproductions.modapi.interactions.interactionmanager)<br>
+[InteractionManager](./tommojproductions.modapi.interactions.interactionmanager.md)<br>
 
 ### **getPartManager**
 
@@ -567,7 +567,7 @@ public static PartManager getPartManager { get; }
 
 #### Property Value
 
-[PartManager](./tommojproductions.modapi.attachable.partmanager)<br>
+[PartManager](./tommojproductions.modapi.attachable.partmanager.md)<br>
 
 ### **modapiGo**
 
@@ -711,7 +711,7 @@ the reference of the property to draw.
 
 ### **guiInteract(String, GuiInteractSymbol)**
 
-Displays Interaction text and an optional symbol. Use [ModClient.guiInteractReset()](./tommojproductions.modapi.modclient#guiinteractreset) to reset the gui.
+Displays Interaction text and an optional symbol. Use [ModClient.guiInteractReset()](./tommojproductions.modapi.modclient.md#guiinteractreset) to reset the gui.
 
 ```csharp
 public static void guiInteract(string text, GuiInteractSymbol guiInteractSymbol)
@@ -722,7 +722,7 @@ public static void guiInteract(string text, GuiInteractSymbol guiInteractSymbol)
 `text` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 The text to display.
 
-`guiInteractSymbol` [GuiInteractSymbol](./tommojproductions.modapi.guiinteractsymbol)<br>
+`guiInteractSymbol` [GuiInteractSymbol](./tommojproductions.modapi.guiinteractsymbol.md)<br>
 Whether or not to display a symbol.
 
 ### **guiInteractReset()**
@@ -757,7 +757,7 @@ public static int getMask(LayerMasks[] masks)
 
 #### Parameters
 
-`masks` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+`masks` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
 layermasks
 
 #### Returns
@@ -779,7 +779,7 @@ the type of behaviour to raycast for.
 
 #### Parameters
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -805,7 +805,7 @@ the type of behaviour to raycast for.
 `centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 if true. uses the center of the screen regardless where the mouse is.
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -831,7 +831,7 @@ the type of behaviour to raycast for.
 `maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
 the max distance of the ray.
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -860,7 +860,7 @@ if true. uses the center of the screen regardless where the mouse is.
 `maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
 the max distance of the ray.
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -870,7 +870,7 @@ the instance of  if found. if not returns null.
 
 ### **raycast(RaycastHit&, Single, Boolean, LayerMasks[])**
 
-raycasts. uses cached player camera (see: [ModClient.getPlayerCamera](./tommojproductions.modapi.modclient#getplayercamera)) for improved performace. mod developers using ModAPI are recommended to use this instead of their own  calls.
+raycasts. uses cached player camera (see: [ModClient.getPlayerCamera](./tommojproductions.modapi.modclient.md#getplayercamera)) for improved performace. mod developers using ModAPI are recommended to use this instead of their own  calls.
 
 ```csharp
 public static bool raycast(RaycastHit& raycastHit, float maxDistance, bool centerOfScreen, LayerMasks[] layers)
@@ -887,7 +887,7 @@ the max distance of the ray.
 `centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 if true. uses the center of the screen regardless where the mouse is.
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -923,7 +923,7 @@ internal static void setModApiGo(GameObject gameObject)
 
 ### **refreshCache()**
 
-sets  to null. thus next call to [ModClient.instance](./tommojproductions.modapi.modclient#instance) will create a new instance.
+sets  to null. thus next call to [ModClient.instance](./tommojproductions.modapi.modclient.md#instance) will create a new instance.
 
 ```csharp
 internal static void refreshCache()
@@ -1147,7 +1147,7 @@ public static void drawGamePartInfo(GamePart gp)
 
 #### Parameters
 
-`gp` [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart)<br>
+`gp` [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md)<br>
 
 ### **drawPropertyVector3(String, Vector3&)**
 

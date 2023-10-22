@@ -12,7 +12,7 @@ Represents trigger save info.
 public class TriggerSaveInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)
 
 ## Properties
 
@@ -48,12 +48,12 @@ public static TriggerSaveInfo copy(TriggerSaveInfo save)
 
 #### Parameters
 
-`save` [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo)<br>
+`save` [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)<br>
 The save info to replicate
 
 #### Returns
 
-[TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo)<br>
+[TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)<br>
 
 ---
 

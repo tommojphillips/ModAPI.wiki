@@ -12,7 +12,7 @@ used for mod api loader starting coroutine.
 public class LevelManager : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [LevelManager](./tommojproductions.modapi.levelmanager)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [LevelManager](./tommojproductions.modapi.levelmanager.md)
 
 ## Properties
 

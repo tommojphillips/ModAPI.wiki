@@ -12,13 +12,13 @@ Represents the ModAPI Transition. Transitions the state machine from one state t
 public class Transition
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Transition](./tommojproductions.modapi.statemachine.transition)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Transition](./tommojproductions.modapi.statemachine.transition.md)
 
 ## Fields
 
 ### **condition**
 
-The condition that needs to be met before transitioning to [Transition.toState](./tommojproductions.modapi.statemachine.transition#tostate)
+The condition that needs to be met before transitioning to [Transition.toState](./tommojproductions.modapi.statemachine.transition.md#tostate)
 
 ```csharp
 public Func<bool> condition;
@@ -26,7 +26,7 @@ public Func<bool> condition;
 
 ### **toState**
 
-The [IState](./tommojproductions.modapi.statemachine.istate) to transition to.
+The [IState](./tommojproductions.modapi.statemachine.istate.md) to transition to.
 
 ```csharp
 public IState toState;
@@ -44,7 +44,7 @@ public Transition(IState toState, Func<bool> condition)
 
 #### Parameters
 
-`toState` [IState](./tommojproductions.modapi.statemachine.istate)<br>
+`toState` [IState](./tommojproductions.modapi.statemachine.istate.md)<br>
 The state to transition to.
 
 `condition` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.func-1)<br>

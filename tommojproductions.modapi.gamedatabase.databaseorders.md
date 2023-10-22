@@ -12,7 +12,7 @@ Represents the database orders.
 public class DatabaseOrders
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseOrders](./tommojproductions.modapi.gamedatabase.databaseorders)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseOrders](./tommojproductions.modapi.gamedatabase.databaseorders.md)
 
 ## Constructors
 

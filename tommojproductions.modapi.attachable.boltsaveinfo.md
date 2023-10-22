@@ -12,7 +12,7 @@ Represents the bolt save info class object.
 public class BoltSaveInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BoltSaveInfo](./tommojproductions.modapi.attachable.boltsaveinfo)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BoltSaveInfo](./tommojproductions.modapi.attachable.boltsaveinfo.md)
 
 ## Properties
 

@@ -12,7 +12,7 @@ Represents the on gui fsm state action callback.
 public class OnGuiCallback : FsmStateActionCallback, HutongGames.PlayMaker.IFsmStateAction
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback) → [OnGuiCallback](./tommojproductions.modapi.playmakerextentions.onguicallback)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md) → [OnGuiCallback](./tommojproductions.modapi.playmakerextentions.onguicallback.md)<br>
 Implements IFsmStateAction
 
 ## Fields
@@ -53,7 +53,7 @@ public CallbackType callbackType { get; }
 
 #### Property Value
 
-[CallbackType](./tommojproductions.modapi.callbacktype)<br>
+[CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
 
 ### **Name**
 

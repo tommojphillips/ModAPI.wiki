@@ -781,3 +781,4 @@ Part part = gameobject.AddComponent<Part>();
 part.initPart(triggerData, settings);
 
 ```
+- See [Creating a Part](Creating-a-Part)

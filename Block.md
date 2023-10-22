@@ -8,7 +8,7 @@ reps the block game part.
 public class Block : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [Block](./tommojproductions.modapi.gamedatabase.gameparts.block.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart.md) → [Block](./Block.md)
 
 ## Properties
 

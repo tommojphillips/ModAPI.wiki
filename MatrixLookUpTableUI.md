@@ -8,7 +8,7 @@ Represents The Physics Collision Matrix look up table UI logic.
 public class MatrixLookUpTableUI : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [MatrixLookUpTableUI](./tommojproductions.modapi.matrixlookuptableui.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [MatrixLookUpTableUI](./MatrixLookUpTableUI.md)
 
 ## Properties
 
@@ -20,7 +20,7 @@ public bool useGUILayout { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **enabled**
 
@@ -30,7 +30,7 @@ public bool enabled { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isActiveAndEnabled**
 
@@ -40,7 +40,7 @@ public bool isActiveAndEnabled { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **transform**
 
@@ -70,7 +70,7 @@ public string tag { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **name**
 
@@ -80,7 +80,7 @@ public string name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **hideFlags**
 

@@ -8,8 +8,8 @@ Represents an installable and boltable part.
 public class Part : UnityEngine.MonoBehaviour, IHasBolts
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Part](./tommojproductions.modapi.attachable.part.md)<br>
-Implements [IHasBolts](./tommojproductions.modapi.attachable.ihasbolts.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Part](./Part.md)<br>
+Implements [IHasBolts](./IHasBolts.md)
 
 ## Properties
 
@@ -23,7 +23,7 @@ public PartSaveInfo defaultSaveInfo { get; set; }
 
 #### Property Value
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+[PartSaveInfo](./PartSaveInfo.md)<br>
 
 ### **partSettings**
 
@@ -35,7 +35,7 @@ public PartSettings partSettings { get; }
 
 #### Property Value
 
-[PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+[PartSettings](./PartSettings.md)<br>
 
 ### **partID**
 
@@ -47,7 +47,7 @@ public string partID { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **bolted**
 
@@ -59,7 +59,7 @@ public bool bolted { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **installed**
 
@@ -71,7 +71,7 @@ public bool installed { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **hasBolts**
 
@@ -83,7 +83,7 @@ public bool hasBolts { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **hasAnyBolts**
 
@@ -95,7 +95,7 @@ public bool hasAnyBolts { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **inherentlyPickedUp**
 
@@ -107,7 +107,7 @@ public bool inherentlyPickedUp { get; internal set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **pickedUp**
 
@@ -119,7 +119,7 @@ public bool pickedUp { get; internal set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **inTrigger**
 
@@ -131,7 +131,7 @@ public bool inTrigger { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **tightnessStep**
 
@@ -143,11 +143,11 @@ public float tightnessStep { get; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **maxTightnessTotal**
 
-Represents max tightness of all bolts.(8 * [Part.bolts](./tommojproductions.modapi.attachable.part.md#bolts).Length). if any present on part. ([Part.hasBolts](./tommojproductions.modapi.attachable.part.md#hasbolts))
+Represents max tightness of all bolts.(8 * [Part.bolts](./Part.md#bolts).Length). if any present on part. ([Part.hasBolts](./Part.md#hasbolts))
 
 ```csharp
 public float maxTightnessTotal { get; }
@@ -155,11 +155,11 @@ public float maxTightnessTotal { get; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **tightnessTotal**
 
-Represents tightness of all bolts ([BoltSaveInfo.boltTightness](./tommojproductions.modapi.attachable.boltsaveinfo.md#bolttightness) * [Part.bolts](./tommojproductions.modapi.attachable.part.md#bolts).Length). if any present on part. ([Part.hasBolts](./tommojproductions.modapi.attachable.part.md#hasbolts))
+Represents tightness of all bolts ([BoltSaveInfo.boltTightness](./BoltSaveInfo.md#bolttightness) * [Part.bolts](./Part.md#bolts).Length). if any present on part. ([Part.hasBolts](./Part.md#hasbolts))
 
 ```csharp
 public float tightnessTotal { get; }
@@ -167,7 +167,7 @@ public float tightnessTotal { get; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **cachedMass**
 
@@ -179,7 +179,7 @@ public float cachedMass { get; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **bolts**
 
@@ -191,7 +191,7 @@ public Bolt[] bolts { get; }
 
 #### Property Value
 
-[Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+[Bolt[]](./Bolt[].md)<br>
 
 ### **boltParent**
 
@@ -207,7 +207,7 @@ GameObject<br>
 
 ### **triggerData**
 
-Represents the Parts Trigger type. The part will be installable to any Trigger with the same trigger type. ([TriggerData](./tommojproductions.modapi.attachable.triggerdata.md))
+Represents the Parts Trigger type. The part will be installable to any Trigger with the same trigger type. ([TriggerData](./TriggerData.md))
 
 ```csharp
 public TriggerData triggerData { get; }
@@ -215,11 +215,11 @@ public TriggerData triggerData { get; }
 
 #### Property Value
 
-[TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)<br>
+[TriggerData](./TriggerData.md)<br>
 
 ### **joint**
 
-Represents the fixed joint when using [AssembleType.joint](./tommojproductions.modapi.attachable.assembletype.md#joint) and installed.
+Represents the fixed joint when using [AssembleType.joint](./AssembleType.md#joint) and installed.
 
 ```csharp
 public FixedJoint joint { get; }
@@ -251,7 +251,7 @@ public Trigger installPoint { get; }
 
 #### Property Value
 
-[Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+[Trigger](./Trigger.md)<br>
 
 ### **transform**
 
@@ -285,7 +285,7 @@ public bool useGUILayout { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **enabled**
 
@@ -295,7 +295,7 @@ public bool enabled { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isActiveAndEnabled**
 
@@ -305,7 +305,7 @@ public bool isActiveAndEnabled { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **transform**
 
@@ -335,7 +335,7 @@ public string tag { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **name**
 
@@ -345,7 +345,7 @@ public string name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **hideFlags**
 
@@ -377,7 +377,7 @@ protected void OnJointBreak(float breakForce)
 
 #### Parameters
 
-`breakForce` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`breakForce` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **partInTrigger(Trigger)**
 
@@ -389,12 +389,12 @@ public IEnumerator partInTrigger(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./Trigger.md)<br>
 The trigger callback that invoked this call.
 
 #### Returns
 
-[IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)<br>
+[IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
 
 ### **initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])**
 
@@ -406,16 +406,16 @@ public void initPart(PartSaveInfo saveInfo, TriggerData triggerData, PartSetting
 
 #### Parameters
 
-`saveInfo` [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+`saveInfo` [PartSaveInfo](./PartSaveInfo.md)<br>
 The save info to load this part with.
 
-`triggerData` [TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)<br>
+`triggerData` [TriggerData](./TriggerData.md)<br>
 The Trigger Data. This Part can be installed to triggers that have the same Trigger Data.
 
-`partSettingsRef` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+`partSettingsRef` [PartSettings](./PartSettings.md)<br>
 The part settings to load this part with.
 
-`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`boltRefs` [Bolt[]](./Bolt[].md)<br>
 The bolts for this part
 
 ### **initPart(TriggerData, PartSettings, Bolt[])**
@@ -428,13 +428,13 @@ public void initPart(TriggerData triggerData, PartSettings partSettingsRef, Bolt
 
 #### Parameters
 
-`triggerData` [TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)<br>
+`triggerData` [TriggerData](./TriggerData.md)<br>
 The Trigger Data. This Part can be installed to triggers that have the same Trigger Data.
 
-`partSettingsRef` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+`partSettingsRef` [PartSettings](./PartSettings.md)<br>
 The part settings to load this part with.
 
-`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`boltRefs` [Bolt[]](./Bolt[].md)<br>
 The bolts for this part
 
 ### **initPart(PartInitData)**
@@ -447,7 +447,7 @@ public void initPart(PartInitData data)
 
 #### Parameters
 
-`data` [PartInitData](./tommojproductions.modapi.attachable.partinitdata.md)<br>
+`data` [PartInitData](./PartInitData.md)<br>
 The data to load this part with.
 
 ### **assemble(Trigger, Boolean)**
@@ -460,10 +460,10 @@ public void assemble(Trigger installPoint, bool playSound)
 
 #### Parameters
 
-`installPoint` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`installPoint` [Trigger](./Trigger.md)<br>
 The install point
 
-`playSound` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`playSound` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Play assemble sound?
 
 ### **disassemble(Boolean)**
@@ -476,7 +476,7 @@ public void disassemble(bool playSound)
 
 #### Parameters
 
-`playSound` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`playSound` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **getSaveInfo(Boolean)**
 
@@ -488,11 +488,11 @@ public PartSaveInfo getSaveInfo(bool getBoltInfo)
 
 #### Parameters
 
-`getBoltInfo` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`getBoltInfo` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 #### Returns
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+[PartSaveInfo](./PartSaveInfo.md)<br>
 
 ### **enableDisassembleLogic(Boolean)**
 
@@ -504,7 +504,7 @@ public void enableDisassembleLogic(bool active)
 
 #### Parameters
 
-`active` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`active` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 active or not [part]
 
 ### **cacheRigidbody()**
@@ -525,7 +525,7 @@ public void makePartPickable(bool pickable)
 
 #### Parameters
 
-`pickable` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`pickable` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Make part pickable?
 
 ### **resetBoltTightness()**
@@ -554,11 +554,11 @@ public bool doesSaveDataExist()
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **vaildiatePart(PartSettings)**
 
-Vaildates the part and reports to mod console. called at: [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./tommojproductions.modapi.attachable.part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt).
+Vaildates the part and reports to mod console. called at: [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./Part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt).
 
 ```csharp
 protected void vaildiatePart(PartSettings partSettings)
@@ -566,11 +566,11 @@ protected void vaildiatePart(PartSettings partSettings)
 
 #### Parameters
 
-`partSettings` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+`partSettings` [PartSettings](./PartSettings.md)<br>
 
 ### **updateTotalBoltTightness()**
 
-Updates  from current state of . see: [BoltSaveInfo.boltTightness](./tommojproductions.modapi.attachable.boltsaveinfo.md#bolttightness) and [BoltSaveInfo.addNutTightness](./tommojproductions.modapi.attachable.boltsaveinfo.md#addnuttightness)
+Updates  from current state of . see: [BoltSaveInfo.boltTightness](./BoltSaveInfo.md#bolttightness) and [BoltSaveInfo.addNutTightness](./BoltSaveInfo.md#addnuttightness)
 
 ```csharp
 protected internal void updateTotalBoltTightness()
@@ -594,9 +594,9 @@ protected internal void updateJointBreakForce()
 
 ### **boltTightnessCheck()**
 
-checks all bolts for their [Bolt.tightness](./tommojproductions.modapi.attachable.bolt.md#tightness).
- invokes, [Part.enableDisassembleLogic(Boolean)](./tommojproductions.modapi.attachable.part.md#enabledisassemblelogicboolean) and
- invokes [Part.onPartBolted](./tommojproductions.modapi.attachable.part.md#onpartbolted), [Part.onPartUnBolted](./tommojproductions.modapi.attachable.part.md#onpartunbolted) events.
+checks all bolts for their [Bolt.tightness](./Bolt.md#tightness).
+ invokes, [Part.enableDisassembleLogic(Boolean)](./Part.md#enabledisassemblelogicboolean) and
+ invokes [Part.onPartBolted](./Part.md#onpartbolted), [Part.onPartUnBolted](./Part.md#onpartunbolted) events.
 
 ```csharp
 protected void boltTightnessCheck()
@@ -612,12 +612,12 @@ protected bool vaildiateBolts(Bolt[] boltRefs)
 
 #### Parameters
 
-`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`boltRefs` [Bolt[]](./Bolt[].md)<br>
 the bolt refs to vaildiate.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 True if no issues were detected with the bolt references.
 
 ### **colliderCheck(Trigger)**
@@ -630,16 +630,16 @@ protected bool colliderCheck(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./Trigger.md)<br>
 the trigger.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **holdingCheck(Trigger)**
 
-Represents the holding check for a [Part](./tommojproductions.modapi.attachable.part.md). Used for starting and checking trigger routine. [Part.partInTrigger(Trigger)](./tommojproductions.modapi.attachable.part.md#partintriggertrigger)
+Represents the holding check for a [Part](./Part.md). Used for starting and checking trigger routine. [Part.partInTrigger(Trigger)](./Part.md#partintriggertrigger)
 
 ```csharp
 protected bool holdingCheck(Trigger trigger)
@@ -647,12 +647,12 @@ protected bool holdingCheck(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./Trigger.md)<br>
 The trigger
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **initBolts(Bolt[])**
 
@@ -664,7 +664,7 @@ public void initBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`bolts` [Bolt[]](./Bolt[].md)<br>
 
 ### **onTriggerEnter(Trigger)**
 
@@ -676,7 +676,7 @@ protected internal void onTriggerEnter(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./Trigger.md)<br>
 the trigger callback that invoked this.
 
 ### **onTriggerExit(Trigger)**
@@ -689,7 +689,7 @@ protected internal void onTriggerExit(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./Trigger.md)<br>
 the trigger callback that invoked this.
 
 ### **boltOnScrew()**
@@ -732,11 +732,11 @@ internal static bool <disassemble>g__func|117_1(Bolt b)
 
 #### Parameters
 
-`b` [Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+`b` [Bolt](./Bolt.md)<br>
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ## Events
 

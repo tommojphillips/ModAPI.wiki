@@ -8,7 +8,7 @@ Represents the on update fsm state action callback.
 public class OnUpdateCallback : FsmStateActionCallback, HutongGames.PlayMaker.IFsmStateAction
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md) → [OnUpdateCallback](./tommojproductions.modapi.playmakerextentions.onupdatecallback.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → FsmStateAction → [FsmStateActionCallback](./FsmStateActionCallback.md) → [OnUpdateCallback](./OnUpdateCallback.md)<br>
 Implements IFsmStateAction
 
 ## Fields
@@ -49,7 +49,7 @@ public CallbackType callbackType { get; }
 
 #### Property Value
 
-[CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+[CallbackType](./CallbackType.md)<br>
 
 ### **Name**
 
@@ -59,7 +59,7 @@ public string Name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **Fsm**
 
@@ -99,7 +99,7 @@ public bool Enabled { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **IsOpen**
 
@@ -109,7 +109,7 @@ public bool IsOpen { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **Entered**
 
@@ -119,7 +119,7 @@ public bool Entered { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **Finished**
 
@@ -129,7 +129,7 @@ public bool Finished { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **Active**
 
@@ -139,7 +139,7 @@ public bool Active { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ## Constructors
 
@@ -153,10 +153,10 @@ public OnUpdateCallback(Action onUpdateAction, bool everyFrame)
 
 #### Parameters
 
-`onUpdateAction` [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action)<br>
+`onUpdateAction` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 the action to perfrom on update.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 should this on update call be invoked every frame?
 
 ### **OnUpdateCallback(Func&lt;Boolean&gt;, Boolean)**
@@ -169,10 +169,10 @@ public OnUpdateCallback(Func<bool> func, bool everyFrame)
 
 #### Parameters
 
-`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.func-1)<br>
+`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
 the action to perfrom on update. return weather this state action is finished or not.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 should this on update call be invoked every frame?
 
 ## Methods

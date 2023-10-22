@@ -2,192 +2,192 @@
 
 ## TommoJProductions.ModApi
 
-[CallbackType](./tommojproductions.modapi.callbacktype.md)
+[CallbackType](./CallbackType.md)
 
-[ConsoleCommands](./tommojproductions.modapi.consolecommands.md)
+[ConsoleCommands](./ConsoleCommands.md)
 
-[Databases](./tommojproductions.modapi.databases.md)
+[Databases](./Databases.md)
 
-[DevMode](./tommojproductions.modapi.devmode.md)
+[DevMode](./DevMode.md)
 
-[GuiInteractSymbol](./tommojproductions.modapi.guiinteractsymbol.md)
+[GuiInteractSymbol](./GuiInteractSymbol.md)
 
-[InjectType](./tommojproductions.modapi.injecttype.md)
+[InjectType](./InjectType.md)
 
-[LayerMasks](./tommojproductions.modapi.layermasks.md)
+[LayerMasks](./LayerMasks.md)
 
-[LevelManager](./tommojproductions.modapi.levelmanager.md)
+[LevelManager](./LevelManager.md)
 
-[MatrixLookUpTableUI](./tommojproductions.modapi.matrixlookuptableui.md)
+[MatrixLookUpTableUI](./MatrixLookUpTableUI.md)
 
-[ModApiExtentions](./tommojproductions.modapi.modapiextentions.md)
+[ModApiExtentions](./ModApiExtentions.md)
 
-[ModApiLoader](./tommojproductions.modapi.modapiloader.md)
+[ModApiLoader](./ModApiLoader.md)
 
-[ModClient](./tommojproductions.modapi.modclient.md)
+[ModClient](./ModClient.md)
 
-[PhysicsMatrix](./tommojproductions.modapi.physicsmatrix.md)
+[PhysicsMatrix](./PhysicsMatrix.md)
 
-[PhysicsMatrixUI](./tommojproductions.modapi.physicsmatrixui.md)
+[PhysicsMatrixUI](./PhysicsMatrixUI.md)
 
-[PlayerMode](./tommojproductions.modapi.playermode.md)
+[PlayerMode](./PlayerMode.md)
 
-[RigidbodySettings](./tommojproductions.modapi.rigidbodysettings.md)
+[RigidbodySettings](./RigidbodySettings.md)
 
-[saveDataNotFoundException](./tommojproductions.modapi.savedatanotfoundexception.md)
+[saveDataNotFoundException](./saveDataNotFoundException.md)
 
-[SaveManager](./tommojproductions.modapi.savemanager.md)
+[SaveManager](./SaveManager.md)
 
-[ToolTip](./tommojproductions.modapi.tooltip.md)
+[ToolTip](./ToolTip.md)
 
-[ToolTipManager](./tommojproductions.modapi.tooltipmanager.md)
+[ToolTipManager](./ToolTipManager.md)
 
-[Vector3Info](./tommojproductions.modapi.vector3info.md)
+[Vector3Info](./Vector3Info.md)
 
-[VersionInfo](./tommojproductions.modapi.versioninfo.md)
+[VersionInfo](./VersionInfo.md)
 
 ## TommoJProductions.ModApi.Attachable
 
-[AssembleType](./tommojproductions.modapi.attachable.assembletype.md)
+[AssembleType](./AssembleType.md)
 
-[AssemblyTypeJointSettings](./tommojproductions.modapi.attachable.assemblytypejointsettings.md)
+[AssemblyTypeJointSettings](./AssemblyTypeJointSettings.md)
 
-[BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings.md)
+[BaseBoltSettings](./BaseBoltSettings.md)
 
-[Bolt](./tommojproductions.modapi.attachable.bolt.md)
+[Bolt](./Bolt.md)
 
-[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)
+[BoltCallback](./BoltCallback.md)
 
-[BoltManager](./tommojproductions.modapi.attachable.boltmanager.md)
+[BoltManager](./BoltManager.md)
 
-[BoltSaveInfo](./tommojproductions.modapi.attachable.boltsaveinfo.md)
+[BoltSaveInfo](./BoltSaveInfo.md)
 
-[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)
+[BoltSettings](./BoltSettings.md)
 
-[BoltSize](./tommojproductions.modapi.attachable.boltsize.md)
+[BoltSize](./BoltSize.md)
 
-[BoltType](./tommojproductions.modapi.attachable.bolttype.md)
+[BoltType](./BoltType.md)
 
-[BoltWithNut](./tommojproductions.modapi.attachable.boltwithnut.md)
+[BoltWithNut](./BoltWithNut.md)
 
-[BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)
+[BoltWithNutSettings](./BoltWithNutSettings.md)
 
-[CardboardBox](./tommojproductions.modapi.attachable.cardboardbox.md)
+[CardboardBox](./CardboardBox.md)
 
-[CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour.md)
+[CardboardBoxBehaviour](./CardboardBoxBehaviour.md)
 
-[CollisionSettings](./tommojproductions.modapi.attachable.collisionsettings.md)
+[CollisionSettings](./CollisionSettings.md)
 
-[Crate](./tommojproductions.modapi.attachable.crate.md)
+[Crate](./Crate.md)
 
-[CratePanel](./tommojproductions.modapi.attachable.cratepanel.md)
+[CratePanel](./CratePanel.md)
 
-[DisassembleBehaviour](./tommojproductions.modapi.attachable.disassemblebehaviour.md)
+[DisassembleBehaviour](./DisassembleBehaviour.md)
 
-[IHasBolts](./tommojproductions.modapi.attachable.ihasbolts.md)
+[IHasBolts](./IHasBolts.md)
 
-[Package](./tommojproductions.modapi.attachable.package.md)
+[Package](./Package.md)
 
-[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)
+[PackageSettings](./PackageSettings.md)
 
-[Part](./tommojproductions.modapi.attachable.part.md)
+[Part](./Part.md)
 
-[PartInitData](./tommojproductions.modapi.attachable.partinitdata.md)
+[PartInitData](./PartInitData.md)
 
-[PartManager](./tommojproductions.modapi.attachable.partmanager.md)
+[PartManager](./PartManager.md)
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)
+[PartSaveInfo](./PartSaveInfo.md)
 
-[PartSettings](./tommojproductions.modapi.attachable.partsettings.md)
+[PartSettings](./PartSettings.md)
 
-[PryBehaviour](./tommojproductions.modapi.attachable.prybehaviour.md)
+[PryBehaviour](./PryBehaviour.md)
 
-[TorqueToYieldBolt](./tommojproductions.modapi.attachable.torquetoyieldbolt.md)
+[TorqueToYieldBolt](./TorqueToYieldBolt.md)
 
-[TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)
+[TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)
 
-[Trigger](./tommojproductions.modapi.attachable.trigger.md)
+[Trigger](./Trigger.md)
 
-[TriggerCallback](./tommojproductions.modapi.attachable.triggercallback.md)
+[TriggerCallback](./TriggerCallback.md)
 
-[TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)
+[TriggerData](./TriggerData.md)
 
-[TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)
+[TriggerSaveInfo](./TriggerSaveInfo.md)
 
-[TriggerSettings](./tommojproductions.modapi.attachable.triggersettings.md)
+[TriggerSettings](./TriggerSettings.md)
 
 ## TommoJProductions.ModApi.GameDatabase
 
-[Battery](./tommojproductions.modapi.gamedatabase.battery.md)
+[Battery](./Battery.md)
 
-[Database](./tommojproductions.modapi.gamedatabase.database.md)
+[Database](./Database.md)
 
-[DatabaseMechanics](./tommojproductions.modapi.gamedatabase.databasemechanics.md)
+[DatabaseMechanics](./DatabaseMechanics.md)
 
-[DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor.md)
+[DatabaseMotor](./DatabaseMotor.md)
 
-[DatabaseOrders](./tommojproductions.modapi.gamedatabase.databaseorders.md)
+[DatabaseOrders](./DatabaseOrders.md)
 
-[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)
+[DatabaseVehicle](./DatabaseVehicle.md)
 
-[DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md)
+[DatabaseVehicles](./DatabaseVehicles.md)
 
-[Satsuma](./tommojproductions.modapi.gamedatabase.satsuma.md)
+[Satsuma](./Satsuma.md)
 
-[Status](./tommojproductions.modapi.gamedatabase.status.md)
+[Status](./Status.md)
 
 ## TommoJProductions.ModApi.GameDatabase.GameParts
 
-[Block](./tommojproductions.modapi.gamedatabase.gameparts.block.md)
+[Block](./Block.md)
 
-[CamshaftGear](./tommojproductions.modapi.gamedatabase.gameparts.camshaftgear.md)
+[CamshaftGear](./CamshaftGear.md)
 
-[Carburator](./tommojproductions.modapi.gamedatabase.gameparts.carburator.md)
+[Carburator](./Carburator.md)
 
-[Distributor](./tommojproductions.modapi.gamedatabase.gameparts.distributor.md)
+[Distributor](./Distributor.md)
 
-[GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md)
+[GamePart](./GamePart.md)
 
-[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)
+[GamePartTime](./GamePartTime.md)
 
-[GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear.md)
+[GamePartWear](./GamePartWear.md)
 
-[OilPan](./tommojproductions.modapi.gamedatabase.gameparts.oilpan.md)
+[OilPan](./OilPan.md)
 
-[RockerShaft](./tommojproductions.modapi.gamedatabase.gameparts.rockershaft.md)
+[RockerShaft](./RockerShaft.md)
 
 ## TommoJProductions.ModApi.Interactions
 
-[Interaction](./tommojproductions.modapi.interactions.interaction.md)
+[Interaction](./Interaction.md)
 
-[InteractionManager](./tommojproductions.modapi.interactions.interactionmanager.md)
+[InteractionManager](./InteractionManager.md)
 
-[InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast.md)
+[InteractionRaycast](./InteractionRaycast.md)
 
 ## TommoJProductions.ModApi.PlaymakerExtentions
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)
+[FsmStateActionCallback](./FsmStateActionCallback.md)
 
-[OnEnterCallback](./tommojproductions.modapi.playmakerextentions.onentercallback.md)
+[OnEnterCallback](./OnEnterCallback.md)
 
-[OnFixedUpdateCallback](./tommojproductions.modapi.playmakerextentions.onfixedupdatecallback.md)
+[OnFixedUpdateCallback](./OnFixedUpdateCallback.md)
 
-[OnGuiCallback](./tommojproductions.modapi.playmakerextentions.onguicallback.md)
+[OnGuiCallback](./OnGuiCallback.md)
 
-[OnUpdateCallback](./tommojproductions.modapi.playmakerextentions.onupdatecallback.md)
+[OnUpdateCallback](./OnUpdateCallback.md)
 
 ## TommoJProductions.ModApi.StateMachine
 
-[IState](./tommojproductions.modapi.statemachine.istate.md)
+[IState](./IState.md)
 
-[StateMachine](./tommojproductions.modapi.statemachine.statemachine.md)
+[StateMachine](./StateMachine.md)
 
-[Transition](./tommojproductions.modapi.statemachine.transition.md)
+[Transition](./Transition.md)
 
 ## TommoJProductions.ModApi.YieldInstructions
 
-[WaitForSecondsRealTime](./tommojproductions.modapi.yieldinstructions.waitforsecondsrealtime.md)
+[WaitForSecondsRealTime](./WaitForSecondsRealTime.md)
 
-[WaitUntil](./tommojproductions.modapi.yieldinstructions.waituntil.md)
+[WaitUntil](./WaitUntil.md)
 
-[WaitWhile](./tommojproductions.modapi.yieldinstructions.waitwhile.md)
+[WaitWhile](./WaitWhile.md)

@@ -6,7 +6,7 @@ Namespace: TommoJProductions.ModApi.Attachable
 public class DisassembleBehaviour : TommoJProductions.ModApi.Interactions.InteractionRaycast
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./tommojproductions.modapi.interactions.interaction.md) → [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast.md) → [DisassembleBehaviour](./tommojproductions.modapi.attachable.disassemblebehaviour.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction.md) → [InteractionRaycast](./InteractionRaycast.md) → [DisassembleBehaviour](./DisassembleBehaviour.md)
 
 ## Fields
 
@@ -28,7 +28,7 @@ public static bool guiCheck { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **interactionString**
 
@@ -40,7 +40,7 @@ public string interactionString { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **useGUILayout**
 
@@ -50,7 +50,7 @@ public bool useGUILayout { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **enabled**
 
@@ -60,7 +60,7 @@ public bool enabled { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isActiveAndEnabled**
 
@@ -70,7 +70,7 @@ public bool isActiveAndEnabled { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **transform**
 
@@ -100,7 +100,7 @@ public string tag { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **name**
 
@@ -110,7 +110,7 @@ public string name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **hideFlags**
 
@@ -159,7 +159,7 @@ public void onInteractionExit()
 ### **colliderCheck()**
 
 Checks if the player is looking at a collider. (eg =&gt; parts collider). used for disassemble logic.
- if [PartSettings.disassembleCollider](./tommojproductions.modapi.attachable.partsettings.md#disassemblecollider) does not equal , uses that collider, otherwise uses the parts collider.
+ if [PartSettings.disassembleCollider](./PartSettings.md#disassemblecollider) does not equal , uses that collider, otherwise uses the parts collider.
 
 ```csharp
 protected bool colliderCheck()
@@ -167,4 +167,4 @@ protected bool colliderCheck()
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>

@@ -8,7 +8,7 @@ Namespace: TommoJProductions.ModApi.Attachable
 public class BoltWithNut : Bolt
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md) → [BoltWithNut](./tommojproductions.modapi.attachable.boltwithnut.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bolt](./Bolt.md) → [BoltWithNut](./BoltWithNut.md)
 
 ## Fields
 
@@ -32,7 +32,7 @@ public Bolt nut { get; }
 
 #### Property Value
 
-[Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+[Bolt](./Bolt.md)<br>
 
 ### **settings**
 
@@ -44,11 +44,11 @@ public BoltSettings settings { get; }
 
 #### Property Value
 
-[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+[BoltSettings](./BoltSettings.md)<br>
 
 ### **boltWithNutSettings**
 
-Bolt with Nut specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md).
+Bolt with Nut specific settings. derived from [BoltSettings](./BoltSettings.md).
 
 ```csharp
 public BoltWithNutSettings boltWithNutSettings { get; }
@@ -56,7 +56,7 @@ public BoltWithNutSettings boltWithNutSettings { get; }
 
 #### Property Value
 
-[BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+[BoltWithNutSettings](./BoltWithNutSettings.md)<br>
 
 ### **tightness**
 
@@ -68,7 +68,7 @@ public int tightness { get; set; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **maxTightness**
 
@@ -80,7 +80,7 @@ public int maxTightness { get; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **wait**
 
@@ -93,7 +93,7 @@ public bool wait { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **scrollInput**
 
@@ -105,7 +105,7 @@ public int scrollInput { get; set; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **isTight**
 
@@ -117,7 +117,7 @@ public bool isTight { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isLoose**
 
@@ -129,7 +129,7 @@ public bool isLoose { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **startPosition**
 
@@ -189,7 +189,7 @@ public string boltID { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **model**
 
@@ -213,7 +213,7 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
-[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+[BoltCallback](./BoltCallback.md)<br>
 
 ### **routine**
 
@@ -239,7 +239,7 @@ public BoltWithNut(BoltWithNutSettings settings, Vector3 position, Vector3 euler
 
 #### Parameters
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -258,10 +258,10 @@ public BoltWithNut(int tightness, BoltWithNutSettings settings, Vector3 position
 
 #### Parameters
 
-`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The the tightness of the bolt.
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -280,7 +280,7 @@ public BoltWithNut(BoltWithNutSettings settings, Vector3 position, Vector3 euler
 
 #### Parameters
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -289,7 +289,7 @@ the position of the bolt
 `eulerAngles` Vector3<br>
 the rotation of the bolt.
 
-`nutOffsetOverride` [Nullable&lt;Single&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.nullable-1)<br>
+`nutOffsetOverride` [Nullable&lt;Single&gt;](https://docs.microsoft.com/en-us/dotnet/api/Nullable`1)<br>
 the nut offset overload
 
 ### **BoltWithNut(Int32, BoltWithNutSettings, Vector3, Vector3, Nullable&lt;Single&gt;)**
@@ -302,10 +302,10 @@ public BoltWithNut(int tightness, BoltWithNutSettings settings, Vector3 position
 
 #### Parameters
 
-`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The the tightness of the bolt.
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -314,7 +314,7 @@ the position of the bolt
 `eulerAngles` Vector3<br>
 the rotation of the bolt.
 
-`nutOffsetOverride` [Nullable&lt;Single&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.nullable-1)<br>
+`nutOffsetOverride` [Nullable&lt;Single&gt;](https://docs.microsoft.com/en-us/dotnet/api/Nullable`1)<br>
 the nut offset overload
 
 ## Methods
@@ -330,7 +330,7 @@ Initializes this bolt. assigns field values with an option of setting a overload
 
 #### Parameters
 
-`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
 The settings for the bolt.
 
 `position` Vector3<br>
@@ -339,10 +339,10 @@ the position of the bolt
 `eulerAngles` Vector3<br>
 the rotation of the bolt.
 
-`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The the tightness of the bolt.
 
-`nutOffsetOverride` [Nullable&lt;Single&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.nullable-1)<br>
+`nutOffsetOverride` [Nullable&lt;Single&gt;](https://docs.microsoft.com/en-us/dotnet/api/Nullable`1)<br>
 the nut offset overload
 
 ### **createBolt(Int32, Transform)**
@@ -355,7 +355,7 @@ public void createBolt(int tightness, Transform parent)
 
 #### Parameters
 
-`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 bolt tightness
 
 `parent` Transform<br>
@@ -371,7 +371,7 @@ public void activateBolt(bool active)
 
 #### Parameters
 
-`active` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`active` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Activate the bolt or not.
 
 ### **updateModelPosition()**
@@ -386,7 +386,7 @@ public void updateModelPosition()
 
 ### **onScrew**
 
-Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt.md#onloose), [Bolt.onTight](./Bolt.md#ontight).
 
 ```csharp
 public event Action onScrew;

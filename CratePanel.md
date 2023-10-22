@@ -8,7 +8,7 @@ Represents a crate panel.
 public class CratePanel
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CratePanel](./tommojproductions.modapi.attachable.cratepanel.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [CratePanel](./CratePanel.md)
 
 ## Fields
 

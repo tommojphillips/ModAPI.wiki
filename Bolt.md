@@ -8,7 +8,7 @@ The Base Bolt. All basic bolt function of a bolt. Overridable.
 public class Bolt
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bolt](./Bolt.md)
 
 ## Fields
 
@@ -48,7 +48,7 @@ public BoltSettings settings { get; protected set; }
 
 #### Property Value
 
-[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+[BoltSettings](./BoltSettings.md)<br>
 
 ### **wait**
 
@@ -61,7 +61,7 @@ public bool wait { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **scrollInput**
 
@@ -73,7 +73,7 @@ public int scrollInput { get; set; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **tightness**
 
@@ -85,7 +85,7 @@ public int tightness { get; set; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **isTight**
 
@@ -97,7 +97,7 @@ public bool isTight { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isLoose**
 
@@ -109,7 +109,7 @@ public bool isLoose { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **startPosition**
 
@@ -169,7 +169,7 @@ public int maxTightness { get; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **boltID**
 
@@ -181,7 +181,7 @@ public string boltID { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **model**
 
@@ -205,7 +205,7 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
-[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+[BoltCallback](./BoltCallback.md)<br>
 
 ### **routine**
 
@@ -237,7 +237,7 @@ public Bolt(BoltSettings settings, Vector3 position, Vector3 eulerAngles)
 
 #### Parameters
 
-`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+`settings` [BoltSettings](./BoltSettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -256,10 +256,10 @@ public Bolt(int tightness, BoltSettings settings, Vector3 position, Vector3 eule
 
 #### Parameters
 
-`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The the tightness of the bolt.
 
-`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+`settings` [BoltSettings](./BoltSettings.md)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -280,15 +280,15 @@ Waits specified time then updates model transform, invokes events, plays bolt so
 
 #### Parameters
 
-`waitTime` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`waitTime` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the wait time.
 
-`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the tightness.
 
 #### Returns
 
-[IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)<br>
+[IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
 USAGE:
 
 ### **boltFunction(BoltCallback)**
@@ -301,12 +301,12 @@ The bolt logic. runs continuously while looking at the bolt. Stops every bolt fr
 
 #### Parameters
 
-`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+`bcb` [BoltCallback](./BoltCallback.md)<br>
 The callback that invoked this.
 
 #### Returns
 
-[IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)<br>
+[IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
 USAGE:
 
 ### **stepTightness(Int32)**
@@ -319,12 +319,12 @@ public int stepTightness(int direction)
 
 #### Parameters
 
-`direction` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`direction` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 Increase or decrease the tightness.
 
 #### Returns
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **init(Int32, BoltSettings, Vector3, Vector3)**
 
@@ -336,10 +336,10 @@ public void init(int tightness, BoltSettings baseSettings, Vector3 position, Vec
 
 #### Parameters
 
-`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The tightness of the bolt.
 
-`baseSettings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+`baseSettings` [BoltSettings](./BoltSettings.md)<br>
 the bolt settings.
 
 `position` Vector3<br>
@@ -366,7 +366,7 @@ public void setTightnessAndUpdateModel(int tightnessValue)
 
 #### Parameters
 
-`tightnessValue` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`tightnessValue` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 bolt tightness
 
 ### **updateModelPosition()**
@@ -387,7 +387,7 @@ public void createBolt(int tightness, Transform parent)
 
 #### Parameters
 
-`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 bolt tightness
 
 `parent` Transform<br>
@@ -411,7 +411,7 @@ public void activateBolt(bool active)
 
 #### Parameters
 
-`active` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`active` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 activate or not.
 
 ### **enableBoltLogic(Boolean)**
@@ -424,12 +424,12 @@ public void enableBoltLogic(bool enabled)
 
 #### Parameters
 
-`enabled` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`enabled` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Set enabled or not
 
 ### **bcb_mouseEnter(BoltCallback)**
 
-On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt.md#routine) to that coroutine.
+On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./Bolt.md#routine) to that coroutine.
 
 ```csharp
 public void bcb_mouseEnter(BoltCallback bcb)
@@ -437,12 +437,12 @@ public void bcb_mouseEnter(BoltCallback bcb)
 
 #### Parameters
 
-`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+`bcb` [BoltCallback](./BoltCallback.md)<br>
 The callback that invoked the bolt mouse enter event.
 
 ### **bcb_mouseExit(BoltCallback)**
 
-On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt.md#routine) to .
+On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./Bolt.md#routine) to .
 
 ```csharp
 public void bcb_mouseExit(BoltCallback bcb)
@@ -450,12 +450,12 @@ public void bcb_mouseExit(BoltCallback bcb)
 
 #### Parameters
 
-`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+`bcb` [BoltCallback](./BoltCallback.md)<br>
 The callback that invoked the mouse exit event.
 
 ### **invokeOnScrew()**
 
-Invokes the [Bolt.onScrew](./tommojproductions.modapi.attachable.bolt.md#onscrew) event.
+Invokes the [Bolt.onScrew](./Bolt.md#onscrew) event.
 
 ```csharp
 public void invokeOnScrew()
@@ -463,7 +463,7 @@ public void invokeOnScrew()
 
 ### **invokeOnTight()**
 
-Invokes the [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight) event.
+Invokes the [Bolt.onTight](./Bolt.md#ontight) event.
 
 ```csharp
 public void invokeOnTight()
@@ -471,7 +471,7 @@ public void invokeOnTight()
 
 ### **invokeOnLoose()**
 
-Invokes the [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose) event.
+Invokes the [Bolt.onLoose](./Bolt.md#onloose) event.
 
 ```csharp
 public void invokeOnLoose()
@@ -479,7 +479,7 @@ public void invokeOnLoose()
 
 ### **invokeOutTight()**
 
-Invokes the [Bolt.outTight](./tommojproductions.modapi.attachable.bolt.md#outtight) event.
+Invokes the [Bolt.outTight](./Bolt.md#outtight) event.
 
 ```csharp
 public void invokeOutTight()
@@ -487,7 +487,7 @@ public void invokeOutTight()
 
 ### **invokeOutLoose()**
 
-Invokes the [Bolt.outLoose](./tommojproductions.modapi.attachable.bolt.md#outloose) event.
+Invokes the [Bolt.outLoose](./Bolt.md#outloose) event.
 
 ```csharp
 public void invokeOutLoose()
@@ -503,16 +503,16 @@ public static bool validateBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`bolts` [Bolt[]](./Bolt[].md)<br>
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 returns true if no errors were detected with the bolts.
 
 #### Exceptions
 
-[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/Exception)<br>
 Throws an exception is any issues were detected. to prevent part from initializing.
 
 ### **getBoltSaveInfo(Bolt[], Boolean)**
@@ -525,20 +525,20 @@ public static Int32[] getBoltSaveInfo(Bolt[] bolts, bool hasBolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`bolts` [Bolt[]](./Bolt[].md)<br>
 
-`hasBolts` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`hasBolts` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 #### Returns
 
-[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
 All tightness values in an int array.
 
 ## Events
 
 ### **onScrew**
 
-Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt.md#onloose), [Bolt.onTight](./Bolt.md#ontight).
 
 ```csharp
 public event Action onScrew;

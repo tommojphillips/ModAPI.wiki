@@ -8,7 +8,7 @@ Represents settings for the part class.
 public class PartSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartSettings](./PartSettings.md)
 
 ## Fields
 
@@ -30,7 +30,7 @@ public AssembleType assembleType;
 
 ### **assemblyTypeJointSettings**
 
-Represents '[AssembleType.joint](./tommojproductions.modapi.attachable.assembletype.md#joint)' settings.
+Represents '[AssembleType.joint](./AssembleType.md#joint)' settings.
 
 ```csharp
 public AssemblyTypeJointSettings assemblyTypeJointSettings;
@@ -54,7 +54,7 @@ public LayerMasks notInstalledPartToLayer;
 
 ### **setPositionRotationOnInitialisePart**
 
-Represents if [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./tommojproductions.modapi.attachable.part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt) will set pos and rot of part if NOT installed.
+Represents if [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./Part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt) will set pos and rot of part if NOT installed.
 
 ```csharp
 public bool setPositionRotationOnInitialisePart;
@@ -128,5 +128,5 @@ public PartSettings(PartSettings s)
 
 #### Parameters
 
-`s` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+`s` [PartSettings](./PartSettings.md)<br>
 The Setting instance to rep.

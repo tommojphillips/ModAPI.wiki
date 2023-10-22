@@ -2,13 +2,13 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
-. Parts ([Part.triggerData](./tommojproductions.modapi.attachable.part.md#triggerdata)) can be installed to triggers ([TriggerCallback.triggerData](./tommojproductions.modapi.attachable.triggercallback.md#triggerdata)) that have the same [TriggerData](./tommojproductions.modapi.attachable.triggerdata.md).
+. Parts ([Part.triggerData](./Part.md#triggerdata)) can be installed to triggers ([TriggerCallback.triggerData](./TriggerCallback.md#triggerdata)) that have the same [TriggerData](./TriggerData.md).
 
 ```csharp
 public class TriggerData : UnityEngine.ScriptableObject
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → ScriptableObject → [TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → ScriptableObject → [TriggerData](./TriggerData.md)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public string id { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **name**
 
@@ -32,7 +32,7 @@ public string name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **hideFlags**
 
@@ -64,9 +64,9 @@ public static TriggerData createTriggerData(string id)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The ID of this trigger data.
 
 #### Returns
 
-[TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)<br>
+[TriggerData](./TriggerData.md)<br>

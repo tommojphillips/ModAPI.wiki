@@ -8,7 +8,7 @@ Represents the rocker shaft game part.
 public class RockerShaft : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [RockerShaft](./tommojproductions.modapi.gamedatabase.gameparts.rockershaft.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart.md) → [RockerShaft](./RockerShaft.md)
 
 ## Properties
 

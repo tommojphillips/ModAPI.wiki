@@ -8,7 +8,7 @@ Represents all vehicles in the game.
 public class DatabaseVehicles
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [DatabaseVehicles](./DatabaseVehicles.md)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public Satsuma satsuma { get; }
 
 #### Property Value
 
-[Satsuma](./tommojproductions.modapi.gamedatabase.satsuma.md)<br>
+[Satsuma](./Satsuma.md)<br>
 
 ### **jonnez**
 
@@ -34,7 +34,7 @@ public DatabaseVehicle jonnez { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle.md)<br>
 
 ### **kekmet**
 
@@ -46,7 +46,7 @@ public DatabaseVehicle kekmet { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle.md)<br>
 
 ### **hayosiko**
 
@@ -58,7 +58,7 @@ public DatabaseVehicle hayosiko { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle.md)<br>
 
 ### **ruscko**
 
@@ -70,7 +70,7 @@ public DatabaseVehicle ruscko { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle.md)<br>
 
 ### **ferndale**
 
@@ -82,7 +82,7 @@ public DatabaseVehicle ferndale { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle.md)<br>
 
 ### **combine**
 
@@ -94,7 +94,7 @@ public DatabaseVehicle combine { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle.md)<br>
 
 ### **gifu**
 
@@ -106,7 +106,7 @@ public DatabaseVehicle gifu { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle.md)<br>
 
 ### **databaseVehicles**
 
@@ -118,7 +118,7 @@ public DatabaseVehicle[] databaseVehicles { get; }
 
 #### Property Value
 
-[DatabaseVehicle[]](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+[DatabaseVehicle[]](./DatabaseVehicle[].md)<br>
 
 ## Constructors
 
@@ -132,7 +132,7 @@ public DatabaseVehicles()
 
 ### **refreshVehicles()**
 
-Refreshes data base vehicles. next call to [DatabaseVehicles.databaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md#databasevehicles) will refresh array.
+Refreshes data base vehicles. next call to [DatabaseVehicles.databaseVehicles](./DatabaseVehicles.md#databasevehicles) will refresh array.
 
 ```csharp
 public void refreshVehicles()

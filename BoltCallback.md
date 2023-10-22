@@ -8,7 +8,7 @@ Represents a callback for bolts.
 public class BoltCallback : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [BoltCallback](./BoltCallback.md)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public Bolt bolt { get; internal set; }
 
 #### Property Value
 
-[Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+[Bolt](./Bolt.md)<br>
 
 ### **boltSize**
 
@@ -34,7 +34,7 @@ public BoltSize boltSize { get; internal set; }
 
 #### Property Value
 
-[BoltSize](./tommojproductions.modapi.attachable.boltsize.md)<br>
+[BoltSize](./BoltSize.md)<br>
 
 ### **highlighted**
 
@@ -46,11 +46,11 @@ public bool highlighted { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **boltCheck**
 
-Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./tommojproductions.modapi.attachable.boltcallback.md#boltsize) (if [BoltSize.hand](./tommojproductions.modapi.attachable.boltsize.md#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
+Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./BoltCallback.md#boltsize) (if [BoltSize.hand](./BoltSize.md#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
 
 ```csharp
 public bool boltCheck { get; }
@@ -58,7 +58,7 @@ public bool boltCheck { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **useGUILayout**
 
@@ -68,7 +68,7 @@ public bool useGUILayout { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **enabled**
 
@@ -78,7 +78,7 @@ public bool enabled { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isActiveAndEnabled**
 
@@ -88,7 +88,7 @@ public bool isActiveAndEnabled { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **transform**
 
@@ -118,7 +118,7 @@ public string tag { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **name**
 
@@ -128,7 +128,7 @@ public string name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **hideFlags**
 
@@ -184,7 +184,7 @@ protected bool doBoltCheck()
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 returns true if player is holding correct tool for the bolt.
 
 ### **vaildate()**
@@ -197,7 +197,7 @@ protected void vaildate()
 
 #### Exceptions
 
-[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/Exception)<br>
 throw an expection with a message describing the issues with the bolt callback.
 
 ### **highlight(Boolean)**
@@ -208,7 +208,7 @@ public void highlight(bool highlight)
 
 #### Parameters
 
-`highlight` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`highlight` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ## Events
 

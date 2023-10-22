@@ -8,7 +8,7 @@ Represents a only x, y, z from a Vector3
 public class Vector3Info
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Vector3Info](./tommojproductions.modapi.vector3info.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Vector3Info](./Vector3Info.md)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public float x { get; set; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **y**
 
@@ -34,7 +34,7 @@ public float y { get; set; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **z**
 
@@ -46,7 +46,7 @@ public float z { get; set; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ## Constructors
 
@@ -68,11 +68,11 @@ public Vector3Info(float x, float y, float z)
 
 #### Parameters
 
-`x` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`x` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
-`y` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`y` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
-`z` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`z` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **Vector3Info(Vector3)**
 
@@ -103,7 +103,7 @@ the vector3 to convert.
 
 #### Returns
 
-[Vector3Info](./tommojproductions.modapi.vector3info.md)<br>
+[Vector3Info](./Vector3Info.md)<br>
 new instance Vector3Info
 
 ### **Equals(Object)**
@@ -116,12 +116,12 @@ public bool Equals(object obj)
 
 #### Parameters
 
-`obj` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+`obj` [Object](https://docs.microsoft.com/en-us/dotnet/api/Object)<br>
 the object to test.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **GetHashCode()**
 
@@ -133,4 +133,4 @@ public int GetHashCode()
 
 #### Returns
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>

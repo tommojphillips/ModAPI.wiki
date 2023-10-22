@@ -2,13 +2,13 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
-Represents The Cardboard Box ([Package](./tommojproductions.modapi.attachable.package.md)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
+Represents The Cardboard Box ([Package](./Package.md)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
 
 ```csharp
 public class CardboardBox : Package
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md) → [CardboardBox](./tommojproductions.modapi.attachable.cardboardbox.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Package](./Package.md) → [CardboardBox](./CardboardBox.md)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public bool opened { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **foldingBox**
 
@@ -58,7 +58,7 @@ public CardboardBoxBehaviour behaviour { get; }
 
 #### Property Value
 
-[CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour.md)<br>
+[CardboardBoxBehaviour](./CardboardBoxBehaviour.md)<br>
 
 ### **packagePrefab**
 
@@ -118,7 +118,7 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
-[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+[PackageSettings](./PackageSettings.md)<br>
 
 ### **packageRigidBody**
 
@@ -142,7 +142,7 @@ public float packageMass { get; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ## Constructors
 
@@ -164,7 +164,7 @@ public CardboardBox(string name)
 
 #### Parameters
 
-`name` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`name` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The name of the package
 
 ### **CardboardBox(String, Vector3, Vector3, Vector3)**
@@ -177,7 +177,7 @@ public CardboardBox(string name, Vector3 packagePosition, Vector3 packageRotatio
 
 #### Parameters
 
-`name` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`name` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The name of the package
 
 `packagePosition` Vector3<br>
@@ -199,7 +199,7 @@ public CardboardBox(PackageSettings packageSettings)
 
 #### Parameters
 
-`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+`packageSettings` [PackageSettings](./PackageSettings.md)<br>
 
 ## Methods
 
@@ -213,7 +213,7 @@ protected IEnumerator sheetVanish()
 
 #### Returns
 
-[IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)<br>
+[IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
 USAGE: StartCoroutine()
 
 ### **openPackage()**

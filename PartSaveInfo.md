@@ -8,7 +8,7 @@ Represents save info about a particluar part.
 public class PartSaveInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartSaveInfo](./PartSaveInfo.md)
 
 ## Properties
 
@@ -46,7 +46,7 @@ public bool installed { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **installPointId**
 
@@ -58,7 +58,7 @@ public string installPointId { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **boltTightness**
 
@@ -70,7 +70,7 @@ public Int32[] boltTightness { get; set; }
 
 #### Property Value
 
-[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
 
 ## Constructors
 
@@ -86,7 +86,7 @@ public PartSaveInfo()
 
 ### **copy()**
 
-Copies fields of [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md) to a new instance and returns.
+Copies fields of [PartSaveInfo](./PartSaveInfo.md) to a new instance and returns.
 
 ```csharp
 public PartSaveInfo copy()
@@ -94,7 +94,7 @@ public PartSaveInfo copy()
 
 #### Returns
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+[PartSaveInfo](./PartSaveInfo.md)<br>
 
 ### **copy(PartSaveInfo)**
 
@@ -106,9 +106,9 @@ public static PartSaveInfo copy(PartSaveInfo save)
 
 #### Parameters
 
-`save` [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+`save` [PartSaveInfo](./PartSaveInfo.md)<br>
 The save info to replicate
 
 #### Returns
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+[PartSaveInfo](./PartSaveInfo.md)<br>

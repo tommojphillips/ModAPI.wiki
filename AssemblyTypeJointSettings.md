@@ -8,13 +8,13 @@ Represents settings for assembly type, joint
 public class AssemblyTypeJointSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [AssemblyTypeJointSettings](./tommojproductions.modapi.attachable.assemblytypejointsettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [AssemblyTypeJointSettings](./AssemblyTypeJointSettings.md)
 
 ## Fields
 
 ### **breakForce**
 
-Represents the break force to break this joint. NOTE: unbreakable joints are [Single.PositiveInfinity](https://docs.microsoft.com/en-us/dotnet/api/system.single.positiveinfinity).
+Represents the break force to break this joint. NOTE: unbreakable joints are [Single.PositiveInfinity](https://docs.microsoft.com/en-us/dotnet/api/Single.positiveinfinity).
 
 ```csharp
 public float breakForce;
@@ -32,9 +32,9 @@ public bool boltTightnessEffectsBreakforce;
 
 ### **breakForceMin**
 
-Represents the breakforce min limit. Relevant only to boltable parts that have the [AssemblyTypeJointSettings.boltTightnessEffectsBreakforce](./tommojproductions.modapi.attachable.assemblytypejointsettings.md#bolttightnesseffectsbreakforce) setting set to .
+Represents the breakforce min limit. Relevant only to boltable parts that have the [AssemblyTypeJointSettings.boltTightnessEffectsBreakforce](./AssemblyTypeJointSettings.md#bolttightnesseffectsbreakforce) setting set to .
  Used as an inital  value so that the part being installed doesn't fall off before the player can tighten bolts. 
- This value must be high enough to support the part's weight but lower then [AssemblyTypeJointSettings.breakForce](./tommojproductions.modapi.attachable.assemblytypejointsettings.md#breakforce).
+ This value must be high enough to support the part's weight but lower then [AssemblyTypeJointSettings.breakForce](./AssemblyTypeJointSettings.md#breakforce).
 
 ```csharp
 public float breakForceMin { get; set; }
@@ -42,7 +42,7 @@ public float breakForceMin { get; set; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ## Constructors
 
@@ -64,7 +64,7 @@ public AssemblyTypeJointSettings(float breakForce)
 
 #### Parameters
 
-`breakForce` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`breakForce` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **AssemblyTypeJointSettings(Single, Single, Boolean)**
 
@@ -76,11 +76,11 @@ public AssemblyTypeJointSettings(float breakForce, float breakForceMin, bool bol
 
 #### Parameters
 
-`breakForce` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`breakForce` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
-`breakForceMin` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`breakForceMin` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
-`boltTightnessEffectsBreakForce` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`boltTightnessEffectsBreakForce` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **AssemblyTypeJointSettings(AssemblyTypeJointSettings)**
 
@@ -92,4 +92,4 @@ public AssemblyTypeJointSettings(AssemblyTypeJointSettings atjs)
 
 #### Parameters
 
-`atjs` [AssemblyTypeJointSettings](./tommojproductions.modapi.attachable.assemblytypejointsettings.md)<br>
+`atjs` [AssemblyTypeJointSettings](./AssemblyTypeJointSettings.md)<br>

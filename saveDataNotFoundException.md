@@ -8,8 +8,8 @@ reps a save data not found error
 public class saveDataNotFoundException : System.Exception, System.Runtime.Serialization.ISerializable
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception) → [saveDataNotFoundException](./tommojproductions.modapi.savedatanotfoundexception.md)<br>
-Implements [ISerializable](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.serialization.iserializable)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Exception](https://docs.microsoft.com/en-us/dotnet/api/Exception) → [saveDataNotFoundException](./saveDataNotFoundException.md)<br>
+Implements [ISerializable](https://docs.microsoft.com/en-us/dotnet/api/ISerializable)
 
 ## Properties
 
@@ -21,7 +21,7 @@ public MethodBase TargetSite { get; }
 
 #### Property Value
 
-[MethodBase](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.methodbase)<br>
+[MethodBase](https://docs.microsoft.com/en-us/dotnet/api/MethodBase)<br>
 
 ### **Message**
 
@@ -31,7 +31,7 @@ public string Message { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **Data**
 
@@ -41,7 +41,7 @@ public IDictionary Data { get; }
 
 #### Property Value
 
-[IDictionary](https://docs.microsoft.com/en-us/dotnet/api/system.collections.idictionary)<br>
+[IDictionary](https://docs.microsoft.com/en-us/dotnet/api/IDictionary)<br>
 
 ### **InnerException**
 
@@ -51,7 +51,7 @@ public Exception InnerException { get; }
 
 #### Property Value
 
-[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/Exception)<br>
 
 ### **HelpLink**
 
@@ -61,7 +61,7 @@ public string HelpLink { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **Source**
 
@@ -71,7 +71,7 @@ public string Source { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **HResult**
 
@@ -81,7 +81,7 @@ public int HResult { get; set; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **StackTrace**
 
@@ -91,7 +91,7 @@ public string StackTrace { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ## Constructors
 
@@ -105,4 +105,4 @@ public saveDataNotFoundException(string message)
 
 #### Parameters
 
-`message` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`message` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>

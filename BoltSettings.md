@@ -8,7 +8,7 @@ Represents bolt settings eg =&gt; the size of ther bolt.
 public class BoltSettings : BaseBoltSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings.md) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BaseBoltSettings](./BaseBoltSettings.md) → [BoltSettings](./BoltSettings.md)
 
 ## Fields
 
@@ -38,7 +38,7 @@ public bool canUseRachet;
 
 ### **posStep**
 
-Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings.md#posdirection). when un/tightening)
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./BoltSettings.md#posdirection). when un/tightening)
 
 ```csharp
 public float posStep;
@@ -120,7 +120,7 @@ public BoltSettings(BoltSettings s)
 
 #### Parameters
 
-`s` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+`s` [BoltSettings](./BoltSettings.md)<br>
 the instance of bolt settings to copy.
 
 ## Methods
@@ -135,5 +135,5 @@ public BoltSettings copy()
 
 #### Returns
 
-[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+[BoltSettings](./BoltSettings.md)<br>
 A new instance with the same values

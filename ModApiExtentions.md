@@ -8,7 +8,7 @@ Represents common extention methods.
 public static class ModApiExtentions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ModApiExtentions](./tommojproductions.modapi.modapiextentions.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [ModApiExtentions](./ModApiExtentions.md)
 
 ## Methods
 
@@ -28,7 +28,7 @@ public static void setID<T>(IEnumerable<T> collection, String& id, Func<T, bool>
 
 `collection` IEnumerable&lt;T&gt;<br>
 
-`id` [String&](https://docs.microsoft.com/en-us/dotnet/api/system.string&)<br>
+`id` [String&](https://docs.microsoft.com/en-us/dotnet/api/String&)<br>
 
 `func` Func&lt;T, Boolean&gt;<br>
 
@@ -45,7 +45,7 @@ public static void makePickable(GameObject gameObject, bool pickable)
 `gameObject` GameObject<br>
 the object to change pickable.
 
-`pickable` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`pickable` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **waitCoroutine(IEnumerator)**
 
@@ -57,7 +57,7 @@ public static void waitCoroutine(IEnumerator func)
 
 #### Parameters
 
-`func` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)<br>
+`func` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
 The corountine to run synchronously.
 
 ### **isEven(Int32)**
@@ -70,11 +70,11 @@ public static bool isEven(int integer)
 
 #### Parameters
 
-`integer` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`integer` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **teleport(Part, Boolean, Vector3)**
 
@@ -86,10 +86,10 @@ public static void teleport(Part part, bool force, Vector3 position)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 The part to teleport.
 
-`force` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`force` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 force a uninstall if required?
 
 `position` Vector3<br>
@@ -129,7 +129,7 @@ The position to teleport the go to.
 
 ### **drawProperty&lt;T&gt;(T, String)**
 
-[GUI] draws a property using reflection. eg =&gt; [Part.partSettings](./tommojproductions.modapi.attachable.part.md#partsettings).drawProperty("assembleType") would draw a property as such: "assembleType: joint".
+[GUI] draws a property using reflection. eg =&gt; [Part.partSettings](./Part.md#partsettings).drawProperty("assembleType") would draw a property as such: "assembleType: joint".
 
 ```csharp
 public static void drawProperty<T>(T t, string memberName)
@@ -144,7 +144,7 @@ public static void drawProperty<T>(T t, string memberName)
 `t` T<br>
 The class instance get value from.
 
-`memberName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`memberName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The class member name to get a field/property instance from.
 
 ### **drawProperty&lt;T&gt;(T)**
@@ -224,12 +224,12 @@ The mod to save data on
 `data` T&<br>
 The ref to load data to
 
-`saveFileName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`saveFileName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The save file name with or without file extention.
 
 #### Exceptions
 
-[saveDataNotFoundException](./tommojproductions.modapi.savedatanotfoundexception.md)<br>
+[saveDataNotFoundException](./saveDataNotFoundException.md)<br>
 
 ### **saveData&lt;T&gt;(Mod, T, String)**
 
@@ -252,7 +252,7 @@ The mods config folder to save data in
 `data` T<br>
 the data to save.
 
-`saveFileName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`saveFileName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The save file name with or without file extention.
 
 ### **loadOrCreateData&lt;T&gt;(Mod, T&, String)**
@@ -276,12 +276,12 @@ The mod to save data on
 `data` T&<br>
 The ref to load data to
 
-`saveFileName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`saveFileName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The save file name with or without file extention.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Returns  if save file exists.
 
 ### **forEach&lt;T&gt;(T[], Action&lt;T&gt;)**
@@ -376,7 +376,7 @@ The array to find an object in.
 `func` Func&lt;T, Boolean&gt;<br>
 A function of type T.
 
-`index` [Int32&](https://docs.microsoft.com/en-us/dotnet/api/system.int32&)<br>
+`index` [Int32&](https://docs.microsoft.com/en-us/dotnet/api/Int32&)<br>
 
 #### Returns
 
@@ -405,7 +405,7 @@ A function of type T.
 
 #### Returns
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The index of the first found object in the array
 
 ### **indexOf&lt;T&gt;(IEnumerable&lt;T&gt;, Func&lt;T, Boolean&gt;)**
@@ -431,7 +431,7 @@ A function of type T.
 
 #### Returns
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The index of the first found object in the array
 
 ### **getBehaviourInParent&lt;T&gt;(GameObject, Func&lt;T, Boolean&gt;)**
@@ -636,17 +636,17 @@ public static bool isPlayerLookingAt(GameObject gameObject, float maxDistance)
 `gameObject` GameObject<br>
 The gameobject to detect againist.
 
-`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 raycast within distance from main camera.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isPlayerLookingAt(Part, Single)**
 
 returns whether the player is currently looking at a part. By raycast. Does not abid by stock game logic. 
- Returns true when looking at a [Part](./tommojproductions.modapi.attachable.part.md) even if the player is in "ToolMode" or any other situation that prevents the player from being able to pickup objects.
+ Returns true when looking at a [Part](./Part.md) even if the player is in "ToolMode" or any other situation that prevents the player from being able to pickup objects.
 
 ```csharp
 public static bool isPlayerLookingAt(Part part, float maxDistance)
@@ -654,20 +654,20 @@ public static bool isPlayerLookingAt(Part part, float maxDistance)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 The part to detect againist.
 
-`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 raycast within distance from main camera.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isPlayerLookingAtByPickUp(GameObject)**
 
 Checks if the player is looking at this gameobject. returns false if player is looking at nothing. by checking Players raycasthitgameobject FSM. Abids by stock game logic.
- Returns false if the player is in toolmode or any other situation that prevents the player from being able to pickup objects even if looking at a [Part](./tommojproductions.modapi.attachable.part.md)
+ Returns false if the player is in toolmode or any other situation that prevents the player from being able to pickup objects even if looking at a [Part](./Part.md)
 
 ```csharp
 public static bool isPlayerLookingAtByPickUp(GameObject go)
@@ -679,12 +679,12 @@ public static bool isPlayerLookingAtByPickUp(GameObject go)
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isPlayerLookingAtByPickUp(Part)**
 
 Checks if the player is looking at this part. returns false if player is looking at nothing. by checking Players raycasthitgameobject FSM. Abids by stock game logic.
- Returns false if the player is in toolmode or any other situation that prevents the player from being able to pickup objects even if looking at a [Part](./tommojproductions.modapi.attachable.part.md)
+ Returns false if the player is in toolmode or any other situation that prevents the player from being able to pickup objects even if looking at a [Part](./Part.md)
 
 ```csharp
 public static bool isPlayerLookingAtByPickUp(Part part)
@@ -692,16 +692,16 @@ public static bool isPlayerLookingAtByPickUp(Part part)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isPlayerHolding(GameObject)**
 
 Checks if player is holding the GameObject, . by checking if 's  
- equals [LayerMasks.Wheel](./tommojproductions.modapi.layermasks.md#wheel).
+ equals [LayerMasks.Wheel](./LayerMasks.md#wheel).
 
 ```csharp
 public static bool isPlayerHolding(GameObject inGameObject)
@@ -714,11 +714,11 @@ The gameObject to check on.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isPlayerHolding(Part)**
 
-Checks if player is holding the Part, . by checking if 's  equals [LayerMasks.Wheel](./tommojproductions.modapi.layermasks.md#wheel)
+Checks if player is holding the Part, . by checking if 's  equals [LayerMasks.Wheel](./LayerMasks.md#wheel)
 
 ```csharp
 public static bool isPlayerHolding(Part part)
@@ -726,12 +726,12 @@ public static bool isPlayerHolding(Part part)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 The gameObject to check on.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isPlayerHoldingByPickup(GameObject)**
 
@@ -747,7 +747,7 @@ public static bool isPlayerHoldingByPickup(GameObject go)
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isOnLayer(GameObject, LayerMasks)**
 
@@ -762,12 +762,12 @@ public static bool isOnLayer(GameObject gameObject, LayerMasks layer)
 `gameObject` GameObject<br>
 The gameobject to check layer.
 
-`layer` [LayerMasks](./tommojproductions.modapi.layermasks.md)<br>
+`layer` [LayerMasks](./LayerMasks.md)<br>
 The layer to check for.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **sendChildrenToLayer(GameObject, LayerMasks)**
 
@@ -782,7 +782,7 @@ public static void sendChildrenToLayer(GameObject gameObject, LayerMasks layer)
 `gameObject` GameObject<br>
 The gameobject to get children from.
 
-`layer` [LayerMasks](./tommojproductions.modapi.layermasks.md)<br>
+`layer` [LayerMasks](./LayerMasks.md)<br>
 The layer to send gameobject children to.
 
 ### **sendToLayer(GameObject, LayerMasks, Boolean)**
@@ -798,10 +798,10 @@ public static void sendToLayer(GameObject gameObject, LayerMasks layer, bool sen
 `gameObject` GameObject<br>
 The gameObject.
 
-`layer` [LayerMasks](./tommojproductions.modapi.layermasks.md)<br>
+`layer` [LayerMasks](./LayerMasks.md)<br>
 The Layer.
 
-`sendAllChildren` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`sendAllChildren` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 [Optional] sends all children to the layer.
 
 ### **layer(LayerMasks)**
@@ -814,12 +814,12 @@ public static int layer(LayerMasks layer)
 
 #### Parameters
 
-`layer` [LayerMasks](./tommojproductions.modapi.layermasks.md)<br>
+`layer` [LayerMasks](./LayerMasks.md)<br>
 The layer to get index.
 
 #### Returns
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **name(LayerMasks)**
 
@@ -831,12 +831,12 @@ public static string name(LayerMasks layer)
 
 #### Parameters
 
-`layer` [LayerMasks](./tommojproductions.modapi.layermasks.md)<br>
+`layer` [LayerMasks](./LayerMasks.md)<br>
 The layer to get.
 
 #### Returns
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **createRigidbody(GameObject, RigidbodySettings)**
 
@@ -850,7 +850,7 @@ public static Rigidbody createRigidbody(GameObject gameObject, RigidbodySettings
 
 `gameObject` GameObject<br>
 
-`settings` [RigidbodySettings](./tommojproductions.modapi.rigidbodysettings.md)<br>
+`settings` [RigidbodySettings](./RigidbodySettings.md)<br>
 
 #### Returns
 
@@ -868,7 +868,7 @@ public static FsmTransition addNewGlobalTransition(PlayMakerFSM fsm, FsmEvent _e
 
 `_event` FsmEvent<br>
 
-`toStateName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`toStateName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 #### Returns
 
@@ -887,10 +887,10 @@ public static FsmTransition addNewTransitionToState(FsmState state, string event
 `state` FsmState<br>
 The state to add a transition.
 
-`eventName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`eventName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The event that triggers this transition.
 
-`toStateName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`toStateName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 the state it should change to when transition is triggered.
 
 #### Returns
@@ -910,10 +910,10 @@ public static FsmTransition addNewTransitionToState(FsmState state, string event
 `state` FsmState<br>
 The state to add a transition.
 
-`eventName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`eventName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The event that triggers this transition.
 
-`toStateIndex` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`toStateIndex` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the state index it should change to when transition is triggered.
 
 #### Returns
@@ -933,18 +933,18 @@ public static FsmStateActionCallback appendNewAction(FsmState state, Action acti
 `state` FsmState<br>
 the sate to modify.
 
-`action` [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action)<br>
+`action` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 the action to append.
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 Represents the callback type.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **appendNewAction(FsmState, Func&lt;Boolean&gt;, CallbackType, Boolean)**
 
@@ -959,18 +959,18 @@ public static FsmStateActionCallback appendNewAction(FsmState state, Func<bool> 
 `state` FsmState<br>
 the sate to modify.
 
-`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.func-1)<br>
+`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
 the action to append.
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 Represents the callback type.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **appendNewAction(FsmState, IEnumerator)**
 
@@ -985,12 +985,12 @@ public static FsmStateActionCallback appendNewAction(FsmState state, IEnumerator
 `state` FsmState<br>
 the sate to modify.
 
-`routine` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)<br>
+`routine` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
 the enumerator to append.
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **prependNewAction(FsmState, Action, CallbackType, Boolean)**
 
@@ -1005,18 +1005,18 @@ public static FsmStateActionCallback prependNewAction(FsmState state, Action act
 `state` FsmState<br>
 the sate to modify.
 
-`action` [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action)<br>
+`action` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 the action to prepend.
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 Represents the callback type.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **prependNewAction(FsmState, Func&lt;Boolean&gt;, CallbackType, Boolean)**
 
@@ -1031,18 +1031,18 @@ public static FsmStateActionCallback prependNewAction(FsmState state, Func<bool>
 `state` FsmState<br>
 the sate to modify.
 
-`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.func-1)<br>
+`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
 the func to prepend. the func should return if fsmAction should finish.
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 Represents the callback type.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **prependNewAction(FsmState, IEnumerator)**
 
@@ -1057,12 +1057,12 @@ public static FsmStateActionCallback prependNewAction(FsmState state, IEnumerato
 `state` FsmState<br>
 the sate to modify.
 
-`routine` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)<br>
+`routine` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
 the routine to prepend.
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **insertNewAction(FsmState, Action, Int32, CallbackType, Boolean)**
 
@@ -1077,21 +1077,21 @@ public static FsmStateActionCallback insertNewAction(FsmState state, Action acti
 `state` FsmState<br>
 the sate to modify.
 
-`action` [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action)<br>
+`action` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 the action to insert.
 
-`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to insert action
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 Represents the callback type.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **insertNewAction(FsmState, Func&lt;Boolean&gt;, Int32, CallbackType, Boolean)**
 
@@ -1106,21 +1106,21 @@ public static FsmStateActionCallback insertNewAction(FsmState state, Func<bool> 
 `state` FsmState<br>
 the sate to modify.
 
-`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.func-1)<br>
+`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
 the action to insert.
 
-`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to insert action
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 Represents the callback type.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **insertNewAction(FsmState, IEnumerator, Int32)**
 
@@ -1135,15 +1135,15 @@ public static FsmStateActionCallback insertNewAction(FsmState state, IEnumerator
 `state` FsmState<br>
 the sate to modify.
 
-`routine` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)<br>
+`routine` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
 the enumerator to insert.
 
-`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to insert action
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **replaceAction(FsmState, Action, Int32, CallbackType, Boolean)**
 
@@ -1158,21 +1158,21 @@ public static FsmStateActionCallback replaceAction(FsmState state, Action action
 `state` FsmState<br>
 the sate to modify.
 
-`action` [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action)<br>
+`action` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 the action to replace.
 
-`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to replace action
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 Represents the callback type.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **replaceAction(FsmState, Func&lt;Boolean&gt;, Int32, CallbackType, Boolean)**
 
@@ -1187,21 +1187,21 @@ public static FsmStateActionCallback replaceAction(FsmState state, Func<bool> fu
 `state` FsmState<br>
 the sate to modify.
 
-`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.func-1)<br>
+`func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
 the action to replace.
 
-`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to replace action
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 Represents the callback type.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **replaceAction(FsmState, IEnumerator, Int32)**
 
@@ -1216,15 +1216,15 @@ public static FsmStateActionCallback replaceAction(FsmState state, IEnumerator r
 `state` FsmState<br>
 the sate to modify.
 
-`routine` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerator)<br>
+`routine` [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)<br>
 the enumerator to replace.
 
-`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to replace action
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **injectAction(PlayMakerFSM, String, InjectType, Action, Int32, CallbackType, Boolean)**
 
@@ -1236,21 +1236,21 @@ public static FsmStateActionCallback injectAction(PlayMakerFSM playMakerFSM, str
 
 `playMakerFSM` PlayMakerFSM<br>
 
-`stateName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`stateName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
-`injectType` [InjectType](./tommojproductions.modapi.injecttype.md)<br>
+`injectType` [InjectType](./InjectType.md)<br>
 
-`callback` [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action)<br>
+`callback` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 
-`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **injectAction(GameObject, String, String, InjectType, Action, Int32, CallbackType, Boolean)**
 
@@ -1265,30 +1265,30 @@ public static FsmStateActionCallback injectAction(GameObject go, string fsmName,
 `go` GameObject<br>
 The gamobject to search on.
 
-`fsmName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`fsmName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 the playmaker fsm name to search on
 
-`stateName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`stateName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 the state name to inject on.
 
-`injectType` [InjectType](./tommojproductions.modapi.injecttype.md)<br>
+`injectType` [InjectType](./InjectType.md)<br>
 inject type.
 
-`callback` [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action)<br>
+`callback` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 inject callback
 
-`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
-index to inject at. NOTE: only applies to [InjectType.insert](./tommojproductions.modapi.injecttype.md#insert) and [InjectType.replace](./tommojproductions.modapi.injecttype.md#replace)
+`index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
+index to inject at. NOTE: only applies to [InjectType.insert](./InjectType.md#insert) and [InjectType.replace](./InjectType.md#replace)
 
-`callbackType` [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+`callbackType` [CallbackType](./CallbackType.md)<br>
 Represents the callback type.
 
-`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
 
 ### **round(FsmFloat, Int32)**
 
@@ -1303,7 +1303,7 @@ public static FsmFloat round(FsmFloat fsmFloat, int decimalPlace)
 `fsmFloat` FsmFloat<br>
 The fsmFloat to round
 
-`decimalPlace` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`decimalPlace` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 how many decimal places. eg. 2 = 0.01
 
 #### Returns
@@ -1320,15 +1320,15 @@ public static float round(float _float, int decimalPlace)
 
 #### Parameters
 
-`_float` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`_float` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 The float to round
 
-`decimalPlace` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`decimalPlace` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 how many decimal places. eg. 2 = 0.01
 
 #### Returns
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **round(Double, Int32)**
 
@@ -1340,15 +1340,15 @@ public static double round(double _double, int decimalPlace)
 
 #### Parameters
 
-`_double` [Double](https://docs.microsoft.com/en-us/dotnet/api/system.double)<br>
+`_double` [Double](https://docs.microsoft.com/en-us/dotnet/api/Double)<br>
 The float to round
 
-`decimalPlace` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`decimalPlace` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 how many decimal places. eg. 2 = 0.01
 
 #### Returns
 
-[Double](https://docs.microsoft.com/en-us/dotnet/api/system.double)<br>
+[Double](https://docs.microsoft.com/en-us/dotnet/api/Double)<br>
 
 ### **mapValue(Single, Single, Single, Single, Single)**
 
@@ -1360,28 +1360,28 @@ public static float mapValue(float mainValue, float inValueMin, float inValueMax
 
 #### Parameters
 
-`mainValue` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`mainValue` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the value to map
 
-`inValueMin` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`inValueMin` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 value min
 
-`inValueMax` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`inValueMax` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 value max
 
-`outValueMin` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`outValueMin` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 result min
 
-`outValueMax` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`outValueMax` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 result max
 
 #### Returns
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **toVector3(Vector3Info)**
 
-Converts a [Vector3Info](./tommojproductions.modapi.vector3info.md) to a .
+Converts a [Vector3Info](./Vector3Info.md) to a .
 
 ```csharp
 public static Vector3 toVector3(Vector3Info i)
@@ -1389,7 +1389,7 @@ public static Vector3 toVector3(Vector3Info i)
 
 #### Parameters
 
-`i` [Vector3Info](./tommojproductions.modapi.vector3info.md)<br>
+`i` [Vector3Info](./Vector3Info.md)<br>
 the vector3 info to convert
 
 #### Returns
@@ -1412,7 +1412,7 @@ the vector3 to convert.
 
 #### Returns
 
-[Vector3Info](./tommojproductions.modapi.vector3info.md)<br>
+[Vector3Info](./Vector3Info.md)<br>
 new instance Vector3Info
 
 ### **copy(Vector3)**
@@ -1441,10 +1441,10 @@ public static void activateBolts(Bolt[] bolts, bool active)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`bolts` [Bolt[]](./Bolt[].md)<br>
 the bolt array
 
-`active` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`active` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 De/Activate?
 
 ### **activateBolts(Bolt[], Func&lt;Bolt, Boolean&gt;)**
@@ -1457,8 +1457,8 @@ public static void activateBolts(Bolt[] bolts, Func<Bolt, bool> func)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`bolts` [Bolt[]](./Bolt[].md)<br>
 the bolt array
 
-`func` [Func&lt;Bolt, Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.func-2)<br>
+`func` [Func&lt;Bolt, Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`2)<br>
 the func that returns De/Activate

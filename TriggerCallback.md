@@ -8,7 +8,7 @@ Represents call back for triggers.
 public class TriggerCallback : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [TriggerCallback](./tommojproductions.modapi.attachable.triggercallback.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [TriggerCallback](./TriggerCallback.md)
 
 ## Fields
 
@@ -32,7 +32,7 @@ public Part part { get; }
 
 #### Property Value
 
-[Part](./tommojproductions.modapi.attachable.part.md)<br>
+[Part](./Part.md)<br>
 
 ### **trigger**
 
@@ -44,7 +44,7 @@ public Trigger trigger { get; internal set; }
 
 #### Property Value
 
-[Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+[Trigger](./Trigger.md)<br>
 
 ### **useGUILayout**
 
@@ -54,7 +54,7 @@ public bool useGUILayout { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **enabled**
 
@@ -64,7 +64,7 @@ public bool enabled { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isActiveAndEnabled**
 
@@ -74,7 +74,7 @@ public bool isActiveAndEnabled { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **transform**
 
@@ -104,7 +104,7 @@ public string tag { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **name**
 
@@ -114,7 +114,7 @@ public string name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **hideFlags**
 
@@ -144,11 +144,11 @@ internal void setPart(Part part)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 
 ### **triggerCheck(Collider, Part&)**
 
-checks all parts that have this trigger to see if  is a [Part](./tommojproductions.modapi.attachable.part.md) and that it can be installed to this trigger.
+checks all parts that have this trigger to see if  is a [Part](./Part.md) and that it can be installed to this trigger.
 
 ```csharp
 protected bool triggerCheck(Collider col, Part& part)
@@ -159,12 +159,12 @@ protected bool triggerCheck(Collider col, Part& part)
 `col` Collider<br>
 The collider that was in the trigger.
 
-`part` [Part&](./tommojproductions.modapi.attachable.part&.md)<br>
-the [Part](./tommojproductions.modapi.attachable.part.md) that was in the trigger, null if  wasn't a [Part](./tommojproductions.modapi.attachable.part.md) or if the part can't be installed to this trigger.
+`part` [Part&](./Part&.md)<br>
+the [Part](./Part.md) that was in the trigger, null if  wasn't a [Part](./Part.md) or if the part can't be installed to this trigger.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **OnTriggerExit(Collider)**
 

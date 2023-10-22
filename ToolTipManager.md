@@ -6,7 +6,7 @@ Namespace: TommoJProductions.ModApi
 public class ToolTipManager : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [ToolTipManager](./tommojproductions.modapi.tooltipmanager.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [ToolTipManager](./ToolTipManager.md)
 
 ## Properties
 
@@ -18,7 +18,7 @@ public bool useGUILayout { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **enabled**
 
@@ -28,7 +28,7 @@ public bool enabled { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isActiveAndEnabled**
 
@@ -38,7 +38,7 @@ public bool isActiveAndEnabled { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **transform**
 
@@ -68,7 +68,7 @@ public string tag { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **name**
 
@@ -78,7 +78,7 @@ public string name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **hideFlags**
 
@@ -110,10 +110,10 @@ public static void invokePreHover(int layer1Index, int layer2Index)
 
 #### Parameters
 
-`layer1Index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`layer1Index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The layer 1 index.
 
-`layer2Index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`layer2Index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The layer 2 index.
 
 ### **invokePostHover(Int32, Int32)**
@@ -126,10 +126,10 @@ public static void invokePostHover(int layer1Index, int layer2Index)
 
 #### Parameters
 
-`layer1Index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`layer1Index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The layer 1 index.
 
-`layer2Index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`layer2Index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The layer 2 index.
 
 ### **invokeExit()**

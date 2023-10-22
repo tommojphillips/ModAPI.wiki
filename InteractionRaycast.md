@@ -2,14 +2,14 @@
 
 Namespace: TommoJProductions.ModApi.Interactions
 
-Represents an interaction by raycast. []. Interaction functions are called when the player is looking at a gameobject with an [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast.md). 
+Represents an interaction by raycast. []. Interaction functions are called when the player is looking at a gameobject with an [InteractionRaycast](./InteractionRaycast.md). 
  Only runs logic when the player is looking at it, otherwise nothing is executed. Helps prevent lot of unity runtime update calls.
 
 ```csharp
 public abstract class InteractionRaycast : Interaction
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./tommojproductions.modapi.interactions.interaction.md) → [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction.md) → [InteractionRaycast](./InteractionRaycast.md)
 
 ## Properties
 
@@ -23,7 +23,7 @@ public string interactionString { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **useGUILayout**
 
@@ -33,7 +33,7 @@ public bool useGUILayout { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **enabled**
 
@@ -43,7 +43,7 @@ public bool enabled { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isActiveAndEnabled**
 
@@ -53,7 +53,7 @@ public bool isActiveAndEnabled { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **transform**
 
@@ -83,7 +83,7 @@ public string tag { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **name**
 
@@ -93,7 +93,7 @@ public string name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **hideFlags**
 

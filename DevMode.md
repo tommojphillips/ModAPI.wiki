@@ -8,7 +8,7 @@ Represents debug behaviour for mod api.
 public class DevMode : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./tommojproductions.modapi.devmode.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./DevMode.md)
 
 ## Properties
 
@@ -20,7 +20,7 @@ public bool useGUILayout { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **enabled**
 
@@ -30,7 +30,7 @@ public bool enabled { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isActiveAndEnabled**
 
@@ -40,7 +40,7 @@ public bool isActiveAndEnabled { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **transform**
 
@@ -70,7 +70,7 @@ public string tag { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **name**
 
@@ -80,7 +80,7 @@ public string name { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **hideFlags**
 
@@ -110,7 +110,7 @@ internal void setInspectionPart(Part part)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 
 ### **setInspectionBolt(Bolt)**
 
@@ -120,4 +120,4 @@ internal void setInspectionBolt(Bolt bolt)
 
 #### Parameters
 
-`bolt` [Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+`bolt` [Bolt](./Bolt.md)<br>

@@ -8,7 +8,7 @@ Represents the game database.
 public class Database
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Database](./tommojproductions.modapi.gamedatabase.database.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Database](./Database.md)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public static DatabaseMotor databaseMotor { get; }
 
 #### Property Value
 
-[DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor.md)<br>
+[DatabaseMotor](./DatabaseMotor.md)<br>
 
 ### **databaseMechanics**
 
@@ -34,7 +34,7 @@ public static DatabaseMechanics databaseMechanics { get; }
 
 #### Property Value
 
-[DatabaseMechanics](./tommojproductions.modapi.gamedatabase.databasemechanics.md)<br>
+[DatabaseMechanics](./DatabaseMechanics.md)<br>
 
 ### **databaseOrders**
 
@@ -46,7 +46,7 @@ public static DatabaseOrders databaseOrders { get; }
 
 #### Property Value
 
-[DatabaseOrders](./tommojproductions.modapi.gamedatabase.databaseorders.md)<br>
+[DatabaseOrders](./DatabaseOrders.md)<br>
 
 ### **partsStatus**
 
@@ -58,7 +58,7 @@ public static Status partsStatus { get; }
 
 #### Property Value
 
-[Status](./tommojproductions.modapi.gamedatabase.status.md)<br>
+[Status](./Status.md)<br>
 
 ### **databaseVehicles**
 
@@ -70,7 +70,7 @@ public static DatabaseVehicles databaseVehicles { get; }
 
 #### Property Value
 
-[DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md)<br>
+[DatabaseVehicles](./DatabaseVehicles.md)<br>
 
 ## Constructors
 

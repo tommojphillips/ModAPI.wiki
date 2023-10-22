@@ -8,7 +8,7 @@ Represents trigger save info.
 public class TriggerSaveInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [TriggerSaveInfo](./TriggerSaveInfo.md)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public Int32[] boltTightness { get; set; }
 
 #### Property Value
 
-[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
 
 ## Constructors
 
@@ -44,9 +44,9 @@ public static TriggerSaveInfo copy(TriggerSaveInfo save)
 
 #### Parameters
 
-`save` [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)<br>
+`save` [TriggerSaveInfo](./TriggerSaveInfo.md)<br>
 The save info to replicate
 
 #### Returns
 
-[TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)<br>
+[TriggerSaveInfo](./TriggerSaveInfo.md)<br>

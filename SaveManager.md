@@ -8,7 +8,7 @@ Represents save and load logic.
 public static class SaveManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SaveManager](./tommojproductions.modapi.savemanager.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [SaveManager](./SaveManager.md)
 
 ## Fields
 
@@ -80,7 +80,7 @@ public static string identifier { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ## Methods
 
@@ -99,10 +99,10 @@ The save type to load.
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 The part to use its PartID.
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The id of the value to load
 
 #### Returns
@@ -122,9 +122,9 @@ public static T loadValue<T>(Part part, string id, ES2Reader reader)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 `reader` ES2Reader<br>
 
@@ -147,10 +147,10 @@ The save type to Save.
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 The part to use its PartID.
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The id of the value to save
 
 `value` T<br>
@@ -168,9 +168,9 @@ public static void saveValue<T>(Part part, string id, T value, ES2Writer writer)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 `value` T<br>
 
@@ -188,7 +188,7 @@ public static void saveValue<T>(string id, T value, ES2Writer writer)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 `value` T<br>
 
@@ -208,7 +208,7 @@ public static void saveValue<T>(string id, T value)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The Identifier to save as
 
 `value` T<br>
@@ -228,7 +228,7 @@ public static T loadValue<T>(string id)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The Identifier to save as
 
 #### Returns
@@ -247,7 +247,7 @@ public static T loadValue<T>(string id, ES2Reader reader)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 `reader` ES2Reader<br>
 
@@ -267,7 +267,7 @@ public static bool loadValue<T>(string id, T& value, ES2Reader reader)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 `value` T&<br>
 
@@ -275,7 +275,7 @@ public static bool loadValue<T>(string id, T& value, ES2Reader reader)
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **exists(String)**
 
@@ -287,11 +287,11 @@ public static bool exists(string id)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **loadPart(String)**
 
@@ -303,12 +303,12 @@ public static PartSaveInfo loadPart(string id)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The identifier of the part save info to get.
 
 #### Returns
 
-[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+[PartSaveInfo](./PartSaveInfo.md)<br>
 found part save info or .
 
 ### **readOrDefault&lt;T&gt;(String, ES2Reader)**
@@ -323,7 +323,7 @@ public static T readOrDefault<T>(string id, ES2Reader reader)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 `reader` ES2Reader<br>
 
@@ -339,7 +339,7 @@ internal static void savePart(Part part, ES2Writer writer)
 
 #### Parameters
 
-`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`part` [Part](./Part.md)<br>
 
 `writer` ES2Writer<br>
 
@@ -351,7 +351,7 @@ internal static void saveTrigger(Trigger trigger, ES2Writer writer)
 
 #### Parameters
 
-`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+`trigger` [Trigger](./Trigger.md)<br>
 
 `writer` ES2Writer<br>
 
@@ -365,12 +365,12 @@ internal static Int32[] loadBolts(string id)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The id of the bolts to load.
 
 #### Returns
 
-[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
 If found returns loaded bolts, Otherwise returns .
 
 ### **loadBolts(String, ES2Reader)**
@@ -381,13 +381,13 @@ internal static Int32[] loadBolts(string id, ES2Reader reader)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 `reader` ES2Reader<br>
 
 #### Returns
 
-[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
 
 ### **saveBolts(String, Int32[])**
 
@@ -397,9 +397,9 @@ internal static void saveBolts(string id, Int32[] boltTightness)
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
-`boltTightness` [Int32[]](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`boltTightness` [Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
 
 ### **saveBolts(String, Int32[], ES2Writer)**
 
@@ -409,8 +409,8 @@ internal static void saveBolts(string id, Int32[] boltTightness, ES2Writer write
 
 #### Parameters
 
-`id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
-`boltTightness` [Int32[]](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`boltTightness` [Int32[]](https://docs.microsoft.com/en-us/dotnet/api/Int32[])<br>
 
 `writer` ES2Writer<br>

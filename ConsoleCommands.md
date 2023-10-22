@@ -8,7 +8,7 @@ Represents all console commands for modapi.
 public class ConsoleCommands : MSCLoader.ConsoleCommand
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ConsoleCommand → [ConsoleCommands](./tommojproductions.modapi.consolecommands.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → ConsoleCommand → [ConsoleCommands](./ConsoleCommands.md)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public string Name { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **Help**
 
@@ -34,7 +34,7 @@ public string Help { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **ShowInHelp**
 
@@ -44,7 +44,7 @@ public bool ShowInHelp { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **Alias**
 
@@ -54,7 +54,7 @@ public string Alias { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ## Constructors
 
@@ -76,7 +76,7 @@ public void invokeRun(String[] args)
 
 #### Parameters
 
-`args` [String[]](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`args` [String[]](https://docs.microsoft.com/en-us/dotnet/api/String[])<br>
 
 ### **Run(String[])**
 
@@ -88,5 +88,5 @@ public void Run(String[] args)
 
 #### Parameters
 
-`args` [String[]](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`args` [String[]](https://docs.microsoft.com/en-us/dotnet/api/String[])<br>
 arguments passed to command

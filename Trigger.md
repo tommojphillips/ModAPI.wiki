@@ -8,8 +8,8 @@ Represents a trigger for a part.
 public class Trigger : IHasBolts
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
-Implements [IHasBolts](./tommojproductions.modapi.attachable.ihasbolts.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Trigger](./Trigger.md)<br>
+Implements [IHasBolts](./IHasBolts.md)
 
 ## Fields
 
@@ -23,7 +23,7 @@ public static List<Trigger> loadedTriggers;
 
 ### **triggerDictionary**
 
-Represents All [Trigger](./tommojproductions.modapi.attachable.trigger.md)s that are in game. by trigger type ([TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)) then by key ([Trigger.triggerID](./tommojproductions.modapi.attachable.trigger.md#triggerid))
+Represents All [Trigger](./Trigger.md)s that are in game. by trigger type ([TriggerData](./TriggerData.md)) then by key ([Trigger.triggerID](./Trigger.md#triggerid))
 
 ```csharp
 public static Dictionary<TriggerData, Dictionary<string, Trigger>> triggerDictionary;
@@ -41,7 +41,7 @@ public string triggerID { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **gameObject**
 
@@ -65,7 +65,7 @@ public TriggerCallback callback { get; }
 
 #### Property Value
 
-[TriggerCallback](./tommojproductions.modapi.attachable.triggercallback.md)<br>
+[TriggerCallback](./TriggerCallback.md)<br>
 
 ### **installPoint**
 
@@ -113,7 +113,7 @@ public Bolt[] bolts { get; }
 
 #### Property Value
 
-[Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+[Bolt[]](./Bolt[].md)<br>
 
 ### **hasBolts**
 
@@ -125,7 +125,7 @@ public bool hasBolts { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **triggerPosition**
 
@@ -209,13 +209,13 @@ public TriggerSettings settings { get; }
 
 #### Property Value
 
-[TriggerSettings](./tommojproductions.modapi.attachable.triggersettings.md)<br>
+[TriggerSettings](./TriggerSettings.md)<br>
 
 ## Constructors
 
 ### **Trigger()**
 
-Initializes a new instance of trigger. Note, Make sure to set up the trigger! [Trigger.initTrigger(GameObject, TriggerSettings)](./tommojproductions.modapi.attachable.trigger.md#inittriggergameobject-triggersettings)
+Initializes a new instance of trigger. Note, Make sure to set up the trigger! [Trigger.initTrigger(GameObject, TriggerSettings)](./Trigger.md#inittriggergameobject-triggersettings)
 
 ```csharp
 public Trigger()
@@ -234,9 +234,9 @@ public Trigger(GameObject parent, TriggerSettings settings, Bolt[] boltRefs)
 `parent` GameObject<br>
 The parent transform of the install point (part pivot and trigger).
 
-`settings` [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings.md)<br>
+`settings` [TriggerSettings](./TriggerSettings.md)<br>
 
-`boltRefs` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`boltRefs` [Bolt[]](./Bolt[].md)<br>
 
 ## Methods
 
@@ -253,7 +253,7 @@ public void initTrigger(GameObject parent, TriggerSettings settings)
 `parent` GameObject<br>
 The parent transform of the install point (part pivot and trigger).
 
-`settings` [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings.md)<br>
+`settings` [TriggerSettings](./TriggerSettings.md)<br>
 Trigger settings.
 
 ### **getSaveInfo()**
@@ -266,7 +266,7 @@ public TriggerSaveInfo getSaveInfo()
 
 #### Returns
 
-[TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)<br>
+[TriggerSaveInfo](./TriggerSaveInfo.md)<br>
 
 ### **enableTriggerCollider(Boolean)**
 
@@ -278,7 +278,7 @@ public void enableTriggerCollider(bool enabled)
 
 #### Parameters
 
-`enabled` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`enabled` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Set enabled or not
 
 ### **enableDisassemblyLogic(Boolean)**
@@ -291,7 +291,7 @@ public void enableDisassemblyLogic(bool enabled)
 
 #### Parameters
 
-`enabled` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`enabled` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 Set enabled or not
 
 ### **initBolts(Bolt[])**
@@ -304,11 +304,11 @@ public void initBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`bolts` [Bolt[]](./Bolt[].md)<br>
 
 ### **invokeAssembledEvent(Part)**
 
-Exposes [Trigger.onPartAssembledToTrigger](./tommojproductions.modapi.attachable.trigger.md#onpartassembledtotrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/system.action.invoke) method.
+Exposes [Trigger.onPartAssembledToTrigger](./Trigger.md#onpartassembledtotrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
 
 ```csharp
 internal void invokeAssembledEvent(Part assembledPart)
@@ -316,11 +316,11 @@ internal void invokeAssembledEvent(Part assembledPart)
 
 #### Parameters
 
-`assembledPart` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`assembledPart` [Part](./Part.md)<br>
 
 ### **invokeDisassembledEvent(Part)**
 
-Exposes [Trigger.onPartDisassembledFromTrigger](./tommojproductions.modapi.attachable.trigger.md#onpartdisassembledfromtrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/system.action.invoke) method.
+Exposes [Trigger.onPartDisassembledFromTrigger](./Trigger.md#onpartdisassembledfromtrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
 
 ```csharp
 internal void invokeDisassembledEvent(Part disassembledPart)
@@ -328,11 +328,11 @@ internal void invokeDisassembledEvent(Part disassembledPart)
 
 #### Parameters
 
-`disassembledPart` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`disassembledPart` [Part](./Part.md)<br>
 
 ### **invokePreAssembledEvent(Part)**
 
-Exposes [Trigger.onPartPreAssembledToTrigger](./tommojproductions.modapi.attachable.trigger.md#onpartpreassembledtotrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/system.action.invoke) method.
+Exposes [Trigger.onPartPreAssembledToTrigger](./Trigger.md#onpartpreassembledtotrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
 
 ```csharp
 internal void invokePreAssembledEvent(Part assembledPart)
@@ -340,11 +340,11 @@ internal void invokePreAssembledEvent(Part assembledPart)
 
 #### Parameters
 
-`assembledPart` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`assembledPart` [Part](./Part.md)<br>
 
 ### **invokePreDisassembledEvent(Part)**
 
-Exposes [Trigger.onPartPreDisassembledFromTrigger](./tommojproductions.modapi.attachable.trigger.md#onpartpredisassembledfromtrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/system.action.invoke) method.
+Exposes [Trigger.onPartPreDisassembledFromTrigger](./Trigger.md#onpartpredisassembledfromtrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
 
 ```csharp
 internal void invokePreDisassembledEvent(Part disassembledPart)
@@ -352,7 +352,7 @@ internal void invokePreDisassembledEvent(Part disassembledPart)
 
 #### Parameters
 
-`disassembledPart` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+`disassembledPart` [Part](./Part.md)<br>
 
 ### **refreshCache()**
 

@@ -8,7 +8,7 @@ Represents Torque to yield bolt specific settings.
 public class TorqueToYieldBoltSettings : BoltSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings.md) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md) → [TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BaseBoltSettings](./BaseBoltSettings.md) → [BoltSettings](./BoltSettings.md) → [TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)
 
 ## Fields
 
@@ -46,7 +46,7 @@ public bool canUseRachet;
 
 ### **posStep**
 
-Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings.md#posdirection). when un/tightening)
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./BoltSettings.md#posdirection). when un/tightening)
 
 ```csharp
 public float posStep;
@@ -124,7 +124,7 @@ public TorqueToYieldBoltSettings(TorqueToYieldBoltSettings s)
 
 #### Parameters
 
-`s` [TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)<br>
+`s` [TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)<br>
 
 ## Methods
 
@@ -136,4 +136,4 @@ public TorqueToYieldBoltSettings copy()
 
 #### Returns
 
-[TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)<br>
+[TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)<br>

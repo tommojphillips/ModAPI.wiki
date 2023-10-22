@@ -8,7 +8,7 @@ Represents all settings for a bolt.
 public class BoltWithNutSettings : BoltSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings.md) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md) → [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BaseBoltSettings](./BaseBoltSettings.md) → [BoltSettings](./BoltSettings.md) → [BoltWithNutSettings](./BoltWithNutSettings.md)
 
 ## Fields
 
@@ -54,7 +54,7 @@ public bool canUseRachet;
 
 ### **posStep**
 
-Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings.md#posdirection). when un/tightening)
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./BoltSettings.md#posdirection). when un/tightening)
 
 ```csharp
 public float posStep;
@@ -136,7 +136,7 @@ public BoltWithNutSettings(BoltWithNutSettings s)
 
 #### Parameters
 
-`s` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+`s` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
 the instance of bolt settings to copy.
 
 ## Methods
@@ -151,4 +151,4 @@ public BoltWithNutSettings copy()
 
 #### Returns
 
-[BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+[BoltWithNutSettings](./BoltWithNutSettings.md)<br>

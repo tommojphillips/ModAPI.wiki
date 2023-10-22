@@ -8,7 +8,7 @@ Represents the status database.
 public class Status
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Status](./tommojproductions.modapi.gamedatabase.status.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Status](./Status.md)
 
 ## Constructors
 

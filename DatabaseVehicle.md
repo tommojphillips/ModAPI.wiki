@@ -8,7 +8,7 @@ Represents vehicle data.
 public class DatabaseVehicle
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [DatabaseVehicle](./DatabaseVehicle.md)
 
 ## Fields
 

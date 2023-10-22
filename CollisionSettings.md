@@ -8,7 +8,7 @@ Represents the parts collision settings.
 public class CollisionSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [CollisionSettings](./tommojproductions.modapi.attachable.collisionsettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [CollisionSettings](./CollisionSettings.md)
 
 ## Fields
 
@@ -46,8 +46,8 @@ public PhysicMaterialType physicMaterialType;
 
 ### **providedColliders**
 
-Provided colliders. used to set physic mat on initailizePart if [PartSettings.setPhysicsMaterialOnInitialisePart](./tommojproductions.modapi.attachable.partsettings.md#setphysicsmaterialoninitialisepart) is true.
- and [CollisionSettings.physicMaterialType](./tommojproductions.modapi.attachable.collisionsettings.md#physicmaterialtype) is set to .
+Provided colliders. used to set physic mat on initailizePart if [PartSettings.setPhysicsMaterialOnInitialisePart](./PartSettings.md#setphysicsmaterialoninitialisepart) is true.
+ and [CollisionSettings.physicMaterialType](./CollisionSettings.md#physicmaterialtype) is set to .
 
 ```csharp
 public Collider[] providedColliders;
@@ -81,4 +81,4 @@ public CollisionSettings(CollisionSettings cs)
 
 #### Parameters
 
-`cs` [CollisionSettings](./tommojproductions.modapi.attachable.collisionsettings.md)<br>
+`cs` [CollisionSettings](./CollisionSettings.md)<br>

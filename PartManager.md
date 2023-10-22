@@ -8,13 +8,13 @@ Represents the Parts Manager. Handles Part AutoSave, Drop, Throw and Pick up Log
 public class PartManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartManager](./tommojproductions.modapi.attachable.partmanager.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartManager](./PartManager.md)
 
 ## Properties
 
 ### **inherentlyPickedParts**
 
-All parts that were set in . Reps all [Part](./tommojproductions.modapi.attachable.part.md) children in root [PartManager.pickedPart](./tommojproductions.modapi.attachable.partmanager.md#pickedpart).
+All parts that were set in . Reps all [Part](./Part.md) children in root [PartManager.pickedPart](./PartManager.md#pickedpart).
 
 ```csharp
 public Part[] inherentlyPickedParts { get; }
@@ -22,7 +22,7 @@ public Part[] inherentlyPickedParts { get; }
 
 #### Property Value
 
-[Part[]](./tommojproductions.modapi.attachable.part.md)<br>
+[Part[]](./Part[].md)<br>
 
 ### **pickedPart**
 
@@ -34,7 +34,7 @@ public Part pickedPart { get; }
 
 #### Property Value
 
-[Part](./tommojproductions.modapi.attachable.part.md)<br>
+[Part](./Part.md)<br>
 
 ### **pickedObject**
 
@@ -106,7 +106,7 @@ public bool assetsLoaded { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ## Constructors
 

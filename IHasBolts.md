@@ -20,7 +20,7 @@ public abstract Bolt[] bolts { get; }
 
 #### Property Value
 
-[Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+[Bolt[]](./Bolt[].md)<br>
 
 ### **hasBolts**
 
@@ -32,7 +32,7 @@ public abstract bool hasBolts { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ## Methods
 
@@ -46,5 +46,5 @@ void initBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+`bolts` [Bolt[]](./Bolt[].md)<br>
 the array of bolt references to init.

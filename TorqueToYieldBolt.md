@@ -10,7 +10,7 @@ Represents a Torque to yield bolt. When this bolt becomes completely tight, it c
 public class TorqueToYieldBolt : Bolt
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md) → [TorqueToYieldBolt](./tommojproductions.modapi.attachable.torquetoyieldbolt.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bolt](./Bolt.md) → [TorqueToYieldBolt](./TorqueToYieldBolt.md)
 
 ## Fields
 
@@ -34,11 +34,11 @@ public BoltSettings settings { get; }
 
 #### Property Value
 
-[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+[BoltSettings](./BoltSettings.md)<br>
 
 ### **torqueToYieldBolt**
 
-Bolt specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md).
+Bolt specific settings. derived from [BoltSettings](./BoltSettings.md).
 
 ```csharp
 public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
@@ -46,7 +46,7 @@ public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
 
 #### Property Value
 
-[TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)<br>
+[TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)<br>
 
 ### **wait**
 
@@ -59,7 +59,7 @@ public bool wait { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **scrollInput**
 
@@ -71,7 +71,7 @@ public int scrollInput { get; set; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **tightness**
 
@@ -83,7 +83,7 @@ public int tightness { get; set; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **isTight**
 
@@ -95,7 +95,7 @@ public bool isTight { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isLoose**
 
@@ -107,7 +107,7 @@ public bool isLoose { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **startPosition**
 
@@ -167,7 +167,7 @@ public int maxTightness { get; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **boltID**
 
@@ -179,7 +179,7 @@ public string boltID { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **model**
 
@@ -203,7 +203,7 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
-[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+[BoltCallback](./BoltCallback.md)<br>
 
 ### **routine**
 
@@ -229,7 +229,7 @@ public TorqueToYieldBolt()
 
 ### **onScrew**
 
-Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt.md#onloose), [Bolt.onTight](./Bolt.md#ontight).
 
 ```csharp
 public event Action onScrew;

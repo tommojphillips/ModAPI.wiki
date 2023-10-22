@@ -2,13 +2,13 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
-Represents The Crate ([Package](./tommojproductions.modapi.attachable.package.md)). Can hold multiple parts. Can be unpacked. Use the Digging Bar to pry open the crate!
+Represents The Crate ([Package](./Package.md)). Can hold multiple parts. Can be unpacked. Use the Digging Bar to pry open the crate!
 
 ```csharp
 public class Crate : Package
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md) → [Crate](./tommojproductions.modapi.attachable.crate.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Package](./Package.md) → [Crate](./Crate.md)
 
 ## Fields
 
@@ -80,7 +80,7 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
-[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+[PackageSettings](./PackageSettings.md)<br>
 
 ### **packageRigidBody**
 
@@ -104,7 +104,7 @@ public float packageMass { get; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ## Constructors
 
@@ -126,7 +126,7 @@ public Crate(string name)
 
 #### Parameters
 
-`name` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`name` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The name of the package
 
 ### **Crate(String, Vector3, Vector3, Vector3)**
@@ -139,7 +139,7 @@ public Crate(string name, Vector3 packagePosition, Vector3 packageRotation, Vect
 
 #### Parameters
 
-`name` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`name` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The name of the package
 
 `packagePosition` Vector3<br>
@@ -161,7 +161,7 @@ public Crate(PackageSettings packageSettings)
 
 #### Parameters
 
-`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+`packageSettings` [PackageSettings](./PackageSettings.md)<br>
 
 ## Methods
 

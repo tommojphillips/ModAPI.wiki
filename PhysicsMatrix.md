@@ -6,7 +6,7 @@ Namespace: TommoJProductions.ModApi
 public static class PhysicsMatrix
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PhysicsMatrix](./tommojproductions.modapi.physicsmatrix.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PhysicsMatrix](./PhysicsMatrix.md)
 
 ## Properties
 
@@ -20,7 +20,7 @@ public static Boolean[][] jaggeredMatrix { get; }
 
 #### Property Value
 
-[Boolean[][]](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean[][]](https://docs.microsoft.com/en-us/dotnet/api/Boolean[][])<br>
 
 ## Methods
 

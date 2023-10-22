@@ -8,7 +8,7 @@ Represents the battery status.
 public class Battery
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Battery](./tommojproductions.modapi.gamedatabase.battery.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Battery](./Battery.md)
 
 ## Properties
 

@@ -8,7 +8,7 @@ Represents the bolt save info class object.
 public class BoltSaveInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BoltSaveInfo](./tommojproductions.modapi.attachable.boltsaveinfo.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BoltSaveInfo](./BoltSaveInfo.md)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public int boltTightness { get; set; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **addNutTightness**
 
@@ -34,7 +34,7 @@ public int addNutTightness { get; set; }
 
 #### Property Value
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ## Constructors
 

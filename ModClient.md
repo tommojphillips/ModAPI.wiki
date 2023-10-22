@@ -10,7 +10,7 @@ Caches references for interacting with My Summer Car and PlayMaker. via Lazy Ini
 public class ModClient
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ModClient](./tommojproductions.modapi.modclient.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [ModClient](./ModClient.md)
 
 ## Fields
 
@@ -26,7 +26,7 @@ public static string VERSION;
 
 ### **instance**
 
-Gets the current [ModClient](./tommojproductions.modapi.modclient.md) instance.
+Gets the current [ModClient](./ModClient.md) instance.
 
 ```csharp
 public static ModClient instance { get; }
@@ -34,7 +34,7 @@ public static ModClient instance { get; }
 
 #### Property Value
 
-[ModClient](./tommojproductions.modapi.modclient.md)<br>
+[ModClient](./ModClient.md)<br>
 
 ### **assembleAudio**
 
@@ -94,7 +94,7 @@ public static bool guiDisassembleBool { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **guiAssemble**
 
@@ -118,7 +118,7 @@ public static bool guiAssembleBool { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **guiUse**
 
@@ -142,7 +142,7 @@ public static bool guiUseBool { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **guiInteraction**
 
@@ -166,7 +166,7 @@ public static string guiInteractionBool { get; set; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **guiDrive**
 
@@ -190,7 +190,7 @@ public static bool guiDriveBool { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **playerInMenu**
 
@@ -214,7 +214,7 @@ public static bool playerInMenuBool { get; set; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **playerCurrentVehicle**
 
@@ -238,7 +238,7 @@ public static PlayerMode getMode { get; }
 
 #### Property Value
 
-[PlayerMode](./tommojproductions.modapi.playermode.md)<br>
+[PlayerMode](./PlayerMode.md)<br>
 
 ### **loadedParts**
 
@@ -251,7 +251,7 @@ public static List<Part> loadedParts { get; }
 
 #### Property Value
 
-[List&lt;Part&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)<br>
+[List&lt;Part&gt;](https://docs.microsoft.com/en-us/dotnet/api/List`1)<br>
 
 ### **loadedBolts**
 
@@ -263,7 +263,7 @@ public static List<Bolt> loadedBolts { get; }
 
 #### Property Value
 
-[List&lt;Bolt&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)<br>
+[List&lt;Bolt&gt;](https://docs.microsoft.com/en-us/dotnet/api/List`1)<br>
 
 ### **getHandPickUpFsm**
 
@@ -303,7 +303,7 @@ FsmGameObject<br>
 
 ### **isInHandMode**
 
-Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./tommojproductions.modapi.modclient.md#gethandpickupfsm).Active.
+Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./ModClient.md#gethandpickupfsm).Active.
 
 ```csharp
 public static bool isInHandMode { get; }
@@ -311,7 +311,7 @@ public static bool isInHandMode { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isHandEmpty**
 
@@ -323,7 +323,7 @@ public static bool isHandEmpty { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **getModsFolderFi**
 
@@ -335,7 +335,7 @@ public static FieldInfo getModsFolderFi { get; }
 
 #### Property Value
 
-[FieldInfo](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.fieldinfo)<br>
+[FieldInfo](https://docs.microsoft.com/en-us/dotnet/api/FieldInfo)<br>
 
 ### **getModsFolder**
 
@@ -347,11 +347,11 @@ public static string getModsFolder { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **getToolWrenchSize_boltSize**
 
-Cache. gets the currently used wrench size casted to a [BoltSize](./tommojproductions.modapi.attachable.boltsize.md)
+Cache. gets the currently used wrench size casted to a [BoltSize](./BoltSize.md)
 
 ```csharp
 public static BoltSize getToolWrenchSize_boltSize { get; }
@@ -359,7 +359,7 @@ public static BoltSize getToolWrenchSize_boltSize { get; }
 
 #### Property Value
 
-[BoltSize](./tommojproductions.modapi.attachable.boltsize.md)<br>
+[BoltSize](./BoltSize.md)<br>
 
 ### **getToolWrenchSize_float**
 
@@ -371,7 +371,7 @@ public static float getToolWrenchSize_float { get; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **getSpannerBoltingSpeed**
 
@@ -383,7 +383,7 @@ public static float getSpannerBoltingSpeed { get; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **getRachetBoltingSpeed**
 
@@ -395,7 +395,7 @@ public static float getRachetBoltingSpeed { get; }
 
 #### Property Value
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **getActiveBoltMaterial**
 
@@ -479,7 +479,7 @@ public static string getGameFolder { get; }
 
 #### Property Value
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **getPlayerHasRatchet**
 
@@ -515,7 +515,7 @@ public static DevMode devModeBehaviour { get; internal set; }
 
 #### Property Value
 
-[DevMode](./tommojproductions.modapi.devmode.md)<br>
+[DevMode](./DevMode.md)<br>
 
 ### **levelManager**
 
@@ -527,7 +527,7 @@ public static LevelManager levelManager { get; internal set; }
 
 #### Property Value
 
-[LevelManager](./tommojproductions.modapi.levelmanager.md)<br>
+[LevelManager](./LevelManager.md)<br>
 
 ### **getBoltManager**
 
@@ -539,7 +539,7 @@ public static BoltManager getBoltManager { get; }
 
 #### Property Value
 
-[BoltManager](./tommojproductions.modapi.attachable.boltmanager.md)<br>
+[BoltManager](./BoltManager.md)<br>
 
 ### **getInteractionManager**
 
@@ -551,7 +551,7 @@ public static InteractionManager getInteractionManager { get; }
 
 #### Property Value
 
-[InteractionManager](./tommojproductions.modapi.interactions.interactionmanager.md)<br>
+[InteractionManager](./InteractionManager.md)<br>
 
 ### **getPartManager**
 
@@ -563,7 +563,7 @@ public static PartManager getPartManager { get; }
 
 #### Property Value
 
-[PartManager](./tommojproductions.modapi.attachable.partmanager.md)<br>
+[PartManager](./PartManager.md)<br>
 
 ### **modapiGo**
 
@@ -587,7 +587,7 @@ public static bool loaded { get; }
 
 #### Property Value
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ## Constructors
 
@@ -609,18 +609,18 @@ public static double drawPropertyEdit(string propertyName, double property, int 
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property double name
 
-`property` [Double](https://docs.microsoft.com/en-us/dotnet/api/system.double)<br>
+`property` [Double](https://docs.microsoft.com/en-us/dotnet/api/Double)<br>
 the reference double to draw/edit
 
-`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 max length of textfield
 
 #### Returns
 
-[Double](https://docs.microsoft.com/en-us/dotnet/api/system.double)<br>
+[Double](https://docs.microsoft.com/en-us/dotnet/api/Double)<br>
 
 ### **drawPropertyBool(String, Boolean&)**
 
@@ -632,15 +632,15 @@ public static bool drawPropertyBool(string propertyName, Boolean& property)
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 the property bool name
 
-`property` [Boolean&](https://docs.microsoft.com/en-us/dotnet/api/system.boolean&)<br>
+`property` [Boolean&](https://docs.microsoft.com/en-us/dotnet/api/Boolean&)<br>
 the reference bool to draw/edit
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if  has changed.
 
 ### **drawPropertyBool(String, Boolean)**
@@ -653,15 +653,15 @@ public static bool drawPropertyBool(string propertyName, bool property)
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 the property bool name
 
-`property` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`property` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 the reference bool to draw/edit
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **drawProperty(Object)**
 
@@ -673,7 +673,7 @@ public static void drawProperty(object property)
 
 #### Parameters
 
-`property` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+`property` [Object](https://docs.microsoft.com/en-us/dotnet/api/Object)<br>
 the reference of the property to draw.
 
 ### **drawProperty(String)**
@@ -686,7 +686,7 @@ public static void drawProperty(string property)
 
 #### Parameters
 
-`property` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`property` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 the reference of the property to draw.
 
 ### **drawProperty(Object, Object)**
@@ -699,15 +699,15 @@ public static void drawProperty(object propertyName, object property)
 
 #### Parameters
 
-`propertyName` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+`propertyName` [Object](https://docs.microsoft.com/en-us/dotnet/api/Object)<br>
 The property object name
 
-`property` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+`property` [Object](https://docs.microsoft.com/en-us/dotnet/api/Object)<br>
 the reference of the property to draw.
 
 ### **guiInteract(String, GuiInteractSymbol)**
 
-Displays Interaction text and an optional symbol. Use [ModClient.guiInteractReset()](./tommojproductions.modapi.modclient.md#guiinteractreset) to reset the gui.
+Displays Interaction text and an optional symbol. Use [ModClient.guiInteractReset()](./ModClient.md#guiinteractreset) to reset the gui.
 
 ```csharp
 public static void guiInteract(string text, GuiInteractSymbol guiInteractSymbol)
@@ -715,10 +715,10 @@ public static void guiInteract(string text, GuiInteractSymbol guiInteractSymbol)
 
 #### Parameters
 
-`text` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`text` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The text to display.
 
-`guiInteractSymbol` [GuiInteractSymbol](./tommojproductions.modapi.guiinteractsymbol.md)<br>
+`guiInteractSymbol` [GuiInteractSymbol](./GuiInteractSymbol.md)<br>
 Whether or not to display a symbol.
 
 ### **guiInteractReset()**
@@ -739,9 +739,9 @@ public static void print(string format, Object[] args)
 
 #### Parameters
 
-`format` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`format` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
-`args` [Object[]](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+`args` [Object[]](https://docs.microsoft.com/en-us/dotnet/api/Object[])<br>
 
 ### **getMask(LayerMasks[])**
 
@@ -753,12 +753,12 @@ public static int getMask(LayerMasks[] masks)
 
 #### Parameters
 
-`masks` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+`masks` [LayerMasks[]](./LayerMasks[].md)<br>
 layermasks
 
 #### Returns
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **raycastForBehaviour&lt;T&gt;(LayerMasks[])**
 
@@ -775,7 +775,7 @@ the type of behaviour to raycast for.
 
 #### Parameters
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+`layers` [LayerMasks[]](./LayerMasks[].md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -798,10 +798,10 @@ the type of behaviour to raycast for.
 
 #### Parameters
 
-`centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if true. uses the center of the screen regardless where the mouse is.
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+`layers` [LayerMasks[]](./LayerMasks[].md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -824,10 +824,10 @@ the type of behaviour to raycast for.
 
 #### Parameters
 
-`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the max distance of the ray.
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+`layers` [LayerMasks[]](./LayerMasks[].md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -850,13 +850,13 @@ the type of behaviour to raycast for.
 
 #### Parameters
 
-`centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if true. uses the center of the screen regardless where the mouse is.
 
-`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the max distance of the ray.
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+`layers` [LayerMasks[]](./LayerMasks[].md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -866,7 +866,7 @@ the instance of  if found. if not returns null.
 
 ### **raycast(RaycastHit&, Single, Boolean, LayerMasks[])**
 
-raycasts. uses cached player camera (see: [ModClient.getPlayerCamera](./tommojproductions.modapi.modclient.md#getplayercamera)) for improved performace. mod developers using ModAPI are recommended to use this instead of their own  calls.
+raycasts. uses cached player camera (see: [ModClient.getPlayerCamera](./ModClient.md#getplayercamera)) for improved performace. mod developers using ModAPI are recommended to use this instead of their own  calls.
 
 ```csharp
 public static bool raycast(RaycastHit& raycastHit, float maxDistance, bool centerOfScreen, LayerMasks[] layers)
@@ -877,18 +877,18 @@ public static bool raycast(RaycastHit& raycastHit, float maxDistance, bool cente
 `raycastHit` RaycastHit&<br>
 the raycast hit info.
 
-`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the max distance of the ray.
 
-`centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+`centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if true. uses the center of the screen regardless where the mouse is.
 
-`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+`layers` [LayerMasks[]](./LayerMasks[].md)<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if the raycast hit anything.
 
 ### **addES2Type&lt;T, _ES2Type&gt;()**
@@ -919,7 +919,7 @@ internal static void setModApiGo(GameObject gameObject)
 
 ### **refreshCache()**
 
-sets  to null. thus next call to [ModClient.instance](./tommojproductions.modapi.modclient.md#instance) will create a new instance.
+sets  to null. thus next call to [ModClient.instance](./ModClient.md#instance) will create a new instance.
 
 ```csharp
 internal static void refreshCache()
@@ -937,7 +937,7 @@ internal static PlayMakerFSM getData(GameObject go, string childName)
 
 `go` GameObject<br>
 
-`childName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`childName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 #### Returns
 
@@ -954,12 +954,12 @@ public static int getRandomIndex(int length)
 
 #### Parameters
 
-`length` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`length` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the max value the random index can be.
 
 #### Returns
 
-[Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+[Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **createParentGameObject(String, Transform)**
 
@@ -971,7 +971,7 @@ public static GameObject createParentGameObject(string parentName, Transform par
 
 #### Parameters
 
-`parentName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`parentName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 `parent` Transform<br>
 
@@ -990,10 +990,10 @@ public static Texture2D createTextureFromColor(int width, int height, Color col)
 
 #### Parameters
 
-`width` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`width` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 width of texture
 
-`height` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`height` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 height of texture
 
 `col` Color<br>
@@ -1017,10 +1017,10 @@ public static void playSoundAt(Transform transform, string soundType, string var
 `transform` Transform<br>
 the world position to play sound at.
 
-`soundType` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`soundType` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The sound type group. eg =&gt; CarBuilding
 
-`variantName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`variantName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The sound variant in the soundType group. eg =&gt; Assemble
 
 ### **playSoundAtInterupt(Transform, String, String)**
@@ -1036,10 +1036,10 @@ public static void playSoundAtInterupt(Transform transform, string soundType, st
 `transform` Transform<br>
 the world position to play sound at.
 
-`soundType` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`soundType` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The sound type group. eg =&gt; CarBuilding
 
-`variantName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`variantName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The sound variant in the soundType group. eg =&gt; Assemble
 
 ### **getMasterAudio(String, String)**
@@ -1052,10 +1052,10 @@ public static AudioSource getMasterAudio(string soundType, string variantName)
 
 #### Parameters
 
-`soundType` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`soundType` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The sound type group. eg =&gt; CarBuilding
 
-`variantName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`variantName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The sound variant in the soundType group. eg =&gt; assemble
 
 #### Returns
@@ -1072,15 +1072,15 @@ public static float unclampedLerp(float from, float to, float t)
 
 #### Parameters
 
-`from` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`from` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
-`to` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`to` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
-`t` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`t` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 #### Returns
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **clampedLerp(Single, Single, Single, Single, Single)**
 
@@ -1092,24 +1092,24 @@ public static float clampedLerp(float from, float to, float t, float min, float 
 
 #### Parameters
 
-`from` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`from` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the start or from value.
 
-`to` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`to` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the end or to value.
 
-`t` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`t` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the time value.
 
-`min` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`min` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 The min value for .
 
-`max` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`max` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 The max value for .
 
 #### Returns
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **approximately(Single, Single, Single)**
 
@@ -1121,17 +1121,17 @@ public static bool approximately(float a, float b, float threshold)
 
 #### Parameters
 
-`a` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`a` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the a param to compare
 
-`b` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`b` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the b param to compare.
 
-`threshold` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`threshold` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **drawGamePartInfo(GamePart)**
 
@@ -1143,7 +1143,7 @@ public static void drawGamePartInfo(GamePart gp)
 
 #### Parameters
 
-`gp` [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md)<br>
+`gp` [GamePart](./GamePart.md)<br>
 
 ### **drawPropertyVector3(String, Vector3&)**
 
@@ -1155,7 +1155,7 @@ public static void drawPropertyVector3(string propertyName, Vector3& vector3)
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property vector3 name
 
 `vector3` Vector3&<br>
@@ -1171,7 +1171,7 @@ public static Vector3 drawPropertyVector3(string propertyName, Vector3 vector3)
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property vector3 name
 
 `vector3` Vector3<br>
@@ -1235,7 +1235,7 @@ The type of enum
 `e` T&<br>
 Reference enum (selected)
 
-`name` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`name` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The name of the member enum.
 
 ### **drawPropertyEnum&lt;T&gt;(T)**
@@ -1278,7 +1278,7 @@ The type of enum
 `e` T<br>
 Reference enum (selected)
 
-`name` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`name` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The name of the member enum.
 
 #### Returns
@@ -1287,7 +1287,7 @@ T<br>
 
 ### **drawPropertyEdit(String, String&, Int32)**
 
-[GUI] draws a property of type [String](https://docs.microsoft.com/en-us/dotnet/api/system.string) that can be edited
+[GUI] draws a property of type [String](https://docs.microsoft.com/en-us/dotnet/api/String) that can be edited
 
 ```csharp
 public static bool drawPropertyEdit(string propertyName, String& property, int maxLength)
@@ -1295,23 +1295,23 @@ public static bool drawPropertyEdit(string propertyName, String& property, int m
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property name
 
-`property` [String&](https://docs.microsoft.com/en-us/dotnet/api/system.string&)<br>
+`property` [String&](https://docs.microsoft.com/en-us/dotnet/api/String&)<br>
 the reference string to draw/edit
 
-`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 max length of textfield (number of letters.)
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if  has changed.
 
 ### **drawPropertyEdit(String, String, Int32)**
 
-[GUI] draws a property of type [String](https://docs.microsoft.com/en-us/dotnet/api/system.string) that can be edited
+[GUI] draws a property of type [String](https://docs.microsoft.com/en-us/dotnet/api/String) that can be edited
 
 ```csharp
 public static string drawPropertyEdit(string propertyName, string property, int maxLength)
@@ -1319,23 +1319,23 @@ public static string drawPropertyEdit(string propertyName, string property, int 
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property name
 
-`property` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`property` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 the reference string to draw/edit
 
-`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 max length of textfield (number of letters.)
 
 #### Returns
 
-[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 returns the property
 
 ### **drawPropertyEdit(String, Int32&, Int32)**
 
-[GUI] draws a property of type [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32) that can be edited
+[GUI] draws a property of type [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32) that can be edited
 
 ```csharp
 public static bool drawPropertyEdit(string propertyName, Int32& property, int maxLength)
@@ -1343,18 +1343,18 @@ public static bool drawPropertyEdit(string propertyName, Int32& property, int ma
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property int name
 
-`property` [Int32&](https://docs.microsoft.com/en-us/dotnet/api/system.int32&)<br>
+`property` [Int32&](https://docs.microsoft.com/en-us/dotnet/api/Int32&)<br>
 the reference int to draw/edit
 
-`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 max length of textfield (number of letters.)
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if  has changed.
 
 ### **drawPropertyEdit(String, Int32, Int32)**
@@ -1367,22 +1367,22 @@ public static float drawPropertyEdit(string propertyName, int property, int maxL
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property int name
 
-`property` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`property` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the reference int to draw/edit
 
-`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 max length of textfield
 
 #### Returns
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **drawPropertyEdit(String, Single&, Int32)**
 
-[GUI] draws a property of type [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single) that can be edited
+[GUI] draws a property of type [Single](https://docs.microsoft.com/en-us/dotnet/api/Single) that can be edited
 
 ```csharp
 public static bool drawPropertyEdit(string propertyName, Single& property, int maxLength)
@@ -1390,18 +1390,18 @@ public static bool drawPropertyEdit(string propertyName, Single& property, int m
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property float name
 
-`property` [Single&](https://docs.microsoft.com/en-us/dotnet/api/system.single&)<br>
+`property` [Single&](https://docs.microsoft.com/en-us/dotnet/api/Single&)<br>
 the reference float to draw/edit
 
-`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 max length of textfield (number of letters.)
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if  has changed.
 
 ### **drawPropertyEdit(String, Single, Int32)**
@@ -1414,22 +1414,22 @@ public static float drawPropertyEdit(string propertyName, float property, int ma
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property float name
 
-`property` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+`property` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the reference float to draw/edit
 
-`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 max length of textfield
 
 #### Returns
 
-[Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
+[Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **drawPropertyEdit(String, Double&, Int32)**
 
-[GUI] draws a property of type [Double](https://docs.microsoft.com/en-us/dotnet/api/system.double) that can be edited
+[GUI] draws a property of type [Double](https://docs.microsoft.com/en-us/dotnet/api/Double) that can be edited
 
 ```csharp
 public static bool drawPropertyEdit(string propertyName, Double& property, int maxLength)
@@ -1437,16 +1437,16 @@ public static bool drawPropertyEdit(string propertyName, Double& property, int m
 
 #### Parameters
 
-`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`propertyName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The property double name
 
-`property` [Double&](https://docs.microsoft.com/en-us/dotnet/api/system.double&)<br>
+`property` [Double&](https://docs.microsoft.com/en-us/dotnet/api/Double&)<br>
 the reference double to draw/edit
 
-`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+`maxLength` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 max length of textfield (number of letters.)
 
 #### Returns
 
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if  has changed.

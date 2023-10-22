@@ -8,7 +8,7 @@ The Base Bolt. All basic bolt function of a bolt. Overridable.
 public class Bolt
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bolt](./Bolt.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bolt](./Bolt)
 
 ## Fields
 
@@ -48,7 +48,7 @@ public BoltSettings settings { get; protected set; }
 
 #### Property Value
 
-[BoltSettings](./BoltSettings.md)<br>
+[BoltSettings](./BoltSettings)<br>
 
 ### **wait**
 
@@ -205,7 +205,7 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
-[BoltCallback](./BoltCallback.md)<br>
+[BoltCallback](./BoltCallback)<br>
 
 ### **routine**
 
@@ -237,7 +237,7 @@ public Bolt(BoltSettings settings, Vector3 position, Vector3 eulerAngles)
 
 #### Parameters
 
-`settings` [BoltSettings](./BoltSettings.md)<br>
+`settings` [BoltSettings](./BoltSettings)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -259,7 +259,7 @@ public Bolt(int tightness, BoltSettings settings, Vector3 position, Vector3 eule
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The the tightness of the bolt.
 
-`settings` [BoltSettings](./BoltSettings.md)<br>
+`settings` [BoltSettings](./BoltSettings)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -301,7 +301,7 @@ The bolt logic. runs continuously while looking at the bolt. Stops every bolt fr
 
 #### Parameters
 
-`bcb` [BoltCallback](./BoltCallback.md)<br>
+`bcb` [BoltCallback](./BoltCallback)<br>
 The callback that invoked this.
 
 #### Returns
@@ -339,7 +339,7 @@ public void init(int tightness, BoltSettings baseSettings, Vector3 position, Vec
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The tightness of the bolt.
 
-`baseSettings` [BoltSettings](./BoltSettings.md)<br>
+`baseSettings` [BoltSettings](./BoltSettings)<br>
 the bolt settings.
 
 `position` Vector3<br>
@@ -429,7 +429,7 @@ Set enabled or not
 
 ### **bcb_mouseEnter(BoltCallback)**
 
-On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./Bolt.md#routine) to that coroutine.
+On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./Bolt#routine) to that coroutine.
 
 ```csharp
 public void bcb_mouseEnter(BoltCallback bcb)
@@ -437,12 +437,12 @@ public void bcb_mouseEnter(BoltCallback bcb)
 
 #### Parameters
 
-`bcb` [BoltCallback](./BoltCallback.md)<br>
+`bcb` [BoltCallback](./BoltCallback)<br>
 The callback that invoked the bolt mouse enter event.
 
 ### **bcb_mouseExit(BoltCallback)**
 
-On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./Bolt.md#routine) to .
+On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./Bolt#routine) to .
 
 ```csharp
 public void bcb_mouseExit(BoltCallback bcb)
@@ -450,12 +450,12 @@ public void bcb_mouseExit(BoltCallback bcb)
 
 #### Parameters
 
-`bcb` [BoltCallback](./BoltCallback.md)<br>
+`bcb` [BoltCallback](./BoltCallback)<br>
 The callback that invoked the mouse exit event.
 
 ### **invokeOnScrew()**
 
-Invokes the [Bolt.onScrew](./Bolt.md#onscrew) event.
+Invokes the [Bolt.onScrew](./Bolt#onscrew) event.
 
 ```csharp
 public void invokeOnScrew()
@@ -463,7 +463,7 @@ public void invokeOnScrew()
 
 ### **invokeOnTight()**
 
-Invokes the [Bolt.onTight](./Bolt.md#ontight) event.
+Invokes the [Bolt.onTight](./Bolt#ontight) event.
 
 ```csharp
 public void invokeOnTight()
@@ -471,7 +471,7 @@ public void invokeOnTight()
 
 ### **invokeOnLoose()**
 
-Invokes the [Bolt.onLoose](./Bolt.md#onloose) event.
+Invokes the [Bolt.onLoose](./Bolt#onloose) event.
 
 ```csharp
 public void invokeOnLoose()
@@ -479,7 +479,7 @@ public void invokeOnLoose()
 
 ### **invokeOutTight()**
 
-Invokes the [Bolt.outTight](./Bolt.md#outtight) event.
+Invokes the [Bolt.outTight](./Bolt#outtight) event.
 
 ```csharp
 public void invokeOutTight()
@@ -487,7 +487,7 @@ public void invokeOutTight()
 
 ### **invokeOutLoose()**
 
-Invokes the [Bolt.outLoose](./Bolt.md#outloose) event.
+Invokes the [Bolt.outLoose](./Bolt#outloose) event.
 
 ```csharp
 public void invokeOutLoose()
@@ -503,7 +503,7 @@ public static bool validateBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./Bolt[].md)<br>
+`bolts` [Bolt[]](./Bolt[])<br>
 
 #### Returns
 
@@ -525,7 +525,7 @@ public static Int32[] getBoltSaveInfo(Bolt[] bolts, bool hasBolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./Bolt[].md)<br>
+`bolts` [Bolt[]](./Bolt[])<br>
 
 `hasBolts` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
@@ -538,7 +538,7 @@ All tightness values in an int array.
 
 ### **onScrew**
 
-Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt.md#onloose), [Bolt.onTight](./Bolt.md#ontight).
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt#onloose), [Bolt.onTight](./Bolt#ontight).
 
 ```csharp
 public event Action onScrew;

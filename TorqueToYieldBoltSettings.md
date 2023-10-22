@@ -8,7 +8,7 @@ Represents Torque to yield bolt specific settings.
 public class TorqueToYieldBoltSettings : BoltSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BaseBoltSettings](./BaseBoltSettings.md) → [BoltSettings](./BoltSettings.md) → [TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BaseBoltSettings](./BaseBoltSettings) → [BoltSettings](./BoltSettings) → [TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings)
 
 ## Fields
 
@@ -46,7 +46,7 @@ public bool canUseRachet;
 
 ### **posStep**
 
-Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./BoltSettings.md#posdirection). when un/tightening)
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./BoltSettings#posdirection). when un/tightening)
 
 ```csharp
 public float posStep;
@@ -124,7 +124,7 @@ public TorqueToYieldBoltSettings(TorqueToYieldBoltSettings s)
 
 #### Parameters
 
-`s` [TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)<br>
+`s` [TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings)<br>
 
 ## Methods
 
@@ -136,4 +136,4 @@ public TorqueToYieldBoltSettings copy()
 
 #### Returns
 
-[TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)<br>
+[TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings)<br>

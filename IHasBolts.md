@@ -20,7 +20,7 @@ public abstract Bolt[] bolts { get; }
 
 #### Property Value
 
-[Bolt[]](./Bolt[].md)<br>
+[Bolt[]](./Bolt[])<br>
 
 ### **hasBolts**
 
@@ -46,5 +46,5 @@ void initBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./Bolt[].md)<br>
+`bolts` [Bolt[]](./Bolt[])<br>
 the array of bolt references to init.

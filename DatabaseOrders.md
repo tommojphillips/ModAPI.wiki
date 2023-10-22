@@ -8,7 +8,7 @@ Represents the database orders.
 public class DatabaseOrders
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [DatabaseOrders](./DatabaseOrders.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [DatabaseOrders](./DatabaseOrders)
 
 ## Constructors
 

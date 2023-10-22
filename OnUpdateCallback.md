@@ -8,7 +8,7 @@ Represents the on update fsm state action callback.
 public class OnUpdateCallback : FsmStateActionCallback, HutongGames.PlayMaker.IFsmStateAction
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → FsmStateAction → [FsmStateActionCallback](./FsmStateActionCallback.md) → [OnUpdateCallback](./OnUpdateCallback.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → FsmStateAction → [FsmStateActionCallback](./FsmStateActionCallback) → [OnUpdateCallback](./OnUpdateCallback)<br>
 Implements IFsmStateAction
 
 ## Fields
@@ -49,7 +49,7 @@ public CallbackType callbackType { get; }
 
 #### Property Value
 
-[CallbackType](./CallbackType.md)<br>
+[CallbackType](./CallbackType)<br>
 
 ### **Name**
 

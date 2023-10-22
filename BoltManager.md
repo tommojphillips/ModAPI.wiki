@@ -8,7 +8,7 @@ Represents Bolt Manager. Logic.
 public class BoltManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BoltManager](./BoltManager.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BoltManager](./BoltManager)
 
 ## Fields
 

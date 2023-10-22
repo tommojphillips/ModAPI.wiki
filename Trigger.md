@@ -8,8 +8,8 @@ Represents a trigger for a part.
 public class Trigger : IHasBolts
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Trigger](./Trigger.md)<br>
-Implements [IHasBolts](./IHasBolts.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Trigger](./Trigger)<br>
+Implements [IHasBolts](./IHasBolts)
 
 ## Fields
 
@@ -23,7 +23,7 @@ public static List<Trigger> loadedTriggers;
 
 ### **triggerDictionary**
 
-Represents All [Trigger](./Trigger.md)s that are in game. by trigger type ([TriggerData](./TriggerData.md)) then by key ([Trigger.triggerID](./Trigger.md#triggerid))
+Represents All [Trigger](./Trigger)s that are in game. by trigger type ([TriggerData](./TriggerData)) then by key ([Trigger.triggerID](./Trigger#triggerid))
 
 ```csharp
 public static Dictionary<TriggerData, Dictionary<string, Trigger>> triggerDictionary;
@@ -65,7 +65,7 @@ public TriggerCallback callback { get; }
 
 #### Property Value
 
-[TriggerCallback](./TriggerCallback.md)<br>
+[TriggerCallback](./TriggerCallback)<br>
 
 ### **installPoint**
 
@@ -113,7 +113,7 @@ public Bolt[] bolts { get; }
 
 #### Property Value
 
-[Bolt[]](./Bolt[].md)<br>
+[Bolt[]](./Bolt[])<br>
 
 ### **hasBolts**
 
@@ -209,13 +209,13 @@ public TriggerSettings settings { get; }
 
 #### Property Value
 
-[TriggerSettings](./TriggerSettings.md)<br>
+[TriggerSettings](./TriggerSettings)<br>
 
 ## Constructors
 
 ### **Trigger()**
 
-Initializes a new instance of trigger. Note, Make sure to set up the trigger! [Trigger.initTrigger(GameObject, TriggerSettings)](./Trigger.md#inittriggergameobject-triggersettings)
+Initializes a new instance of trigger. Note, Make sure to set up the trigger! [Trigger.initTrigger(GameObject, TriggerSettings)](./Trigger#inittriggergameobject-triggersettings)
 
 ```csharp
 public Trigger()
@@ -234,9 +234,9 @@ public Trigger(GameObject parent, TriggerSettings settings, Bolt[] boltRefs)
 `parent` GameObject<br>
 The parent transform of the install point (part pivot and trigger).
 
-`settings` [TriggerSettings](./TriggerSettings.md)<br>
+`settings` [TriggerSettings](./TriggerSettings)<br>
 
-`boltRefs` [Bolt[]](./Bolt[].md)<br>
+`boltRefs` [Bolt[]](./Bolt[])<br>
 
 ## Methods
 
@@ -253,7 +253,7 @@ public void initTrigger(GameObject parent, TriggerSettings settings)
 `parent` GameObject<br>
 The parent transform of the install point (part pivot and trigger).
 
-`settings` [TriggerSettings](./TriggerSettings.md)<br>
+`settings` [TriggerSettings](./TriggerSettings)<br>
 Trigger settings.
 
 ### **getSaveInfo()**
@@ -266,7 +266,7 @@ public TriggerSaveInfo getSaveInfo()
 
 #### Returns
 
-[TriggerSaveInfo](./TriggerSaveInfo.md)<br>
+[TriggerSaveInfo](./TriggerSaveInfo)<br>
 
 ### **enableTriggerCollider(Boolean)**
 
@@ -304,11 +304,11 @@ public void initBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./Bolt[].md)<br>
+`bolts` [Bolt[]](./Bolt[])<br>
 
 ### **invokeAssembledEvent(Part)**
 
-Exposes [Trigger.onPartAssembledToTrigger](./Trigger.md#onpartassembledtotrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
+Exposes [Trigger.onPartAssembledToTrigger](./Trigger#onpartassembledtotrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
 
 ```csharp
 internal void invokeAssembledEvent(Part assembledPart)
@@ -316,11 +316,11 @@ internal void invokeAssembledEvent(Part assembledPart)
 
 #### Parameters
 
-`assembledPart` [Part](./Part.md)<br>
+`assembledPart` [Part](./Part)<br>
 
 ### **invokeDisassembledEvent(Part)**
 
-Exposes [Trigger.onPartDisassembledFromTrigger](./Trigger.md#onpartdisassembledfromtrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
+Exposes [Trigger.onPartDisassembledFromTrigger](./Trigger#onpartdisassembledfromtrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
 
 ```csharp
 internal void invokeDisassembledEvent(Part disassembledPart)
@@ -328,11 +328,11 @@ internal void invokeDisassembledEvent(Part disassembledPart)
 
 #### Parameters
 
-`disassembledPart` [Part](./Part.md)<br>
+`disassembledPart` [Part](./Part)<br>
 
 ### **invokePreAssembledEvent(Part)**
 
-Exposes [Trigger.onPartPreAssembledToTrigger](./Trigger.md#onpartpreassembledtotrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
+Exposes [Trigger.onPartPreAssembledToTrigger](./Trigger#onpartpreassembledtotrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
 
 ```csharp
 internal void invokePreAssembledEvent(Part assembledPart)
@@ -340,11 +340,11 @@ internal void invokePreAssembledEvent(Part assembledPart)
 
 #### Parameters
 
-`assembledPart` [Part](./Part.md)<br>
+`assembledPart` [Part](./Part)<br>
 
 ### **invokePreDisassembledEvent(Part)**
 
-Exposes [Trigger.onPartPreDisassembledFromTrigger](./Trigger.md#onpartpredisassembledfromtrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
+Exposes [Trigger.onPartPreDisassembledFromTrigger](./Trigger#onpartpredisassembledfromtrigger)'s [Action.Invoke()](https://docs.microsoft.com/en-us/dotnet/api/Action.invoke) method.
 
 ```csharp
 internal void invokePreDisassembledEvent(Part disassembledPart)
@@ -352,7 +352,7 @@ internal void invokePreDisassembledEvent(Part disassembledPart)
 
 #### Parameters
 
-`disassembledPart` [Part](./Part.md)<br>
+`disassembledPart` [Part](./Part)<br>
 
 ### **refreshCache()**
 

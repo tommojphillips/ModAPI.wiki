@@ -10,7 +10,7 @@ Caches references for interacting with My Summer Car and PlayMaker. via Lazy Ini
 public class ModClient
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [ModClient](./ModClient.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [ModClient](./ModClient)
 
 ## Fields
 
@@ -26,7 +26,7 @@ public static string VERSION;
 
 ### **instance**
 
-Gets the current [ModClient](./ModClient.md) instance.
+Gets the current [ModClient](./ModClient) instance.
 
 ```csharp
 public static ModClient instance { get; }
@@ -34,7 +34,7 @@ public static ModClient instance { get; }
 
 #### Property Value
 
-[ModClient](./ModClient.md)<br>
+[ModClient](./ModClient)<br>
 
 ### **assembleAudio**
 
@@ -238,7 +238,7 @@ public static PlayerMode getMode { get; }
 
 #### Property Value
 
-[PlayerMode](./PlayerMode.md)<br>
+[PlayerMode](./PlayerMode)<br>
 
 ### **loadedParts**
 
@@ -303,7 +303,7 @@ FsmGameObject<br>
 
 ### **isInHandMode**
 
-Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./ModClient.md#gethandpickupfsm).Active.
+Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./ModClient#gethandpickupfsm).Active.
 
 ```csharp
 public static bool isInHandMode { get; }
@@ -351,7 +351,7 @@ public static string getModsFolder { get; }
 
 ### **getToolWrenchSize_boltSize**
 
-Cache. gets the currently used wrench size casted to a [BoltSize](./BoltSize.md)
+Cache. gets the currently used wrench size casted to a [BoltSize](./BoltSize)
 
 ```csharp
 public static BoltSize getToolWrenchSize_boltSize { get; }
@@ -359,7 +359,7 @@ public static BoltSize getToolWrenchSize_boltSize { get; }
 
 #### Property Value
 
-[BoltSize](./BoltSize.md)<br>
+[BoltSize](./BoltSize)<br>
 
 ### **getToolWrenchSize_float**
 
@@ -515,7 +515,7 @@ public static DevMode devModeBehaviour { get; internal set; }
 
 #### Property Value
 
-[DevMode](./DevMode.md)<br>
+[DevMode](./DevMode)<br>
 
 ### **levelManager**
 
@@ -527,7 +527,7 @@ public static LevelManager levelManager { get; internal set; }
 
 #### Property Value
 
-[LevelManager](./LevelManager.md)<br>
+[LevelManager](./LevelManager)<br>
 
 ### **getBoltManager**
 
@@ -539,7 +539,7 @@ public static BoltManager getBoltManager { get; }
 
 #### Property Value
 
-[BoltManager](./BoltManager.md)<br>
+[BoltManager](./BoltManager)<br>
 
 ### **getInteractionManager**
 
@@ -551,7 +551,7 @@ public static InteractionManager getInteractionManager { get; }
 
 #### Property Value
 
-[InteractionManager](./InteractionManager.md)<br>
+[InteractionManager](./InteractionManager)<br>
 
 ### **getPartManager**
 
@@ -563,7 +563,7 @@ public static PartManager getPartManager { get; }
 
 #### Property Value
 
-[PartManager](./PartManager.md)<br>
+[PartManager](./PartManager)<br>
 
 ### **modapiGo**
 
@@ -707,7 +707,7 @@ the reference of the property to draw.
 
 ### **guiInteract(String, GuiInteractSymbol)**
 
-Displays Interaction text and an optional symbol. Use [ModClient.guiInteractReset()](./ModClient.md#guiinteractreset) to reset the gui.
+Displays Interaction text and an optional symbol. Use [ModClient.guiInteractReset()](./ModClient#guiinteractreset) to reset the gui.
 
 ```csharp
 public static void guiInteract(string text, GuiInteractSymbol guiInteractSymbol)
@@ -718,7 +718,7 @@ public static void guiInteract(string text, GuiInteractSymbol guiInteractSymbol)
 `text` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 The text to display.
 
-`guiInteractSymbol` [GuiInteractSymbol](./GuiInteractSymbol.md)<br>
+`guiInteractSymbol` [GuiInteractSymbol](./GuiInteractSymbol)<br>
 Whether or not to display a symbol.
 
 ### **guiInteractReset()**
@@ -753,7 +753,7 @@ public static int getMask(LayerMasks[] masks)
 
 #### Parameters
 
-`masks` [LayerMasks[]](./LayerMasks[].md)<br>
+`masks` [LayerMasks[]](./LayerMasks[])<br>
 layermasks
 
 #### Returns
@@ -775,7 +775,7 @@ the type of behaviour to raycast for.
 
 #### Parameters
 
-`layers` [LayerMasks[]](./LayerMasks[].md)<br>
+`layers` [LayerMasks[]](./LayerMasks[])<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -801,7 +801,7 @@ the type of behaviour to raycast for.
 `centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if true. uses the center of the screen regardless where the mouse is.
 
-`layers` [LayerMasks[]](./LayerMasks[].md)<br>
+`layers` [LayerMasks[]](./LayerMasks[])<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -827,7 +827,7 @@ the type of behaviour to raycast for.
 `maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the max distance of the ray.
 
-`layers` [LayerMasks[]](./LayerMasks[].md)<br>
+`layers` [LayerMasks[]](./LayerMasks[])<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -856,7 +856,7 @@ if true. uses the center of the screen regardless where the mouse is.
 `maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 the max distance of the ray.
 
-`layers` [LayerMasks[]](./LayerMasks[].md)<br>
+`layers` [LayerMasks[]](./LayerMasks[])<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -866,7 +866,7 @@ the instance of  if found. if not returns null.
 
 ### **raycast(RaycastHit&, Single, Boolean, LayerMasks[])**
 
-raycasts. uses cached player camera (see: [ModClient.getPlayerCamera](./ModClient.md#getplayercamera)) for improved performace. mod developers using ModAPI are recommended to use this instead of their own  calls.
+raycasts. uses cached player camera (see: [ModClient.getPlayerCamera](./ModClient#getplayercamera)) for improved performace. mod developers using ModAPI are recommended to use this instead of their own  calls.
 
 ```csharp
 public static bool raycast(RaycastHit& raycastHit, float maxDistance, bool centerOfScreen, LayerMasks[] layers)
@@ -883,7 +883,7 @@ the max distance of the ray.
 `centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 if true. uses the center of the screen regardless where the mouse is.
 
-`layers` [LayerMasks[]](./LayerMasks[].md)<br>
+`layers` [LayerMasks[]](./LayerMasks[])<br>
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -919,7 +919,7 @@ internal static void setModApiGo(GameObject gameObject)
 
 ### **refreshCache()**
 
-sets  to null. thus next call to [ModClient.instance](./ModClient.md#instance) will create a new instance.
+sets  to null. thus next call to [ModClient.instance](./ModClient#instance) will create a new instance.
 
 ```csharp
 internal static void refreshCache()
@@ -1143,7 +1143,7 @@ public static void drawGamePartInfo(GamePart gp)
 
 #### Parameters
 
-`gp` [GamePart](./GamePart.md)<br>
+`gp` [GamePart](./GamePart)<br>
 
 ### **drawPropertyVector3(String, Vector3&)**
 

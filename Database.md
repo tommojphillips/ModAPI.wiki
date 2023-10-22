@@ -8,7 +8,7 @@ Represents the game database.
 public class Database
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Database](./Database.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Database](./Database)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public static DatabaseMotor databaseMotor { get; }
 
 #### Property Value
 
-[DatabaseMotor](./DatabaseMotor.md)<br>
+[DatabaseMotor](./DatabaseMotor)<br>
 
 ### **databaseMechanics**
 
@@ -34,7 +34,7 @@ public static DatabaseMechanics databaseMechanics { get; }
 
 #### Property Value
 
-[DatabaseMechanics](./DatabaseMechanics.md)<br>
+[DatabaseMechanics](./DatabaseMechanics)<br>
 
 ### **databaseOrders**
 
@@ -46,7 +46,7 @@ public static DatabaseOrders databaseOrders { get; }
 
 #### Property Value
 
-[DatabaseOrders](./DatabaseOrders.md)<br>
+[DatabaseOrders](./DatabaseOrders)<br>
 
 ### **partsStatus**
 
@@ -58,7 +58,7 @@ public static Status partsStatus { get; }
 
 #### Property Value
 
-[Status](./Status.md)<br>
+[Status](./Status)<br>
 
 ### **databaseVehicles**
 
@@ -70,7 +70,7 @@ public static DatabaseVehicles databaseVehicles { get; }
 
 #### Property Value
 
-[DatabaseVehicles](./DatabaseVehicles.md)<br>
+[DatabaseVehicles](./DatabaseVehicles)<br>
 
 ## Constructors
 

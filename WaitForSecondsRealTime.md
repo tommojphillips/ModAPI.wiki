@@ -13,7 +13,7 @@ yield return StartCoroutine(new )
 public class WaitForSecondsRealTime : System.Collections.IEnumerator
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [WaitForSecondsRealTime](./WaitForSecondsRealTime.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [WaitForSecondsRealTime](./WaitForSecondsRealTime)<br>
 Implements [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)
 
 ## Fields

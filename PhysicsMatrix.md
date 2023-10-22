@@ -6,7 +6,7 @@ Namespace: TommoJProductions.ModApi
 public static class PhysicsMatrix
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PhysicsMatrix](./PhysicsMatrix.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PhysicsMatrix](./PhysicsMatrix)
 
 ## Properties
 

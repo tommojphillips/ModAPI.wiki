@@ -8,7 +8,7 @@ reps the block game part.
 public class Block : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart.md) → [Block](./Block.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart) → [Block](./Block)
 
 ## Properties
 

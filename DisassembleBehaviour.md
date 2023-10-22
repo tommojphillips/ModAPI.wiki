@@ -6,7 +6,7 @@ Namespace: TommoJProductions.ModApi.Attachable
 public class DisassembleBehaviour : TommoJProductions.ModApi.Interactions.InteractionRaycast
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction.md) → [InteractionRaycast](./InteractionRaycast.md) → [DisassembleBehaviour](./DisassembleBehaviour.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction) → [InteractionRaycast](./InteractionRaycast) → [DisassembleBehaviour](./DisassembleBehaviour)
 
 ## Fields
 
@@ -159,7 +159,7 @@ public void onInteractionExit()
 ### **colliderCheck()**
 
 Checks if the player is looking at a collider. (eg =&gt; parts collider). used for disassemble logic.
- if [PartSettings.disassembleCollider](./PartSettings.md#disassemblecollider) does not equal , uses that collider, otherwise uses the parts collider.
+ if [PartSettings.disassembleCollider](./PartSettings#disassemblecollider) does not equal , uses that collider, otherwise uses the parts collider.
 
 ```csharp
 protected bool colliderCheck()

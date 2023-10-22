@@ -8,7 +8,7 @@ Represents the rigidbody settings.
 public class RigidbodySettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [RigidbodySettings](./RigidbodySettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [RigidbodySettings](./RigidbodySettings)
 
 ## Fields
 

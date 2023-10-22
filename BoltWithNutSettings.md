@@ -8,7 +8,7 @@ Represents all settings for a bolt.
 public class BoltWithNutSettings : BoltSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BaseBoltSettings](./BaseBoltSettings.md) → [BoltSettings](./BoltSettings.md) → [BoltWithNutSettings](./BoltWithNutSettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BaseBoltSettings](./BaseBoltSettings) → [BoltSettings](./BoltSettings) → [BoltWithNutSettings](./BoltWithNutSettings)
 
 ## Fields
 
@@ -54,7 +54,7 @@ public bool canUseRachet;
 
 ### **posStep**
 
-Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./BoltSettings.md#posdirection). when un/tightening)
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./BoltSettings#posdirection). when un/tightening)
 
 ```csharp
 public float posStep;
@@ -136,7 +136,7 @@ public BoltWithNutSettings(BoltWithNutSettings s)
 
 #### Parameters
 
-`s` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
+`s` [BoltWithNutSettings](./BoltWithNutSettings)<br>
 the instance of bolt settings to copy.
 
 ## Methods
@@ -151,4 +151,4 @@ public BoltWithNutSettings copy()
 
 #### Returns
 
-[BoltWithNutSettings](./BoltWithNutSettings.md)<br>
+[BoltWithNutSettings](./BoltWithNutSettings)<br>

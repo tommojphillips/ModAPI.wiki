@@ -8,7 +8,7 @@ Represents common extention methods.
 public static class ModApiExtentions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [ModApiExtentions](./ModApiExtentions.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [ModApiExtentions](./ModApiExtentions)
 
 ## Methods
 
@@ -86,7 +86,7 @@ public static void teleport(Part part, bool force, Vector3 position)
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 The part to teleport.
 
 `force` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -129,7 +129,7 @@ The position to teleport the go to.
 
 ### **drawProperty&lt;T&gt;(T, String)**
 
-[GUI] draws a property using reflection. eg =&gt; [Part.partSettings](./Part.md#partsettings).drawProperty("assembleType") would draw a property as such: "assembleType: joint".
+[GUI] draws a property using reflection. eg =&gt; [Part.partSettings](./Part#partsettings).drawProperty("assembleType") would draw a property as such: "assembleType: joint".
 
 ```csharp
 public static void drawProperty<T>(T t, string memberName)
@@ -229,7 +229,7 @@ The save file name with or without file extention.
 
 #### Exceptions
 
-[saveDataNotFoundException](./saveDataNotFoundException.md)<br>
+[saveDataNotFoundException](./saveDataNotFoundException)<br>
 
 ### **saveData&lt;T&gt;(Mod, T, String)**
 
@@ -646,7 +646,7 @@ raycast within distance from main camera.
 ### **isPlayerLookingAt(Part, Single)**
 
 returns whether the player is currently looking at a part. By raycast. Does not abid by stock game logic. 
- Returns true when looking at a [Part](./Part.md) even if the player is in "ToolMode" or any other situation that prevents the player from being able to pickup objects.
+ Returns true when looking at a [Part](./Part) even if the player is in "ToolMode" or any other situation that prevents the player from being able to pickup objects.
 
 ```csharp
 public static bool isPlayerLookingAt(Part part, float maxDistance)
@@ -654,7 +654,7 @@ public static bool isPlayerLookingAt(Part part, float maxDistance)
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 The part to detect againist.
 
 `maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
@@ -667,7 +667,7 @@ raycast within distance from main camera.
 ### **isPlayerLookingAtByPickUp(GameObject)**
 
 Checks if the player is looking at this gameobject. returns false if player is looking at nothing. by checking Players raycasthitgameobject FSM. Abids by stock game logic.
- Returns false if the player is in toolmode or any other situation that prevents the player from being able to pickup objects even if looking at a [Part](./Part.md)
+ Returns false if the player is in toolmode or any other situation that prevents the player from being able to pickup objects even if looking at a [Part](./Part)
 
 ```csharp
 public static bool isPlayerLookingAtByPickUp(GameObject go)
@@ -684,7 +684,7 @@ public static bool isPlayerLookingAtByPickUp(GameObject go)
 ### **isPlayerLookingAtByPickUp(Part)**
 
 Checks if the player is looking at this part. returns false if player is looking at nothing. by checking Players raycasthitgameobject FSM. Abids by stock game logic.
- Returns false if the player is in toolmode or any other situation that prevents the player from being able to pickup objects even if looking at a [Part](./Part.md)
+ Returns false if the player is in toolmode or any other situation that prevents the player from being able to pickup objects even if looking at a [Part](./Part)
 
 ```csharp
 public static bool isPlayerLookingAtByPickUp(Part part)
@@ -692,7 +692,7 @@ public static bool isPlayerLookingAtByPickUp(Part part)
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 
 #### Returns
 
@@ -701,7 +701,7 @@ public static bool isPlayerLookingAtByPickUp(Part part)
 ### **isPlayerHolding(GameObject)**
 
 Checks if player is holding the GameObject, . by checking if 's  
- equals [LayerMasks.Wheel](./LayerMasks.md#wheel).
+ equals [LayerMasks.Wheel](./LayerMasks#wheel).
 
 ```csharp
 public static bool isPlayerHolding(GameObject inGameObject)
@@ -718,7 +718,7 @@ The gameObject to check on.
 
 ### **isPlayerHolding(Part)**
 
-Checks if player is holding the Part, . by checking if 's  equals [LayerMasks.Wheel](./LayerMasks.md#wheel)
+Checks if player is holding the Part, . by checking if 's  equals [LayerMasks.Wheel](./LayerMasks#wheel)
 
 ```csharp
 public static bool isPlayerHolding(Part part)
@@ -726,7 +726,7 @@ public static bool isPlayerHolding(Part part)
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 The gameObject to check on.
 
 #### Returns
@@ -762,7 +762,7 @@ public static bool isOnLayer(GameObject gameObject, LayerMasks layer)
 `gameObject` GameObject<br>
 The gameobject to check layer.
 
-`layer` [LayerMasks](./LayerMasks.md)<br>
+`layer` [LayerMasks](./LayerMasks)<br>
 The layer to check for.
 
 #### Returns
@@ -782,7 +782,7 @@ public static void sendChildrenToLayer(GameObject gameObject, LayerMasks layer)
 `gameObject` GameObject<br>
 The gameobject to get children from.
 
-`layer` [LayerMasks](./LayerMasks.md)<br>
+`layer` [LayerMasks](./LayerMasks)<br>
 The layer to send gameobject children to.
 
 ### **sendToLayer(GameObject, LayerMasks, Boolean)**
@@ -798,7 +798,7 @@ public static void sendToLayer(GameObject gameObject, LayerMasks layer, bool sen
 `gameObject` GameObject<br>
 The gameObject.
 
-`layer` [LayerMasks](./LayerMasks.md)<br>
+`layer` [LayerMasks](./LayerMasks)<br>
 The Layer.
 
 `sendAllChildren` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -814,7 +814,7 @@ public static int layer(LayerMasks layer)
 
 #### Parameters
 
-`layer` [LayerMasks](./LayerMasks.md)<br>
+`layer` [LayerMasks](./LayerMasks)<br>
 The layer to get index.
 
 #### Returns
@@ -831,7 +831,7 @@ public static string name(LayerMasks layer)
 
 #### Parameters
 
-`layer` [LayerMasks](./LayerMasks.md)<br>
+`layer` [LayerMasks](./LayerMasks)<br>
 The layer to get.
 
 #### Returns
@@ -850,7 +850,7 @@ public static Rigidbody createRigidbody(GameObject gameObject, RigidbodySettings
 
 `gameObject` GameObject<br>
 
-`settings` [RigidbodySettings](./RigidbodySettings.md)<br>
+`settings` [RigidbodySettings](./RigidbodySettings)<br>
 
 #### Returns
 
@@ -936,7 +936,7 @@ the sate to modify.
 `action` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 the action to append.
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 Represents the callback type.
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -944,7 +944,7 @@ Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **appendNewAction(FsmState, Func&lt;Boolean&gt;, CallbackType, Boolean)**
 
@@ -962,7 +962,7 @@ the sate to modify.
 `func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
 the action to append.
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 Represents the callback type.
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -970,7 +970,7 @@ Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **appendNewAction(FsmState, IEnumerator)**
 
@@ -990,7 +990,7 @@ the enumerator to append.
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **prependNewAction(FsmState, Action, CallbackType, Boolean)**
 
@@ -1008,7 +1008,7 @@ the sate to modify.
 `action` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 the action to prepend.
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 Represents the callback type.
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -1016,7 +1016,7 @@ Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **prependNewAction(FsmState, Func&lt;Boolean&gt;, CallbackType, Boolean)**
 
@@ -1034,7 +1034,7 @@ the sate to modify.
 `func` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
 the func to prepend. the func should return if fsmAction should finish.
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 Represents the callback type.
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -1042,7 +1042,7 @@ Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **prependNewAction(FsmState, IEnumerator)**
 
@@ -1062,7 +1062,7 @@ the routine to prepend.
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **insertNewAction(FsmState, Action, Int32, CallbackType, Boolean)**
 
@@ -1083,7 +1083,7 @@ the action to insert.
 `index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to insert action
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 Represents the callback type.
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -1091,7 +1091,7 @@ Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **insertNewAction(FsmState, Func&lt;Boolean&gt;, Int32, CallbackType, Boolean)**
 
@@ -1112,7 +1112,7 @@ the action to insert.
 `index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to insert action
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 Represents the callback type.
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -1120,7 +1120,7 @@ Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **insertNewAction(FsmState, IEnumerator, Int32)**
 
@@ -1143,7 +1143,7 @@ the index to insert action
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **replaceAction(FsmState, Action, Int32, CallbackType, Boolean)**
 
@@ -1164,7 +1164,7 @@ the action to replace.
 `index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to replace action
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 Represents the callback type.
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -1172,7 +1172,7 @@ Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **replaceAction(FsmState, Func&lt;Boolean&gt;, Int32, CallbackType, Boolean)**
 
@@ -1193,7 +1193,7 @@ the action to replace.
 `index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 the index to replace action
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 Represents the callback type.
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -1201,7 +1201,7 @@ Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **replaceAction(FsmState, IEnumerator, Int32)**
 
@@ -1224,7 +1224,7 @@ the index to replace action
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **injectAction(PlayMakerFSM, String, InjectType, Action, Int32, CallbackType, Boolean)**
 
@@ -1238,19 +1238,19 @@ public static FsmStateActionCallback injectAction(PlayMakerFSM playMakerFSM, str
 
 `stateName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
-`injectType` [InjectType](./InjectType.md)<br>
+`injectType` [InjectType](./InjectType)<br>
 
 `callback` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 
 `index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **injectAction(GameObject, String, String, InjectType, Action, Int32, CallbackType, Boolean)**
 
@@ -1271,16 +1271,16 @@ the playmaker fsm name to search on
 `stateName` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 the state name to inject on.
 
-`injectType` [InjectType](./InjectType.md)<br>
+`injectType` [InjectType](./InjectType)<br>
 inject type.
 
 `callback` [Action](https://docs.microsoft.com/en-us/dotnet/api/Action)<br>
 inject callback
 
 `index` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
-index to inject at. NOTE: only applies to [InjectType.insert](./InjectType.md#insert) and [InjectType.replace](./InjectType.md#replace)
+index to inject at. NOTE: only applies to [InjectType.insert](./InjectType#insert) and [InjectType.replace](./InjectType#replace)
 
-`callbackType` [CallbackType](./CallbackType.md)<br>
+`callbackType` [CallbackType](./CallbackType)<br>
 Represents the callback type.
 
 `everyFrame` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -1288,7 +1288,7 @@ Represents if it should run everyframe..
 
 #### Returns
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)<br>
+[FsmStateActionCallback](./FsmStateActionCallback)<br>
 
 ### **round(FsmFloat, Int32)**
 
@@ -1381,7 +1381,7 @@ result max
 
 ### **toVector3(Vector3Info)**
 
-Converts a [Vector3Info](./Vector3Info.md) to a .
+Converts a [Vector3Info](./Vector3Info) to a .
 
 ```csharp
 public static Vector3 toVector3(Vector3Info i)
@@ -1389,7 +1389,7 @@ public static Vector3 toVector3(Vector3Info i)
 
 #### Parameters
 
-`i` [Vector3Info](./Vector3Info.md)<br>
+`i` [Vector3Info](./Vector3Info)<br>
 the vector3 info to convert
 
 #### Returns
@@ -1412,7 +1412,7 @@ the vector3 to convert.
 
 #### Returns
 
-[Vector3Info](./Vector3Info.md)<br>
+[Vector3Info](./Vector3Info)<br>
 new instance Vector3Info
 
 ### **copy(Vector3)**
@@ -1441,7 +1441,7 @@ public static void activateBolts(Bolt[] bolts, bool active)
 
 #### Parameters
 
-`bolts` [Bolt[]](./Bolt[].md)<br>
+`bolts` [Bolt[]](./Bolt[])<br>
 the bolt array
 
 `active` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -1457,7 +1457,7 @@ public static void activateBolts(Bolt[] bolts, Func<Bolt, bool> func)
 
 #### Parameters
 
-`bolts` [Bolt[]](./Bolt[].md)<br>
+`bolts` [Bolt[]](./Bolt[])<br>
 the bolt array
 
 `func` [Func&lt;Bolt, Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`2)<br>

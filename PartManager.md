@@ -8,13 +8,13 @@ Represents the Parts Manager. Handles Part AutoSave, Drop, Throw and Pick up Log
 public class PartManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartManager](./PartManager.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartManager](./PartManager)
 
 ## Properties
 
 ### **inherentlyPickedParts**
 
-All parts that were set in . Reps all [Part](./Part.md) children in root [PartManager.pickedPart](./PartManager.md#pickedpart).
+All parts that were set in . Reps all [Part](./Part) children in root [PartManager.pickedPart](./PartManager#pickedpart).
 
 ```csharp
 public Part[] inherentlyPickedParts { get; }
@@ -22,7 +22,7 @@ public Part[] inherentlyPickedParts { get; }
 
 #### Property Value
 
-[Part[]](./Part[].md)<br>
+[Part[]](./Part[])<br>
 
 ### **pickedPart**
 
@@ -34,7 +34,7 @@ public Part pickedPart { get; }
 
 #### Property Value
 
-[Part](./Part.md)<br>
+[Part](./Part)<br>
 
 ### **pickedObject**
 

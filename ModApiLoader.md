@@ -8,7 +8,7 @@ Represents behaviour to load modapi stuff. eg bolt assets, load physics raycaste
 public static class ModApiLoader
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [ModApiLoader](./ModApiLoader.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [ModApiLoader](./ModApiLoader)
 
 ## Methods
 

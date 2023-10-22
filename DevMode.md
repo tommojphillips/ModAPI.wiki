@@ -8,7 +8,7 @@ Represents debug behaviour for mod api.
 public class DevMode : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./DevMode.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./DevMode)
 
 ## Properties
 
@@ -110,7 +110,7 @@ internal void setInspectionPart(Part part)
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 
 ### **setInspectionBolt(Bolt)**
 
@@ -120,4 +120,4 @@ internal void setInspectionBolt(Bolt bolt)
 
 #### Parameters
 
-`bolt` [Bolt](./Bolt.md)<br>
+`bolt` [Bolt](./Bolt)<br>

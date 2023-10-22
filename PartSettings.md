@@ -8,7 +8,7 @@ Represents settings for the part class.
 public class PartSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartSettings](./PartSettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartSettings](./PartSettings)
 
 ## Fields
 
@@ -30,7 +30,7 @@ public AssembleType assembleType;
 
 ### **assemblyTypeJointSettings**
 
-Represents '[AssembleType.joint](./AssembleType.md#joint)' settings.
+Represents '[AssembleType.joint](./AssembleType#joint)' settings.
 
 ```csharp
 public AssemblyTypeJointSettings assemblyTypeJointSettings;
@@ -54,7 +54,7 @@ public LayerMasks notInstalledPartToLayer;
 
 ### **setPositionRotationOnInitialisePart**
 
-Represents if [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./Part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt) will set pos and rot of part if NOT installed.
+Represents if [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./Part#initpartpartsaveinfo-triggerdata-partsettings-bolt) will set pos and rot of part if NOT installed.
 
 ```csharp
 public bool setPositionRotationOnInitialisePart;
@@ -128,5 +128,5 @@ public PartSettings(PartSettings s)
 
 #### Parameters
 
-`s` [PartSettings](./PartSettings.md)<br>
+`s` [PartSettings](./PartSettings)<br>
 The Setting instance to rep.

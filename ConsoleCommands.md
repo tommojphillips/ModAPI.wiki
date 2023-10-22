@@ -8,7 +8,7 @@ Represents all console commands for modapi.
 public class ConsoleCommands : MSCLoader.ConsoleCommand
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → ConsoleCommand → [ConsoleCommands](./ConsoleCommands.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → ConsoleCommand → [ConsoleCommands](./ConsoleCommands)
 
 ## Properties
 

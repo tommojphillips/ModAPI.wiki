@@ -8,7 +8,7 @@ Represents the crate pry behaviour.
 public class PryBehaviour : TommoJProductions.ModApi.Interactions.InteractionRaycast
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction.md) → [InteractionRaycast](./InteractionRaycast.md) → [PryBehaviour](./PryBehaviour.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction) → [InteractionRaycast](./InteractionRaycast) → [PryBehaviour](./PryBehaviour)
 
 ## Fields
 

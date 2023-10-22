@@ -8,7 +8,7 @@ Represents the satsuma.
 public class Satsuma : DatabaseVehicle
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [DatabaseVehicle](./DatabaseVehicle.md) → [Satsuma](./Satsuma.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [DatabaseVehicle](./DatabaseVehicle) → [Satsuma](./Satsuma)
 
 ## Fields
 

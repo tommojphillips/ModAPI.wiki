@@ -8,7 +8,7 @@ Package settings.
 public class PackageSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PackageSettings](./PackageSettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PackageSettings](./PackageSettings)
 
 ## Fields
 

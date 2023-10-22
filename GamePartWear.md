@@ -8,7 +8,7 @@ reps a game part that has a wear member.
 public class GamePartWear : GamePartTime
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart.md) → [GamePartTime](./GamePartTime.md) → [GamePartWear](./GamePartWear.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart) → [GamePartTime](./GamePartTime) → [GamePartWear](./GamePartWear)
 
 ## Properties
 

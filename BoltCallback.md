@@ -8,7 +8,7 @@ Represents a callback for bolts.
 public class BoltCallback : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [BoltCallback](./BoltCallback.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [BoltCallback](./BoltCallback)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public Bolt bolt { get; internal set; }
 
 #### Property Value
 
-[Bolt](./Bolt.md)<br>
+[Bolt](./Bolt)<br>
 
 ### **boltSize**
 
@@ -34,7 +34,7 @@ public BoltSize boltSize { get; internal set; }
 
 #### Property Value
 
-[BoltSize](./BoltSize.md)<br>
+[BoltSize](./BoltSize)<br>
 
 ### **highlighted**
 
@@ -50,7 +50,7 @@ public bool highlighted { get; set; }
 
 ### **boltCheck**
 
-Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./BoltCallback.md#boltsize) (if [BoltSize.hand](./BoltSize.md#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
+Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./BoltCallback#boltsize) (if [BoltSize.hand](./BoltSize#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
 
 ```csharp
 public bool boltCheck { get; }

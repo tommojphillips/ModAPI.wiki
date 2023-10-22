@@ -8,7 +8,7 @@ reps a save data not found error
 public class saveDataNotFoundException : System.Exception, System.Runtime.Serialization.ISerializable
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Exception](https://docs.microsoft.com/en-us/dotnet/api/Exception) → [saveDataNotFoundException](./saveDataNotFoundException.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Exception](https://docs.microsoft.com/en-us/dotnet/api/Exception) → [saveDataNotFoundException](./saveDataNotFoundException)<br>
 Implements [ISerializable](https://docs.microsoft.com/en-us/dotnet/api/ISerializable)
 
 ## Properties

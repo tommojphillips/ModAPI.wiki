@@ -2,13 +2,13 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
-. Parts ([Part.triggerData](./Part.md#triggerdata)) can be installed to triggers ([TriggerCallback.triggerData](./TriggerCallback.md#triggerdata)) that have the same [TriggerData](./TriggerData.md).
+. Parts ([Part.triggerData](./Part#triggerdata)) can be installed to triggers ([TriggerCallback.triggerData](./TriggerCallback#triggerdata)) that have the same [TriggerData](./TriggerData).
 
 ```csharp
 public class TriggerData : UnityEngine.ScriptableObject
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → ScriptableObject → [TriggerData](./TriggerData.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → ScriptableObject → [TriggerData](./TriggerData)
 
 ## Properties
 
@@ -69,4 +69,4 @@ The ID of this trigger data.
 
 #### Returns
 
-[TriggerData](./TriggerData.md)<br>
+[TriggerData](./TriggerData)<br>

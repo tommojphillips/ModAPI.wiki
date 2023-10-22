@@ -8,13 +8,13 @@ Represents the ModAPI Transition. Transitions the state machine from one state t
 public class Transition
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Transition](./Transition.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Transition](./Transition)
 
 ## Fields
 
 ### **condition**
 
-The condition that needs to be met before transitioning to [Transition.toState](./Transition.md#tostate)
+The condition that needs to be met before transitioning to [Transition.toState](./Transition#tostate)
 
 ```csharp
 public Func<bool> condition;
@@ -22,7 +22,7 @@ public Func<bool> condition;
 
 ### **toState**
 
-The [IState](./IState.md) to transition to.
+The [IState](./IState) to transition to.
 
 ```csharp
 public IState toState;
@@ -40,7 +40,7 @@ public Transition(IState toState, Func<bool> condition)
 
 #### Parameters
 
-`toState` [IState](./IState.md)<br>
+`toState` [IState](./IState)<br>
 The state to transition to.
 
 `condition` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>

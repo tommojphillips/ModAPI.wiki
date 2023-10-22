@@ -8,7 +8,7 @@ Represents save info about a particluar part.
 public class PartSaveInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartSaveInfo](./PartSaveInfo.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartSaveInfo](./PartSaveInfo)
 
 ## Properties
 
@@ -86,7 +86,7 @@ public PartSaveInfo()
 
 ### **copy()**
 
-Copies fields of [PartSaveInfo](./PartSaveInfo.md) to a new instance and returns.
+Copies fields of [PartSaveInfo](./PartSaveInfo) to a new instance and returns.
 
 ```csharp
 public PartSaveInfo copy()
@@ -94,7 +94,7 @@ public PartSaveInfo copy()
 
 #### Returns
 
-[PartSaveInfo](./PartSaveInfo.md)<br>
+[PartSaveInfo](./PartSaveInfo)<br>
 
 ### **copy(PartSaveInfo)**
 
@@ -106,9 +106,9 @@ public static PartSaveInfo copy(PartSaveInfo save)
 
 #### Parameters
 
-`save` [PartSaveInfo](./PartSaveInfo.md)<br>
+`save` [PartSaveInfo](./PartSaveInfo)<br>
 The save info to replicate
 
 #### Returns
 
-[PartSaveInfo](./PartSaveInfo.md)<br>
+[PartSaveInfo](./PartSaveInfo)<br>

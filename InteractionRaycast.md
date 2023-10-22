@@ -2,14 +2,14 @@
 
 Namespace: TommoJProductions.ModApi.Interactions
 
-Represents an interaction by raycast. []. Interaction functions are called when the player is looking at a gameobject with an [InteractionRaycast](./InteractionRaycast.md). 
+Represents an interaction by raycast. []. Interaction functions are called when the player is looking at a gameobject with an [InteractionRaycast](./InteractionRaycast). 
  Only runs logic when the player is looking at it, otherwise nothing is executed. Helps prevent lot of unity runtime update calls.
 
 ```csharp
 public abstract class InteractionRaycast : Interaction
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction.md) → [InteractionRaycast](./InteractionRaycast.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction) → [InteractionRaycast](./InteractionRaycast)
 
 ## Properties
 

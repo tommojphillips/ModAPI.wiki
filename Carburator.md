@@ -8,7 +8,7 @@ Represents the Stock Carburator game part.
 public class Carburator : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart.md) → [Carburator](./Carburator.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart) → [Carburator](./Carburator)
 
 ## Properties
 

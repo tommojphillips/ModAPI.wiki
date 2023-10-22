@@ -6,7 +6,7 @@ Namespace: TommoJProductions.ModApi
 public class ToolTip : UnityEngine.MonoBehaviour, UnityEngine.EventSystems.IPointerEnterHandler, UnityEngine.EventSystems.IEventSystemHandler, UnityEngine.EventSystems.IPointerExitHandler
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [ToolTip](./ToolTip.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [ToolTip](./ToolTip)<br>
 Implements IPointerEnterHandler, IEventSystemHandler, IPointerExitHandler
 
 ## Fields

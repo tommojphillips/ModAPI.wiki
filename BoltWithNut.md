@@ -8,7 +8,7 @@ Namespace: TommoJProductions.ModApi.Attachable
 public class BoltWithNut : Bolt
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bolt](./Bolt.md) → [BoltWithNut](./BoltWithNut.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bolt](./Bolt) → [BoltWithNut](./BoltWithNut)
 
 ## Fields
 
@@ -32,7 +32,7 @@ public Bolt nut { get; }
 
 #### Property Value
 
-[Bolt](./Bolt.md)<br>
+[Bolt](./Bolt)<br>
 
 ### **settings**
 
@@ -44,11 +44,11 @@ public BoltSettings settings { get; }
 
 #### Property Value
 
-[BoltSettings](./BoltSettings.md)<br>
+[BoltSettings](./BoltSettings)<br>
 
 ### **boltWithNutSettings**
 
-Bolt with Nut specific settings. derived from [BoltSettings](./BoltSettings.md).
+Bolt with Nut specific settings. derived from [BoltSettings](./BoltSettings).
 
 ```csharp
 public BoltWithNutSettings boltWithNutSettings { get; }
@@ -56,7 +56,7 @@ public BoltWithNutSettings boltWithNutSettings { get; }
 
 #### Property Value
 
-[BoltWithNutSettings](./BoltWithNutSettings.md)<br>
+[BoltWithNutSettings](./BoltWithNutSettings)<br>
 
 ### **tightness**
 
@@ -213,7 +213,7 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
-[BoltCallback](./BoltCallback.md)<br>
+[BoltCallback](./BoltCallback)<br>
 
 ### **routine**
 
@@ -239,7 +239,7 @@ public BoltWithNut(BoltWithNutSettings settings, Vector3 position, Vector3 euler
 
 #### Parameters
 
-`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -261,7 +261,7 @@ public BoltWithNut(int tightness, BoltWithNutSettings settings, Vector3 position
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The the tightness of the bolt.
 
-`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -280,7 +280,7 @@ public BoltWithNut(BoltWithNutSettings settings, Vector3 position, Vector3 euler
 
 #### Parameters
 
-`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -305,7 +305,7 @@ public BoltWithNut(int tightness, BoltWithNutSettings settings, Vector3 position
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 The the tightness of the bolt.
 
-`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings)<br>
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -330,7 +330,7 @@ Initializes this bolt. assigns field values with an option of setting a overload
 
 #### Parameters
 
-`settings` [BoltWithNutSettings](./BoltWithNutSettings.md)<br>
+`settings` [BoltWithNutSettings](./BoltWithNutSettings)<br>
 The settings for the bolt.
 
 `position` Vector3<br>
@@ -386,7 +386,7 @@ public void updateModelPosition()
 
 ### **onScrew**
 
-Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt.md#onloose), [Bolt.onTight](./Bolt.md#ontight).
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt#onloose), [Bolt.onTight](./Bolt#ontight).
 
 ```csharp
 public event Action onScrew;

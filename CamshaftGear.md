@@ -8,7 +8,7 @@ Represents the Cam Gear game part
 public class CamshaftGear : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart.md) → [CamshaftGear](./CamshaftGear.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart) → [CamshaftGear](./CamshaftGear)
 
 ## Properties
 

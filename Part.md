@@ -8,8 +8,8 @@ Represents an installable and boltable part.
 public class Part : UnityEngine.MonoBehaviour, IHasBolts
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Part](./Part.md)<br>
-Implements [IHasBolts](./IHasBolts.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Part](./Part)<br>
+Implements [IHasBolts](./IHasBolts)
 
 ## Properties
 
@@ -23,7 +23,7 @@ public PartSaveInfo defaultSaveInfo { get; set; }
 
 #### Property Value
 
-[PartSaveInfo](./PartSaveInfo.md)<br>
+[PartSaveInfo](./PartSaveInfo)<br>
 
 ### **partSettings**
 
@@ -35,7 +35,7 @@ public PartSettings partSettings { get; }
 
 #### Property Value
 
-[PartSettings](./PartSettings.md)<br>
+[PartSettings](./PartSettings)<br>
 
 ### **partID**
 
@@ -147,7 +147,7 @@ public float tightnessStep { get; }
 
 ### **maxTightnessTotal**
 
-Represents max tightness of all bolts.(8 * [Part.bolts](./Part.md#bolts).Length). if any present on part. ([Part.hasBolts](./Part.md#hasbolts))
+Represents max tightness of all bolts.(8 * [Part.bolts](./Part#bolts).Length). if any present on part. ([Part.hasBolts](./Part#hasbolts))
 
 ```csharp
 public float maxTightnessTotal { get; }
@@ -159,7 +159,7 @@ public float maxTightnessTotal { get; }
 
 ### **tightnessTotal**
 
-Represents tightness of all bolts ([BoltSaveInfo.boltTightness](./BoltSaveInfo.md#bolttightness) * [Part.bolts](./Part.md#bolts).Length). if any present on part. ([Part.hasBolts](./Part.md#hasbolts))
+Represents tightness of all bolts ([BoltSaveInfo.boltTightness](./BoltSaveInfo#bolttightness) * [Part.bolts](./Part#bolts).Length). if any present on part. ([Part.hasBolts](./Part#hasbolts))
 
 ```csharp
 public float tightnessTotal { get; }
@@ -191,7 +191,7 @@ public Bolt[] bolts { get; }
 
 #### Property Value
 
-[Bolt[]](./Bolt[].md)<br>
+[Bolt[]](./Bolt[])<br>
 
 ### **boltParent**
 
@@ -207,7 +207,7 @@ GameObject<br>
 
 ### **triggerData**
 
-Represents the Parts Trigger type. The part will be installable to any Trigger with the same trigger type. ([TriggerData](./TriggerData.md))
+Represents the Parts Trigger type. The part will be installable to any Trigger with the same trigger type. ([TriggerData](./TriggerData))
 
 ```csharp
 public TriggerData triggerData { get; }
@@ -215,11 +215,11 @@ public TriggerData triggerData { get; }
 
 #### Property Value
 
-[TriggerData](./TriggerData.md)<br>
+[TriggerData](./TriggerData)<br>
 
 ### **joint**
 
-Represents the fixed joint when using [AssembleType.joint](./AssembleType.md#joint) and installed.
+Represents the fixed joint when using [AssembleType.joint](./AssembleType#joint) and installed.
 
 ```csharp
 public FixedJoint joint { get; }
@@ -251,7 +251,7 @@ public Trigger installPoint { get; }
 
 #### Property Value
 
-[Trigger](./Trigger.md)<br>
+[Trigger](./Trigger)<br>
 
 ### **transform**
 
@@ -389,7 +389,7 @@ public IEnumerator partInTrigger(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./Trigger.md)<br>
+`trigger` [Trigger](./Trigger)<br>
 The trigger callback that invoked this call.
 
 #### Returns
@@ -406,16 +406,16 @@ public void initPart(PartSaveInfo saveInfo, TriggerData triggerData, PartSetting
 
 #### Parameters
 
-`saveInfo` [PartSaveInfo](./PartSaveInfo.md)<br>
+`saveInfo` [PartSaveInfo](./PartSaveInfo)<br>
 The save info to load this part with.
 
-`triggerData` [TriggerData](./TriggerData.md)<br>
+`triggerData` [TriggerData](./TriggerData)<br>
 The Trigger Data. This Part can be installed to triggers that have the same Trigger Data.
 
-`partSettingsRef` [PartSettings](./PartSettings.md)<br>
+`partSettingsRef` [PartSettings](./PartSettings)<br>
 The part settings to load this part with.
 
-`boltRefs` [Bolt[]](./Bolt[].md)<br>
+`boltRefs` [Bolt[]](./Bolt[])<br>
 The bolts for this part
 
 ### **initPart(TriggerData, PartSettings, Bolt[])**
@@ -428,13 +428,13 @@ public void initPart(TriggerData triggerData, PartSettings partSettingsRef, Bolt
 
 #### Parameters
 
-`triggerData` [TriggerData](./TriggerData.md)<br>
+`triggerData` [TriggerData](./TriggerData)<br>
 The Trigger Data. This Part can be installed to triggers that have the same Trigger Data.
 
-`partSettingsRef` [PartSettings](./PartSettings.md)<br>
+`partSettingsRef` [PartSettings](./PartSettings)<br>
 The part settings to load this part with.
 
-`boltRefs` [Bolt[]](./Bolt[].md)<br>
+`boltRefs` [Bolt[]](./Bolt[])<br>
 The bolts for this part
 
 ### **initPart(PartInitData)**
@@ -447,7 +447,7 @@ public void initPart(PartInitData data)
 
 #### Parameters
 
-`data` [PartInitData](./PartInitData.md)<br>
+`data` [PartInitData](./PartInitData)<br>
 The data to load this part with.
 
 ### **assemble(Trigger, Boolean)**
@@ -460,7 +460,7 @@ public void assemble(Trigger installPoint, bool playSound)
 
 #### Parameters
 
-`installPoint` [Trigger](./Trigger.md)<br>
+`installPoint` [Trigger](./Trigger)<br>
 The install point
 
 `playSound` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
@@ -492,7 +492,7 @@ public PartSaveInfo getSaveInfo(bool getBoltInfo)
 
 #### Returns
 
-[PartSaveInfo](./PartSaveInfo.md)<br>
+[PartSaveInfo](./PartSaveInfo)<br>
 
 ### **enableDisassembleLogic(Boolean)**
 
@@ -558,7 +558,7 @@ public bool doesSaveDataExist()
 
 ### **vaildiatePart(PartSettings)**
 
-Vaildates the part and reports to mod console. called at: [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./Part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt).
+Vaildates the part and reports to mod console. called at: [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./Part#initpartpartsaveinfo-triggerdata-partsettings-bolt).
 
 ```csharp
 protected void vaildiatePart(PartSettings partSettings)
@@ -566,11 +566,11 @@ protected void vaildiatePart(PartSettings partSettings)
 
 #### Parameters
 
-`partSettings` [PartSettings](./PartSettings.md)<br>
+`partSettings` [PartSettings](./PartSettings)<br>
 
 ### **updateTotalBoltTightness()**
 
-Updates  from current state of . see: [BoltSaveInfo.boltTightness](./BoltSaveInfo.md#bolttightness) and [BoltSaveInfo.addNutTightness](./BoltSaveInfo.md#addnuttightness)
+Updates  from current state of . see: [BoltSaveInfo.boltTightness](./BoltSaveInfo#bolttightness) and [BoltSaveInfo.addNutTightness](./BoltSaveInfo#addnuttightness)
 
 ```csharp
 protected internal void updateTotalBoltTightness()
@@ -594,9 +594,9 @@ protected internal void updateJointBreakForce()
 
 ### **boltTightnessCheck()**
 
-checks all bolts for their [Bolt.tightness](./Bolt.md#tightness).
- invokes, [Part.enableDisassembleLogic(Boolean)](./Part.md#enabledisassemblelogicboolean) and
- invokes [Part.onPartBolted](./Part.md#onpartbolted), [Part.onPartUnBolted](./Part.md#onpartunbolted) events.
+checks all bolts for their [Bolt.tightness](./Bolt#tightness).
+ invokes, [Part.enableDisassembleLogic(Boolean)](./Part#enabledisassemblelogicboolean) and
+ invokes [Part.onPartBolted](./Part#onpartbolted), [Part.onPartUnBolted](./Part#onpartunbolted) events.
 
 ```csharp
 protected void boltTightnessCheck()
@@ -612,7 +612,7 @@ protected bool vaildiateBolts(Bolt[] boltRefs)
 
 #### Parameters
 
-`boltRefs` [Bolt[]](./Bolt[].md)<br>
+`boltRefs` [Bolt[]](./Bolt[])<br>
 the bolt refs to vaildiate.
 
 #### Returns
@@ -630,7 +630,7 @@ protected bool colliderCheck(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./Trigger.md)<br>
+`trigger` [Trigger](./Trigger)<br>
 the trigger.
 
 #### Returns
@@ -639,7 +639,7 @@ the trigger.
 
 ### **holdingCheck(Trigger)**
 
-Represents the holding check for a [Part](./Part.md). Used for starting and checking trigger routine. [Part.partInTrigger(Trigger)](./Part.md#partintriggertrigger)
+Represents the holding check for a [Part](./Part). Used for starting and checking trigger routine. [Part.partInTrigger(Trigger)](./Part#partintriggertrigger)
 
 ```csharp
 protected bool holdingCheck(Trigger trigger)
@@ -647,7 +647,7 @@ protected bool holdingCheck(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./Trigger.md)<br>
+`trigger` [Trigger](./Trigger)<br>
 The trigger
 
 #### Returns
@@ -664,7 +664,7 @@ public void initBolts(Bolt[] bolts)
 
 #### Parameters
 
-`bolts` [Bolt[]](./Bolt[].md)<br>
+`bolts` [Bolt[]](./Bolt[])<br>
 
 ### **onTriggerEnter(Trigger)**
 
@@ -676,7 +676,7 @@ protected internal void onTriggerEnter(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./Trigger.md)<br>
+`trigger` [Trigger](./Trigger)<br>
 the trigger callback that invoked this.
 
 ### **onTriggerExit(Trigger)**
@@ -689,7 +689,7 @@ protected internal void onTriggerExit(Trigger trigger)
 
 #### Parameters
 
-`trigger` [Trigger](./Trigger.md)<br>
+`trigger` [Trigger](./Trigger)<br>
 the trigger callback that invoked this.
 
 ### **boltOnScrew()**
@@ -732,7 +732,7 @@ internal static bool <disassemble>g__func|117_1(Bolt b)
 
 #### Parameters
 
-`b` [Bolt](./Bolt.md)<br>
+`b` [Bolt](./Bolt)<br>
 
 #### Returns
 

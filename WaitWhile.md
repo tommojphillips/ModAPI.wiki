@@ -12,7 +12,7 @@ yield return StartCoroutine(new )
 public class WaitWhile : System.Collections.IEnumerator
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [WaitWhile](./WaitWhile.md)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [WaitWhile](./WaitWhile)<br>
 Implements [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator)
 
 ## Properties

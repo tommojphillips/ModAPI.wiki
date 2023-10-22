@@ -8,7 +8,7 @@ Represents the Physics matrix UI
 public class PhysicsMatrixUI : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [PhysicsMatrixUI](./PhysicsMatrixUI.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [PhysicsMatrixUI](./PhysicsMatrixUI)
 
 ## Properties
 

@@ -8,7 +8,7 @@ Represents the bolt save info class object.
 public class BoltSaveInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BoltSaveInfo](./BoltSaveInfo.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BoltSaveInfo](./BoltSaveInfo)
 
 ## Properties
 

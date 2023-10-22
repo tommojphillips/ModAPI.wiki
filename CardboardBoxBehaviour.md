@@ -8,7 +8,7 @@ Represents the cardboard box package behaviour.
 public class CardboardBoxBehaviour : TommoJProductions.ModApi.Interactions.InteractionRaycast
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction.md) → [InteractionRaycast](./InteractionRaycast.md) → [CardboardBoxBehaviour](./CardboardBoxBehaviour.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./Interaction) → [InteractionRaycast](./InteractionRaycast) → [CardboardBoxBehaviour](./CardboardBoxBehaviour)
 
 ## Fields
 

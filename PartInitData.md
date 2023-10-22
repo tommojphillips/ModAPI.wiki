@@ -2,13 +2,13 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
-Represents [Part](./Part.md) initialization data.
+Represents [Part](./Part) initialization data.
 
 ```csharp
 public class PartInitData
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartInitData](./PartInitData.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [PartInitData](./PartInitData)
 
 ## Fields
 

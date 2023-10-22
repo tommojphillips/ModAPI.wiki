@@ -8,7 +8,7 @@ Represents a package that can hold multiple parts. Can be unpacked.
 public abstract class Package
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Package](./Package.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Package](./Package)
 
 ## Properties
 
@@ -70,7 +70,7 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
-[PackageSettings](./PackageSettings.md)<br>
+[PackageSettings](./PackageSettings)<br>
 
 ### **packageRigidBody**
 
@@ -151,7 +151,7 @@ public Package(PackageSettings packageSettings)
 
 #### Parameters
 
-`packageSettings` [PackageSettings](./PackageSettings.md)<br>
+`packageSettings` [PackageSettings](./PackageSettings)<br>
 
 ## Methods
 

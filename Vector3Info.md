@@ -8,7 +8,7 @@ Represents a only x, y, z from a Vector3
 public class Vector3Info
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Vector3Info](./Vector3Info.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Vector3Info](./Vector3Info)
 
 ## Properties
 
@@ -103,7 +103,7 @@ the vector3 to convert.
 
 #### Returns
 
-[Vector3Info](./Vector3Info.md)<br>
+[Vector3Info](./Vector3Info)<br>
 new instance Vector3Info
 
 ### **Equals(Object)**

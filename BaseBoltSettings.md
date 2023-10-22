@@ -8,7 +8,7 @@ Represents base bolt settings eg =&gt; the size of the bolt.
 public class BaseBoltSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BaseBoltSettings](./BaseBoltSettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [BaseBoltSettings](./BaseBoltSettings)
 
 ## Fields
 
@@ -48,7 +48,7 @@ public BaseBoltSettings(BaseBoltSettings s)
 
 #### Parameters
 
-`s` [BaseBoltSettings](./BaseBoltSettings.md)<br>
+`s` [BaseBoltSettings](./BaseBoltSettings)<br>
 the instance of bolt settings to copy.
 
 ## Methods
@@ -63,5 +63,5 @@ public BaseBoltSettings copy()
 
 #### Returns
 
-[BaseBoltSettings](./BaseBoltSettings.md)<br>
+[BaseBoltSettings](./BaseBoltSettings)<br>
 A new instance with the same values

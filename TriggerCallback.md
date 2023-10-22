@@ -8,7 +8,7 @@ Represents call back for triggers.
 public class TriggerCallback : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [TriggerCallback](./TriggerCallback.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [TriggerCallback](./TriggerCallback)
 
 ## Fields
 
@@ -32,7 +32,7 @@ public Part part { get; }
 
 #### Property Value
 
-[Part](./Part.md)<br>
+[Part](./Part)<br>
 
 ### **trigger**
 
@@ -44,7 +44,7 @@ public Trigger trigger { get; internal set; }
 
 #### Property Value
 
-[Trigger](./Trigger.md)<br>
+[Trigger](./Trigger)<br>
 
 ### **useGUILayout**
 
@@ -144,11 +144,11 @@ internal void setPart(Part part)
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 
 ### **triggerCheck(Collider, Part&)**
 
-checks all parts that have this trigger to see if  is a [Part](./Part.md) and that it can be installed to this trigger.
+checks all parts that have this trigger to see if  is a [Part](./Part) and that it can be installed to this trigger.
 
 ```csharp
 protected bool triggerCheck(Collider col, Part& part)
@@ -159,8 +159,8 @@ protected bool triggerCheck(Collider col, Part& part)
 `col` Collider<br>
 The collider that was in the trigger.
 
-`part` [Part&](./Part&.md)<br>
-the [Part](./Part.md) that was in the trigger, null if  wasn't a [Part](./Part.md) or if the part can't be installed to this trigger.
+`part` [Part&](./Part&)<br>
+the [Part](./Part) that was in the trigger, null if  wasn't a [Part](./Part) or if the part can't be installed to this trigger.
 
 #### Returns
 

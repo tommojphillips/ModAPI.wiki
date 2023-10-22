@@ -8,7 +8,7 @@ The Distributor game part.
 public class Distributor : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart.md) → [Distributor](./Distributor.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart) → [Distributor](./Distributor)
 
 ## Properties
 

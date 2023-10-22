@@ -8,7 +8,7 @@ Represents the version info for ModApi
 public class VersionInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [VersionInfo](./VersionInfo.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [VersionInfo](./VersionInfo)
 
 ## Fields
 

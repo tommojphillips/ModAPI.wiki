@@ -8,7 +8,7 @@ reps the oil pan game part.
 public class OilPan : GamePart
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart.md) → [OilPan](./OilPan.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [GamePart](./GamePart) → [OilPan](./OilPan)
 
 ## Properties
 

@@ -8,7 +8,7 @@ Represents trigger save info.
 public class TriggerSaveInfo
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [TriggerSaveInfo](./TriggerSaveInfo.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [TriggerSaveInfo](./TriggerSaveInfo)
 
 ## Properties
 
@@ -44,9 +44,9 @@ public static TriggerSaveInfo copy(TriggerSaveInfo save)
 
 #### Parameters
 
-`save` [TriggerSaveInfo](./TriggerSaveInfo.md)<br>
+`save` [TriggerSaveInfo](./TriggerSaveInfo)<br>
 The save info to replicate
 
 #### Returns
 
-[TriggerSaveInfo](./TriggerSaveInfo.md)<br>
+[TriggerSaveInfo](./TriggerSaveInfo)<br>

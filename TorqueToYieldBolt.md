@@ -10,7 +10,7 @@ Represents a Torque to yield bolt. When this bolt becomes completely tight, it c
 public class TorqueToYieldBolt : Bolt
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bolt](./Bolt.md) → [TorqueToYieldBolt](./TorqueToYieldBolt.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bolt](./Bolt) → [TorqueToYieldBolt](./TorqueToYieldBolt)
 
 ## Fields
 
@@ -34,11 +34,11 @@ public BoltSettings settings { get; }
 
 #### Property Value
 
-[BoltSettings](./BoltSettings.md)<br>
+[BoltSettings](./BoltSettings)<br>
 
 ### **torqueToYieldBolt**
 
-Bolt specific settings. derived from [BoltSettings](./BoltSettings.md).
+Bolt specific settings. derived from [BoltSettings](./BoltSettings).
 
 ```csharp
 public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
@@ -46,7 +46,7 @@ public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
 
 #### Property Value
 
-[TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)<br>
+[TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings)<br>
 
 ### **wait**
 
@@ -203,7 +203,7 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
-[BoltCallback](./BoltCallback.md)<br>
+[BoltCallback](./BoltCallback)<br>
 
 ### **routine**
 
@@ -229,7 +229,7 @@ public TorqueToYieldBolt()
 
 ### **onScrew**
 
-Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt.md#onloose), [Bolt.onTight](./Bolt.md#ontight).
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt#onloose), [Bolt.onTight](./Bolt#ontight).
 
 ```csharp
 public event Action onScrew;

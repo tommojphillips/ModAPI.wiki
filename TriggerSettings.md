@@ -8,7 +8,7 @@ Represents settings for Triggers.
 public class TriggerSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [TriggerSettings](./TriggerSettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [TriggerSettings](./TriggerSettings)
 
 ## Fields
 
@@ -70,7 +70,7 @@ public Vector3 pivotEuler;
 
 ### **useTriggerTransformData**
 
-If , [TriggerSettings.triggerPosition](./TriggerSettings.md#triggerposition) and [TriggerSettings.triggerEuler](./TriggerSettings.md#triggereuler) will be used in place of [TriggerSettings.pivotPosition](./TriggerSettings.md#pivotposition) and [TriggerSettings.pivotEuler](./TriggerSettings.md#pivoteuler). 
+If , [TriggerSettings.triggerPosition](./TriggerSettings#triggerposition) and [TriggerSettings.triggerEuler](./TriggerSettings#triggereuler) will be used in place of [TriggerSettings.pivotPosition](./TriggerSettings#pivotposition) and [TriggerSettings.pivotEuler](./TriggerSettings#pivoteuler). 
  To position where the part will be when installed.
 
 ```csharp
@@ -97,5 +97,5 @@ public TriggerSettings(TriggerSettings s)
 
 #### Parameters
 
-`s` [TriggerSettings](./TriggerSettings.md)<br>
+`s` [TriggerSettings](./TriggerSettings)<br>
 The Setting instance to replicate.

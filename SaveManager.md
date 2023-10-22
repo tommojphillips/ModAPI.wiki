@@ -8,7 +8,7 @@ Represents save and load logic.
 public static class SaveManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [SaveManager](./SaveManager.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [SaveManager](./SaveManager)
 
 ## Fields
 
@@ -99,7 +99,7 @@ The save type to load.
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 The part to use its PartID.
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
@@ -122,7 +122,7 @@ public static T loadValue<T>(Part part, string id, ES2Reader reader)
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
@@ -147,7 +147,7 @@ The save type to Save.
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 The part to use its PartID.
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
@@ -168,7 +168,7 @@ public static void saveValue<T>(Part part, string id, T value, ES2Writer writer)
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
@@ -308,7 +308,7 @@ The identifier of the part save info to get.
 
 #### Returns
 
-[PartSaveInfo](./PartSaveInfo.md)<br>
+[PartSaveInfo](./PartSaveInfo)<br>
 found part save info or .
 
 ### **readOrDefault&lt;T&gt;(String, ES2Reader)**
@@ -339,7 +339,7 @@ internal static void savePart(Part part, ES2Writer writer)
 
 #### Parameters
 
-`part` [Part](./Part.md)<br>
+`part` [Part](./Part)<br>
 
 `writer` ES2Writer<br>
 
@@ -351,7 +351,7 @@ internal static void saveTrigger(Trigger trigger, ES2Writer writer)
 
 #### Parameters
 
-`trigger` [Trigger](./Trigger.md)<br>
+`trigger` [Trigger](./Trigger)<br>
 
 `writer` ES2Writer<br>
 

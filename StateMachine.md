@@ -8,7 +8,7 @@ Represents the ModAPI State Machine.
 public class StateMachine
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [StateMachine](./StateMachine.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [StateMachine](./StateMachine)
 
 ## Constructors
 
@@ -38,7 +38,7 @@ public void setState(IState state)
 
 #### Parameters
 
-`state` [IState](./IState.md)<br>
+`state` [IState](./IState)<br>
 The state to set.
 
 ### **exitCurrentState()**
@@ -59,10 +59,10 @@ public void addTransition(IState from, IState to, Func<bool> predicate)
 
 #### Parameters
 
-`from` [IState](./IState.md)<br>
+`from` [IState](./IState)<br>
 The state to transition from
 
-`to` [IState](./IState.md)<br>
+`to` [IState](./IState)<br>
 The state to transition to
 
 `predicate` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>
@@ -78,7 +78,7 @@ public void addGlobalTransition(IState state, Func<bool> predicate)
 
 #### Parameters
 
-`state` [IState](./IState.md)<br>
+`state` [IState](./IState)<br>
 The state to transition to
 
 `predicate` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/Func`1)<br>

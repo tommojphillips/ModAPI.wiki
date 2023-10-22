@@ -8,7 +8,7 @@ used for mod api loader starting coroutine.
 public class LevelManager : UnityEngine.MonoBehaviour
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [LevelManager](./LevelManager.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Object → Component → Behaviour → MonoBehaviour → [LevelManager](./LevelManager)
 
 ## Properties
 

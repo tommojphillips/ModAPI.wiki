@@ -2,192 +2,192 @@
 
 ## TommoJProductions.ModApi
 
-[CallbackType](./CallbackType.md)
+[CallbackType](./CallbackType)
 
-[ConsoleCommands](./ConsoleCommands.md)
+[ConsoleCommands](./ConsoleCommands)
 
-[Databases](./Databases.md)
+[Databases](./Databases)
 
-[DevMode](./DevMode.md)
+[DevMode](./DevMode)
 
-[GuiInteractSymbol](./GuiInteractSymbol.md)
+[GuiInteractSymbol](./GuiInteractSymbol)
 
-[InjectType](./InjectType.md)
+[InjectType](./InjectType)
 
-[LayerMasks](./LayerMasks.md)
+[LayerMasks](./LayerMasks)
 
-[LevelManager](./LevelManager.md)
+[LevelManager](./LevelManager)
 
-[MatrixLookUpTableUI](./MatrixLookUpTableUI.md)
+[MatrixLookUpTableUI](./MatrixLookUpTableUI)
 
-[ModApiExtentions](./ModApiExtentions.md)
+[ModApiExtentions](./ModApiExtentions)
 
-[ModApiLoader](./ModApiLoader.md)
+[ModApiLoader](./ModApiLoader)
 
-[ModClient](./ModClient.md)
+[ModClient](./ModClient)
 
-[PhysicsMatrix](./PhysicsMatrix.md)
+[PhysicsMatrix](./PhysicsMatrix)
 
-[PhysicsMatrixUI](./PhysicsMatrixUI.md)
+[PhysicsMatrixUI](./PhysicsMatrixUI)
 
-[PlayerMode](./PlayerMode.md)
+[PlayerMode](./PlayerMode)
 
-[RigidbodySettings](./RigidbodySettings.md)
+[RigidbodySettings](./RigidbodySettings)
 
-[saveDataNotFoundException](./saveDataNotFoundException.md)
+[saveDataNotFoundException](./saveDataNotFoundException)
 
-[SaveManager](./SaveManager.md)
+[SaveManager](./SaveManager)
 
-[ToolTip](./ToolTip.md)
+[ToolTip](./ToolTip)
 
-[ToolTipManager](./ToolTipManager.md)
+[ToolTipManager](./ToolTipManager)
 
-[Vector3Info](./Vector3Info.md)
+[Vector3Info](./Vector3Info)
 
-[VersionInfo](./VersionInfo.md)
+[VersionInfo](./VersionInfo)
 
 ## TommoJProductions.ModApi.Attachable
 
-[AssembleType](./AssembleType.md)
+[AssembleType](./AssembleType)
 
-[AssemblyTypeJointSettings](./AssemblyTypeJointSettings.md)
+[AssemblyTypeJointSettings](./AssemblyTypeJointSettings)
 
-[BaseBoltSettings](./BaseBoltSettings.md)
+[BaseBoltSettings](./BaseBoltSettings)
 
-[Bolt](./Bolt.md)
+[Bolt](./Bolt)
 
-[BoltCallback](./BoltCallback.md)
+[BoltCallback](./BoltCallback)
 
-[BoltManager](./BoltManager.md)
+[BoltManager](./BoltManager)
 
-[BoltSaveInfo](./BoltSaveInfo.md)
+[BoltSaveInfo](./BoltSaveInfo)
 
-[BoltSettings](./BoltSettings.md)
+[BoltSettings](./BoltSettings)
 
-[BoltSize](./BoltSize.md)
+[BoltSize](./BoltSize)
 
-[BoltType](./BoltType.md)
+[BoltType](./BoltType)
 
-[BoltWithNut](./BoltWithNut.md)
+[BoltWithNut](./BoltWithNut)
 
-[BoltWithNutSettings](./BoltWithNutSettings.md)
+[BoltWithNutSettings](./BoltWithNutSettings)
 
-[CardboardBox](./CardboardBox.md)
+[CardboardBox](./CardboardBox)
 
-[CardboardBoxBehaviour](./CardboardBoxBehaviour.md)
+[CardboardBoxBehaviour](./CardboardBoxBehaviour)
 
-[CollisionSettings](./CollisionSettings.md)
+[CollisionSettings](./CollisionSettings)
 
-[Crate](./Crate.md)
+[Crate](./Crate)
 
-[CratePanel](./CratePanel.md)
+[CratePanel](./CratePanel)
 
-[DisassembleBehaviour](./DisassembleBehaviour.md)
+[DisassembleBehaviour](./DisassembleBehaviour)
 
-[IHasBolts](./IHasBolts.md)
+[IHasBolts](./IHasBolts)
 
-[Package](./Package.md)
+[Package](./Package)
 
-[PackageSettings](./PackageSettings.md)
+[PackageSettings](./PackageSettings)
 
-[Part](./Part.md)
+[Part](./Part)
 
-[PartInitData](./PartInitData.md)
+[PartInitData](./PartInitData)
 
-[PartManager](./PartManager.md)
+[PartManager](./PartManager)
 
-[PartSaveInfo](./PartSaveInfo.md)
+[PartSaveInfo](./PartSaveInfo)
 
-[PartSettings](./PartSettings.md)
+[PartSettings](./PartSettings)
 
-[PryBehaviour](./PryBehaviour.md)
+[PryBehaviour](./PryBehaviour)
 
-[TorqueToYieldBolt](./TorqueToYieldBolt.md)
+[TorqueToYieldBolt](./TorqueToYieldBolt)
 
-[TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings.md)
+[TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings)
 
-[Trigger](./Trigger.md)
+[Trigger](./Trigger)
 
-[TriggerCallback](./TriggerCallback.md)
+[TriggerCallback](./TriggerCallback)
 
-[TriggerData](./TriggerData.md)
+[TriggerData](./TriggerData)
 
-[TriggerSaveInfo](./TriggerSaveInfo.md)
+[TriggerSaveInfo](./TriggerSaveInfo)
 
-[TriggerSettings](./TriggerSettings.md)
+[TriggerSettings](./TriggerSettings)
 
 ## TommoJProductions.ModApi.GameDatabase
 
-[Battery](./Battery.md)
+[Battery](./Battery)
 
-[Database](./Database.md)
+[Database](./Database)
 
-[DatabaseMechanics](./DatabaseMechanics.md)
+[DatabaseMechanics](./DatabaseMechanics)
 
-[DatabaseMotor](./DatabaseMotor.md)
+[DatabaseMotor](./DatabaseMotor)
 
-[DatabaseOrders](./DatabaseOrders.md)
+[DatabaseOrders](./DatabaseOrders)
 
-[DatabaseVehicle](./DatabaseVehicle.md)
+[DatabaseVehicle](./DatabaseVehicle)
 
-[DatabaseVehicles](./DatabaseVehicles.md)
+[DatabaseVehicles](./DatabaseVehicles)
 
-[Satsuma](./Satsuma.md)
+[Satsuma](./Satsuma)
 
-[Status](./Status.md)
+[Status](./Status)
 
 ## TommoJProductions.ModApi.GameDatabase.GameParts
 
-[Block](./Block.md)
+[Block](./Block)
 
-[CamshaftGear](./CamshaftGear.md)
+[CamshaftGear](./CamshaftGear)
 
-[Carburator](./Carburator.md)
+[Carburator](./Carburator)
 
-[Distributor](./Distributor.md)
+[Distributor](./Distributor)
 
-[GamePart](./GamePart.md)
+[GamePart](./GamePart)
 
-[GamePartTime](./GamePartTime.md)
+[GamePartTime](./GamePartTime)
 
-[GamePartWear](./GamePartWear.md)
+[GamePartWear](./GamePartWear)
 
-[OilPan](./OilPan.md)
+[OilPan](./OilPan)
 
-[RockerShaft](./RockerShaft.md)
+[RockerShaft](./RockerShaft)
 
 ## TommoJProductions.ModApi.Interactions
 
-[Interaction](./Interaction.md)
+[Interaction](./Interaction)
 
-[InteractionManager](./InteractionManager.md)
+[InteractionManager](./InteractionManager)
 
-[InteractionRaycast](./InteractionRaycast.md)
+[InteractionRaycast](./InteractionRaycast)
 
 ## TommoJProductions.ModApi.PlaymakerExtentions
 
-[FsmStateActionCallback](./FsmStateActionCallback.md)
+[FsmStateActionCallback](./FsmStateActionCallback)
 
-[OnEnterCallback](./OnEnterCallback.md)
+[OnEnterCallback](./OnEnterCallback)
 
-[OnFixedUpdateCallback](./OnFixedUpdateCallback.md)
+[OnFixedUpdateCallback](./OnFixedUpdateCallback)
 
-[OnGuiCallback](./OnGuiCallback.md)
+[OnGuiCallback](./OnGuiCallback)
 
-[OnUpdateCallback](./OnUpdateCallback.md)
+[OnUpdateCallback](./OnUpdateCallback)
 
 ## TommoJProductions.ModApi.StateMachine
 
-[IState](./IState.md)
+[IState](./IState)
 
-[StateMachine](./StateMachine.md)
+[StateMachine](./StateMachine)
 
-[Transition](./Transition.md)
+[Transition](./Transition)
 
 ## TommoJProductions.ModApi.YieldInstructions
 
-[WaitForSecondsRealTime](./WaitForSecondsRealTime.md)
+[WaitForSecondsRealTime](./WaitForSecondsRealTime)
 
-[WaitUntil](./WaitUntil.md)
+[WaitUntil](./WaitUntil)
 
-[WaitWhile](./WaitWhile.md)
+[WaitWhile](./WaitWhile)

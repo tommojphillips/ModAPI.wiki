@@ -8,7 +8,7 @@ Represents settings for assembly type, joint
 public class AssemblyTypeJointSettings
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [AssemblyTypeJointSettings](./AssemblyTypeJointSettings.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [AssemblyTypeJointSettings](./AssemblyTypeJointSettings)
 
 ## Fields
 
@@ -32,9 +32,9 @@ public bool boltTightnessEffectsBreakforce;
 
 ### **breakForceMin**
 
-Represents the breakforce min limit. Relevant only to boltable parts that have the [AssemblyTypeJointSettings.boltTightnessEffectsBreakforce](./AssemblyTypeJointSettings.md#bolttightnesseffectsbreakforce) setting set to .
+Represents the breakforce min limit. Relevant only to boltable parts that have the [AssemblyTypeJointSettings.boltTightnessEffectsBreakforce](./AssemblyTypeJointSettings#bolttightnesseffectsbreakforce) setting set to .
  Used as an inital  value so that the part being installed doesn't fall off before the player can tighten bolts. 
- This value must be high enough to support the part's weight but lower then [AssemblyTypeJointSettings.breakForce](./AssemblyTypeJointSettings.md#breakforce).
+ This value must be high enough to support the part's weight but lower then [AssemblyTypeJointSettings.breakForce](./AssemblyTypeJointSettings#breakforce).
 
 ```csharp
 public float breakForceMin { get; set; }
@@ -92,4 +92,4 @@ public AssemblyTypeJointSettings(AssemblyTypeJointSettings atjs)
 
 #### Parameters
 
-`atjs` [AssemblyTypeJointSettings](./AssemblyTypeJointSettings.md)<br>
+`atjs` [AssemblyTypeJointSettings](./AssemblyTypeJointSettings)<br>

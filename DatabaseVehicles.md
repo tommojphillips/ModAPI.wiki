@@ -8,7 +8,7 @@ Represents all vehicles in the game.
 public class DatabaseVehicles
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [DatabaseVehicles](./DatabaseVehicles.md)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [DatabaseVehicles](./DatabaseVehicles)
 
 ## Properties
 
@@ -22,7 +22,7 @@ public Satsuma satsuma { get; }
 
 #### Property Value
 
-[Satsuma](./Satsuma.md)<br>
+[Satsuma](./Satsuma)<br>
 
 ### **jonnez**
 
@@ -34,7 +34,7 @@ public DatabaseVehicle jonnez { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./DatabaseVehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **kekmet**
 
@@ -46,7 +46,7 @@ public DatabaseVehicle kekmet { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./DatabaseVehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **hayosiko**
 
@@ -58,7 +58,7 @@ public DatabaseVehicle hayosiko { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./DatabaseVehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **ruscko**
 
@@ -70,7 +70,7 @@ public DatabaseVehicle ruscko { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./DatabaseVehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **ferndale**
 
@@ -82,7 +82,7 @@ public DatabaseVehicle ferndale { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./DatabaseVehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **combine**
 
@@ -94,7 +94,7 @@ public DatabaseVehicle combine { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./DatabaseVehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **gifu**
 
@@ -106,7 +106,7 @@ public DatabaseVehicle gifu { get; }
 
 #### Property Value
 
-[DatabaseVehicle](./DatabaseVehicle.md)<br>
+[DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **databaseVehicles**
 
@@ -118,7 +118,7 @@ public DatabaseVehicle[] databaseVehicles { get; }
 
 #### Property Value
 
-[DatabaseVehicle[]](./DatabaseVehicle[].md)<br>
+[DatabaseVehicle[]](./DatabaseVehicle[])<br>
 
 ## Constructors
 
@@ -132,7 +132,7 @@ public DatabaseVehicles()
 
 ### **refreshVehicles()**
 
-Refreshes data base vehicles. next call to [DatabaseVehicles.databaseVehicles](./DatabaseVehicles.md#databasevehicles) will refresh array.
+Refreshes data base vehicles. next call to [DatabaseVehicles.databaseVehicles](./DatabaseVehicles#databasevehicles) will refresh array.
 
 ```csharp
 public void refreshVehicles()

@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # GamePartWear
 
 Namespace: TommoJProductions.ModApi.GameDatabase.GameParts
@@ -12,7 +15,11 @@ reps a game part that has a wear member.
 public class GamePartWear : GamePartTime
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart) → [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime) → [GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md) → [GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -135,7 +142,10 @@ public GamePartWear(PlayMakerFSM data)
 #### Parameters
 
 `data` PlayMakerFSM<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # GamePartTime
 
 Namespace: TommoJProductions.ModApi.GameDatabase.GameParts
@@ -12,7 +15,11 @@ reps a game part that has a time member.
 public class GamePartTime : GamePart
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart) → [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -123,7 +130,10 @@ public GamePartTime(PlayMakerFSM data)
 #### Parameters
 
 `data` PlayMakerFSM<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

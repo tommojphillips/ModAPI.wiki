@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # PhysicsMatrixUI
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +15,11 @@ Represents the Physics matrix UI
 public class PhysicsMatrixUI : UnityEngine.MonoBehaviour
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [PhysicsMatrixUI](./tommojproductions.modapi.physicsmatrixui)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [PhysicsMatrixUI](./tommojproductions.modapi.physicsmatrixui.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -150,7 +157,10 @@ The layer index to get the name. (0 - 31)
 #### Returns
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # Package
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +15,11 @@ Represents a package that can hold multiple parts. Can be unpacked.
 public abstract class Package
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -74,7 +81,11 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **packageRigidBody**
 
@@ -155,7 +166,11 @@ public Package(PackageSettings packageSettings)
 
 #### Parameters
 
+<<<<<<< HEAD
 `packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Methods
 
@@ -199,7 +214,10 @@ Opens the package.
 ```csharp
 public abstract void openPackage()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

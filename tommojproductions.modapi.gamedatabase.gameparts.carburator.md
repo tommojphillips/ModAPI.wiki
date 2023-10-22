@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # Carburator
 
 Namespace: TommoJProductions.ModApi.GameDatabase.GameParts
@@ -12,7 +15,11 @@ Represents the Stock Carburator game part.
 public class Carburator : GamePart
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart) → [Carburator](./tommojproductions.modapi.gamedatabase.gameparts.carburator)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [Carburator](./tommojproductions.modapi.gamedatabase.gameparts.carburator.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -159,7 +166,10 @@ public Carburator(PlayMakerFSM data)
 #### Parameters
 
 `data` PlayMakerFSM<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # RockerShaft
 
 Namespace: TommoJProductions.ModApi.GameDatabase.GameParts
@@ -12,7 +15,11 @@ Represents the rocker shaft game part.
 public class RockerShaft : GamePart
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart) → [RockerShaft](./tommojproductions.modapi.gamedatabase.gameparts.rockershaft)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md) → [RockerShaft](./tommojproductions.modapi.gamedatabase.gameparts.rockershaft.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -303,7 +310,10 @@ public RockerShaft(PlayMakerFSM data)
 #### Parameters
 
 `data` PlayMakerFSM<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

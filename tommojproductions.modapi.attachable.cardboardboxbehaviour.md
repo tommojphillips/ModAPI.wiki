@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # CardboardBoxBehaviour
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +15,11 @@ Represents the cardboard box package behaviour.
 public class CardboardBoxBehaviour : TommoJProductions.ModApi.Interactions.InteractionRaycast
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./tommojproductions.modapi.interactions.interaction) → [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast) → [CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./tommojproductions.modapi.interactions.interaction.md) → [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast.md) → [CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -143,7 +150,10 @@ Occurs when the player was looking at this interaction then exited.
 ```csharp
 public void onInteractionExit()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

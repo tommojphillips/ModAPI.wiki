@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # DevMode
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +15,11 @@ Represents debug behaviour for mod api.
 public class DevMode : UnityEngine.MonoBehaviour
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./tommojproductions.modapi.devmode)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./tommojproductions.modapi.devmode.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -114,7 +121,11 @@ internal void setInspectionPart(Part part)
 
 #### Parameters
 
+<<<<<<< HEAD
 `part` [Part](./tommojproductions.modapi.attachable.part)<br>
+=======
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **setInspectionBolt(Bolt)**
 
@@ -124,8 +135,12 @@ internal void setInspectionBolt(Bolt bolt)
 
 #### Parameters
 
+<<<<<<< HEAD
 `bolt` [Bolt](./tommojproductions.modapi.attachable.bolt)<br>
 
 ---
 
 [`< Back`](./)
+=======
+`bolt` [Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

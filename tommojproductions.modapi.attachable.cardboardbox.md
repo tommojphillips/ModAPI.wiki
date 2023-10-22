@@ -1,18 +1,29 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # CardboardBox
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+<<<<<<< HEAD
 Represents The Cardboard Box ([Package](./tommojproductions.modapi.attachable.package)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
+=======
+Represents The Cardboard Box ([Package](./tommojproductions.modapi.attachable.package.md)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public class CardboardBox : Package
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package) → [CardboardBox](./tommojproductions.modapi.attachable.cardboardbox)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md) → [CardboardBox](./tommojproductions.modapi.attachable.cardboardbox.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -62,7 +73,11 @@ public CardboardBoxBehaviour behaviour { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour)<br>
+=======
+[CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **packagePrefab**
 
@@ -122,7 +137,11 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **packageRigidBody**
 
@@ -203,7 +222,11 @@ public CardboardBox(PackageSettings packageSettings)
 
 #### Parameters
 
+<<<<<<< HEAD
 `packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Methods
 
@@ -239,7 +262,10 @@ public void createPackage(GameObject[] objects)
 #### Parameters
 
 `objects` GameObject[]<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

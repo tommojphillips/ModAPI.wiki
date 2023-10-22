@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # BoltWithNutSettings
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +15,11 @@ Represents all settings for a bolt.
 public class BoltWithNutSettings : BoltSettings
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings) → [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings.md) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md) → [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -58,7 +65,11 @@ public bool canUseRachet;
 
 ### **posStep**
 
+<<<<<<< HEAD
 Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings#posdirection). when un/tightening)
+=======
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings.md#posdirection). when un/tightening)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public float posStep;
@@ -140,7 +151,11 @@ public BoltWithNutSettings(BoltWithNutSettings s)
 
 #### Parameters
 
+<<<<<<< HEAD
 `s` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+=======
+`s` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 the instance of bolt settings to copy.
 
 ## Methods
@@ -155,8 +170,12 @@ public BoltWithNutSettings copy()
 
 #### Returns
 
+<<<<<<< HEAD
 [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
 
 ---
 
 [`< Back`](./)
+=======
+[BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

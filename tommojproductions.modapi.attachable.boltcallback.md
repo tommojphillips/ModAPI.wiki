@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # BoltCallback
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +15,11 @@ Represents a callback for bolts.
 public class BoltCallback : UnityEngine.MonoBehaviour
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [BoltCallback](./tommojproductions.modapi.attachable.boltcallback)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -26,7 +33,11 @@ public Bolt bolt { get; internal set; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Bolt](./tommojproductions.modapi.attachable.bolt)<br>
+=======
+[Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **boltSize**
 
@@ -38,7 +49,11 @@ public BoltSize boltSize { get; internal set; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltSize](./tommojproductions.modapi.attachable.boltsize)<br>
+=======
+[BoltSize](./tommojproductions.modapi.attachable.boltsize.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **highlighted**
 
@@ -54,7 +69,11 @@ public bool highlighted { get; set; }
 
 ### **boltCheck**
 
+<<<<<<< HEAD
 Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./tommojproductions.modapi.attachable.boltcallback#boltsize) (if [BoltSize.hand](./tommojproductions.modapi.attachable.boltsize#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
+=======
+Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./tommojproductions.modapi.attachable.boltcallback.md#boltsize) (if [BoltSize.hand](./tommojproductions.modapi.attachable.boltsize.md#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public bool boltCheck { get; }
@@ -231,7 +250,10 @@ Represents the on bolt enter event.
 ```csharp
 public event Action<BoltCallback> onMouseEnter;
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

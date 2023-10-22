@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # VersionInfo
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +15,11 @@ Represents the version info for ModApi
 public class VersionInfo
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [VersionInfo](./tommojproductions.modapi.versioninfo)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [VersionInfo](./tommojproductions.modapi.versioninfo.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -79,7 +86,10 @@ public static string BUILD;
 ```csharp
 public VersionInfo()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # PartSaveInfo
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +15,11 @@ Represents save info about a particluar part.
 public class PartSaveInfo
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -90,7 +97,11 @@ public PartSaveInfo()
 
 ### **copy()**
 
+<<<<<<< HEAD
 Copies fields of [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo) to a new instance and returns.
+=======
+Copies fields of [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md) to a new instance and returns.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public PartSaveInfo copy()
@@ -98,7 +109,11 @@ public PartSaveInfo copy()
 
 #### Returns
 
+<<<<<<< HEAD
 [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
+=======
+[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **copy(PartSaveInfo)**
 
@@ -110,13 +125,21 @@ public static PartSaveInfo copy(PartSaveInfo save)
 
 #### Parameters
 
+<<<<<<< HEAD
 `save` [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
+=======
+`save` [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 The save info to replicate
 
 #### Returns
 
+<<<<<<< HEAD
 [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
 
 ---
 
 [`< Back`](./)
+=======
+[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

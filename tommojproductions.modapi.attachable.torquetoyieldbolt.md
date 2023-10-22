@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # TorqueToYieldBolt
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -14,7 +17,11 @@ Represents a Torque to yield bolt. When this bolt becomes completely tight, it c
 public class TorqueToYieldBolt : Bolt
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt) → [TorqueToYieldBolt](./tommojproductions.modapi.attachable.torquetoyieldbolt)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md) → [TorqueToYieldBolt](./tommojproductions.modapi.attachable.torquetoyieldbolt.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -38,11 +45,19 @@ public BoltSettings settings { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
 
 ### **torqueToYieldBolt**
 
 Bolt specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings).
+=======
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+
+### **torqueToYieldBolt**
+
+Bolt specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md).
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
@@ -50,7 +65,11 @@ public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings)<br>
+=======
+[TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **wait**
 
@@ -207,7 +226,11 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+=======
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **routine**
 
@@ -233,7 +256,11 @@ public TorqueToYieldBolt()
 
 ### **onScrew**
 
+<<<<<<< HEAD
 Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt#ontight).
+=======
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public event Action onScrew;
@@ -270,7 +297,10 @@ Represents the out tight event. occurs when this bolt was tight but was screw ou
 ```csharp
 public event Action outTight;
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

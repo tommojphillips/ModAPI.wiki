@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # PartSettings
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +15,11 @@ Represents settings for the part class.
 public class PartSettings
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSettings](./tommojproductions.modapi.attachable.partsettings)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -34,7 +41,11 @@ public AssembleType assembleType;
 
 ### **assemblyTypeJointSettings**
 
+<<<<<<< HEAD
 Represents '[AssembleType.joint](./tommojproductions.modapi.attachable.assembletype#joint)' settings.
+=======
+Represents '[AssembleType.joint](./tommojproductions.modapi.attachable.assembletype.md#joint)' settings.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public AssemblyTypeJointSettings assemblyTypeJointSettings;
@@ -58,7 +69,11 @@ public LayerMasks notInstalledPartToLayer;
 
 ### **setPositionRotationOnInitialisePart**
 
+<<<<<<< HEAD
 Represents if [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./tommojproductions.modapi.attachable.part#initpartpartsaveinfo-triggerdata-partsettings-bolt) will set pos and rot of part if NOT installed.
+=======
+Represents if [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./tommojproductions.modapi.attachable.part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt) will set pos and rot of part if NOT installed.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public bool setPositionRotationOnInitialisePart;
@@ -132,9 +147,14 @@ public PartSettings(PartSettings s)
 
 #### Parameters
 
+<<<<<<< HEAD
 `s` [PartSettings](./tommojproductions.modapi.attachable.partsettings)<br>
 The Setting instance to rep.
 
 ---
 
 [`< Back`](./)
+=======
+`s` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+The Setting instance to rep.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

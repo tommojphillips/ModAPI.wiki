@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # FsmStateActionCallback
 
 Namespace: TommoJProductions.ModApi.PlaymakerExtentions
@@ -12,7 +15,11 @@ Namespace: TommoJProductions.ModApi.PlaymakerExtentions
 public abstract class FsmStateActionCallback : HutongGames.PlayMaker.FsmStateAction, HutongGames.PlayMaker.IFsmStateAction
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback)<br>
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 Implements IFsmStateAction
 
 ## Fields
@@ -53,7 +60,11 @@ public abstract CallbackType callbackType { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [CallbackType](./tommojproductions.modapi.callbacktype)<br>
+=======
+[CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **Name**
 
@@ -183,7 +194,11 @@ call action every frame?
 
 ### **invokeAction()**
 
+<<<<<<< HEAD
 exposes the event [FsmStateActionCallback.onInvokeAction](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback#oninvokeaction)
+=======
+exposes the event [FsmStateActionCallback.onInvokeAction](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md#oninvokeaction)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 protected void invokeAction()
@@ -218,7 +233,10 @@ The func to invoke.
 ```csharp
 public event Func<bool> inInvokeAction;
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

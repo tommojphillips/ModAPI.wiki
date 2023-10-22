@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # TorqueToYieldBoltSettings
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +15,11 @@ Represents Torque to yield bolt specific settings.
 public class TorqueToYieldBoltSettings : BoltSettings
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings) → [TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings.md) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md) → [TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -50,7 +57,11 @@ public bool canUseRachet;
 
 ### **posStep**
 
+<<<<<<< HEAD
 Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings#posdirection). when un/tightening)
+=======
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings.md#posdirection). when un/tightening)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public float posStep;
@@ -128,7 +139,11 @@ public TorqueToYieldBoltSettings(TorqueToYieldBoltSettings s)
 
 #### Parameters
 
+<<<<<<< HEAD
 `s` [TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings)<br>
+=======
+`s` [TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Methods
 
@@ -140,8 +155,12 @@ public TorqueToYieldBoltSettings copy()
 
 #### Returns
 
+<<<<<<< HEAD
 [TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings)<br>
 
 ---
 
 [`< Back`](./)
+=======
+[TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

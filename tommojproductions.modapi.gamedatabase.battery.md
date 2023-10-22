@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # Battery
 
 Namespace: TommoJProductions.ModApi.GameDatabase
@@ -12,7 +15,11 @@ Represents the battery status.
 public class Battery
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Battery](./tommojproductions.modapi.gamedatabase.battery)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Battery](./tommojproductions.modapi.gamedatabase.battery.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -47,7 +54,10 @@ FsmFloat<br>
 ```csharp
 public Battery()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

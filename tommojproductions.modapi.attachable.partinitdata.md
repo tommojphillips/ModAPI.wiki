@@ -1,18 +1,29 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # PartInitData
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+<<<<<<< HEAD
 Represents [Part](./tommojproductions.modapi.attachable.part) initialization data.
+=======
+Represents [Part](./tommojproductions.modapi.attachable.part.md) initialization data.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public class PartInitData
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartInitData](./tommojproductions.modapi.attachable.partinitdata)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartInitData](./tommojproductions.modapi.attachable.partinitdata.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -55,7 +66,10 @@ public Bolt[] bolts;
 ```csharp
 public PartInitData()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

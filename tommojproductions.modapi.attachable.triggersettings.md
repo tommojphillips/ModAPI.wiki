@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # TriggerSettings
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +15,11 @@ Represents settings for Triggers.
 public class TriggerSettings
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -74,7 +81,11 @@ public Vector3 pivotEuler;
 
 ### **useTriggerTransformData**
 
+<<<<<<< HEAD
 If , [TriggerSettings.triggerPosition](./tommojproductions.modapi.attachable.triggersettings#triggerposition) and [TriggerSettings.triggerEuler](./tommojproductions.modapi.attachable.triggersettings#triggereuler) will be used in place of [TriggerSettings.pivotPosition](./tommojproductions.modapi.attachable.triggersettings#pivotposition) and [TriggerSettings.pivotEuler](./tommojproductions.modapi.attachable.triggersettings#pivoteuler). 
+=======
+If , [TriggerSettings.triggerPosition](./tommojproductions.modapi.attachable.triggersettings.md#triggerposition) and [TriggerSettings.triggerEuler](./tommojproductions.modapi.attachable.triggersettings.md#triggereuler) will be used in place of [TriggerSettings.pivotPosition](./tommojproductions.modapi.attachable.triggersettings.md#pivotposition) and [TriggerSettings.pivotEuler](./tommojproductions.modapi.attachable.triggersettings.md#pivoteuler). 
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
  To position where the part will be when installed.
 
 ```csharp
@@ -101,9 +112,14 @@ public TriggerSettings(TriggerSettings s)
 
 #### Parameters
 
+<<<<<<< HEAD
 `s` [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings)<br>
 The Setting instance to replicate.
 
 ---
 
 [`< Back`](./)
+=======
+`s` [TriggerSettings](./tommojproductions.modapi.attachable.triggersettings.md)<br>
+The Setting instance to replicate.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

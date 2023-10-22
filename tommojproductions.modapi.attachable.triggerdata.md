@@ -1,18 +1,29 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # TriggerData
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+<<<<<<< HEAD
 . Parts ([Part.triggerData](./tommojproductions.modapi.attachable.part#triggerdata)) can be installed to triggers ([TriggerCallback.triggerData](./tommojproductions.modapi.attachable.triggercallback#triggerdata)) that have the same [TriggerData](./tommojproductions.modapi.attachable.triggerdata).
+=======
+. Parts ([Part.triggerData](./tommojproductions.modapi.attachable.part.md#triggerdata)) can be installed to triggers ([TriggerCallback.triggerData](./tommojproductions.modapi.attachable.triggercallback.md#triggerdata)) that have the same [TriggerData](./tommojproductions.modapi.attachable.triggerdata.md).
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public class TriggerData : UnityEngine.ScriptableObject
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → ScriptableObject → [TriggerData](./tommojproductions.modapi.attachable.triggerdata)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → ScriptableObject → [TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -73,8 +84,12 @@ The ID of this trigger data.
 
 #### Returns
 
+<<<<<<< HEAD
 [TriggerData](./tommojproductions.modapi.attachable.triggerdata)<br>
 
 ---
 
 [`< Back`](./)
+=======
+[TriggerData](./tommojproductions.modapi.attachable.triggerdata.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

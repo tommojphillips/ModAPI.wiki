@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # ConsoleCommands
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +15,11 @@ Represents all console commands for modapi.
 public class ConsoleCommands : MSCLoader.ConsoleCommand
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ConsoleCommand → [ConsoleCommands](./tommojproductions.modapi.consolecommands)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → ConsoleCommand → [ConsoleCommands](./tommojproductions.modapi.consolecommands.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -94,7 +101,10 @@ public void Run(String[] args)
 
 `args` [String[]](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 arguments passed to command
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

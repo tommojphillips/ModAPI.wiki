@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # BoltSettings
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +15,11 @@ Represents bolt settings eg =&gt; the size of ther bolt.
 public class BoltSettings : BaseBoltSettings
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings.md) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -42,7 +49,11 @@ public bool canUseRachet;
 
 ### **posStep**
 
+<<<<<<< HEAD
 Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings#posdirection). when un/tightening)
+=======
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings.md#posdirection). when un/tightening)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public float posStep;
@@ -124,7 +135,11 @@ public BoltSettings(BoltSettings s)
 
 #### Parameters
 
+<<<<<<< HEAD
 `s` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+=======
+`s` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 the instance of bolt settings to copy.
 
 ## Methods
@@ -139,9 +154,14 @@ public BoltSettings copy()
 
 #### Returns
 
+<<<<<<< HEAD
 [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
 A new instance with the same values
 
 ---
 
 [`< Back`](./)
+=======
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+A new instance with the same values
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

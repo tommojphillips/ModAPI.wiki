@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # RigidbodySettings
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +15,11 @@ Represents the rigidbody settings.
 public class RigidbodySettings
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [RigidbodySettings](./tommojproductions.modapi.rigidbodysettings)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [RigidbodySettings](./tommojproductions.modapi.rigidbodysettings.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -63,7 +70,10 @@ public bool isKinematic;
 ```csharp
 public RigidbodySettings()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

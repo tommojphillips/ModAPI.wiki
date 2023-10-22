@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # Transition
 
 Namespace: TommoJProductions.ModApi.StateMachine
@@ -12,13 +15,21 @@ Represents the ModAPI Transition. Transitions the state machine from one state t
 public class Transition
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Transition](./tommojproductions.modapi.statemachine.transition)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Transition](./tommojproductions.modapi.statemachine.transition.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
 ### **condition**
 
+<<<<<<< HEAD
 The condition that needs to be met before transitioning to [Transition.toState](./tommojproductions.modapi.statemachine.transition#tostate)
+=======
+The condition that needs to be met before transitioning to [Transition.toState](./tommojproductions.modapi.statemachine.transition.md#tostate)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public Func<bool> condition;
@@ -26,7 +37,11 @@ public Func<bool> condition;
 
 ### **toState**
 
+<<<<<<< HEAD
 The [IState](./tommojproductions.modapi.statemachine.istate) to transition to.
+=======
+The [IState](./tommojproductions.modapi.statemachine.istate.md) to transition to.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public IState toState;
@@ -44,12 +59,19 @@ public Transition(IState toState, Func<bool> condition)
 
 #### Parameters
 
+<<<<<<< HEAD
 `toState` [IState](./tommojproductions.modapi.statemachine.istate)<br>
+=======
+`toState` [IState](./tommojproductions.modapi.statemachine.istate.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 The state to transition to.
 
 `condition` [Func&lt;Boolean&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.func-1)<br>
 The condition.
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # Database
 
 Namespace: TommoJProductions.ModApi.GameDatabase
@@ -12,7 +15,11 @@ Represents the game database.
 public class Database
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Database](./tommojproductions.modapi.gamedatabase.database)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Database](./tommojproductions.modapi.gamedatabase.database.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -26,7 +33,11 @@ public static DatabaseMotor databaseMotor { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor)<br>
+=======
+[DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **databaseMechanics**
 
@@ -38,7 +49,11 @@ public static DatabaseMechanics databaseMechanics { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseMechanics](./tommojproductions.modapi.gamedatabase.databasemechanics)<br>
+=======
+[DatabaseMechanics](./tommojproductions.modapi.gamedatabase.databasemechanics.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **databaseOrders**
 
@@ -50,7 +65,11 @@ public static DatabaseOrders databaseOrders { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseOrders](./tommojproductions.modapi.gamedatabase.databaseorders)<br>
+=======
+[DatabaseOrders](./tommojproductions.modapi.gamedatabase.databaseorders.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **partsStatus**
 
@@ -62,7 +81,11 @@ public static Status partsStatus { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Status](./tommojproductions.modapi.gamedatabase.status)<br>
+=======
+[Status](./tommojproductions.modapi.gamedatabase.status.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **databaseVehicles**
 
@@ -74,7 +97,11 @@ public static DatabaseVehicles databaseVehicles { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles)<br>
+=======
+[DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Constructors
 
@@ -91,7 +118,10 @@ public Database()
 ```csharp
 internal static void refreshCache()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # PartManager
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,13 +15,21 @@ Represents the Parts Manager. Handles Part AutoSave, Drop, Throw and Pick up Log
 public class PartManager
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartManager](./tommojproductions.modapi.attachable.partmanager)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartManager](./tommojproductions.modapi.attachable.partmanager.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
 ### **inherentlyPickedParts**
 
+<<<<<<< HEAD
 All parts that were set in . Reps all [Part](./tommojproductions.modapi.attachable.part) children in root [PartManager.pickedPart](./tommojproductions.modapi.attachable.partmanager#pickedpart).
+=======
+All parts that were set in . Reps all [Part](./tommojproductions.modapi.attachable.part.md) children in root [PartManager.pickedPart](./tommojproductions.modapi.attachable.partmanager.md#pickedpart).
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public Part[] inherentlyPickedParts { get; }
@@ -26,7 +37,11 @@ public Part[] inherentlyPickedParts { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Part[]](./tommojproductions.modapi.attachable.part)<br>
+=======
+[Part[]](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **pickedPart**
 
@@ -38,7 +53,11 @@ public Part pickedPart { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Part](./tommojproductions.modapi.attachable.part)<br>
+=======
+[Part](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **pickedObject**
 
@@ -131,7 +150,10 @@ internal void load(AssetBundle assetBundle)
 #### Parameters
 
 `assetBundle` AssetBundle<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

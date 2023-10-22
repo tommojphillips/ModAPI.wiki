@@ -1,19 +1,30 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # InteractionRaycast
 
 Namespace: TommoJProductions.ModApi.Interactions
 
+<<<<<<< HEAD
 Represents an interaction by raycast. []. Interaction functions are called when the player is looking at a gameobject with an [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast). 
+=======
+Represents an interaction by raycast. []. Interaction functions are called when the player is looking at a gameobject with an [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast.md). 
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
  Only runs logic when the player is looking at it, otherwise nothing is executed. Helps prevent lot of unity runtime update calls.
 
 ```csharp
 public abstract class InteractionRaycast : Interaction
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./tommojproductions.modapi.interactions.interaction) → [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./tommojproductions.modapi.interactions.interaction.md) → [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -142,7 +153,10 @@ Unity runtime on disable.
 ```csharp
 public void OnDisable()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

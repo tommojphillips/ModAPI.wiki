@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # ToolTipManager
 
 Namespace: TommoJProductions.ModApi
@@ -10,7 +13,11 @@ Namespace: TommoJProductions.ModApi
 public class ToolTipManager : UnityEngine.MonoBehaviour
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [ToolTipManager](./tommojproductions.modapi.tooltipmanager)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [ToolTipManager](./tommojproductions.modapi.tooltipmanager.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -163,7 +170,10 @@ public static event Action<int, int> OnMousePreHover;
 ```csharp
 public static event Action OnMouseExit;
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # saveDataNotFoundException
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +15,11 @@ reps a save data not found error
 public class saveDataNotFoundException : System.Exception, System.Runtime.Serialization.ISerializable
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception) → [saveDataNotFoundException](./tommojproductions.modapi.savedatanotfoundexception)<br>
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception) → [saveDataNotFoundException](./tommojproductions.modapi.savedatanotfoundexception.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 Implements [ISerializable](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.serialization.iserializable)
 
 ## Properties
@@ -110,7 +117,10 @@ public saveDataNotFoundException(string message)
 #### Parameters
 
 `message` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

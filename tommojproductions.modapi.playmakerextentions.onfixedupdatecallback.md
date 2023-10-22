@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # OnFixedUpdateCallback
 
 Namespace: TommoJProductions.ModApi.PlaymakerExtentions
@@ -12,7 +15,11 @@ Represents the on fixed update state action callback
 public class OnFixedUpdateCallback : FsmStateActionCallback, HutongGames.PlayMaker.IFsmStateAction
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback) → [OnFixedUpdateCallback](./tommojproductions.modapi.playmakerextentions.onfixedupdatecallback)<br>
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md) → [OnFixedUpdateCallback](./tommojproductions.modapi.playmakerextentions.onfixedupdatecallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 Implements IFsmStateAction
 
 ## Fields
@@ -53,7 +60,11 @@ public CallbackType callbackType { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [CallbackType](./tommojproductions.modapi.callbacktype)<br>
+=======
+[CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **Name**
 
@@ -206,7 +217,10 @@ The func to invoke.
 ```csharp
 public event Func<bool> inInvokeAction;
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

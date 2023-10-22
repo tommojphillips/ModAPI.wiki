@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # DatabaseMotor
 
 Namespace: TommoJProductions.ModApi.GameDatabase
@@ -12,13 +15,21 @@ Represents the Database Motor.
 public class DatabaseMotor
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
 ### **instance**
 
+<<<<<<< HEAD
 Represents the Database Motor instance. (Links to [Database.databaseMotor](./tommojproductions.modapi.gamedatabase.database#databasemotor))
+=======
+Represents the Database Motor instance. (Links to [Database.databaseMotor](./tommojproductions.modapi.gamedatabase.database.md#databasemotor))
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ```csharp
 public static DatabaseMotor instance { get; }
@@ -26,7 +37,11 @@ public static DatabaseMotor instance { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor)<br>
+=======
+[DatabaseMotor](./tommojproductions.modapi.gamedatabase.databasemotor.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **block**
 
@@ -38,7 +53,11 @@ public Block block { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Block](./tommojproductions.modapi.gamedatabase.gameparts.block)<br>
+=======
+[Block](./tommojproductions.modapi.gamedatabase.gameparts.block.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **oilPan**
 
@@ -50,7 +69,11 @@ public OilPan oilPan { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [OilPan](./tommojproductions.modapi.gamedatabase.gameparts.oilpan)<br>
+=======
+[OilPan](./tommojproductions.modapi.gamedatabase.gameparts.oilpan.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **headgasket**
 
@@ -62,7 +85,11 @@ public GamePartTime headgasket { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **piston1**
 
@@ -74,7 +101,11 @@ public GamePartWear piston1 { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear)<br>
+=======
+[GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **piston2**
 
@@ -86,7 +117,11 @@ public GamePartWear piston2 { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear)<br>
+=======
+[GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **piston3**
 
@@ -98,7 +133,11 @@ public GamePartWear piston3 { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear)<br>
+=======
+[GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **piston4**
 
@@ -110,7 +149,11 @@ public GamePartWear piston4 { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear)<br>
+=======
+[GamePartWear](./tommojproductions.modapi.gamedatabase.gameparts.gamepartwear.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **crankshaft**
 
@@ -122,7 +165,11 @@ public GamePartTime crankshaft { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **rockershaft**
 
@@ -134,7 +181,11 @@ public RockerShaft rockershaft { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [RockerShaft](./tommojproductions.modapi.gamedatabase.gameparts.rockershaft)<br>
+=======
+[RockerShaft](./tommojproductions.modapi.gamedatabase.gameparts.rockershaft.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **alternator**
 
@@ -146,7 +197,11 @@ public GamePartTime alternator { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **gearbox**
 
@@ -158,7 +213,11 @@ public GamePart gearbox { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart)<br>
+=======
+[GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **waterpump**
 
@@ -170,7 +229,11 @@ public GamePart waterpump { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart)<br>
+=======
+[GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **clutchPressurePlate**
 
@@ -182,7 +245,11 @@ public GamePartTime clutchPressurePlate { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **clutchCoverPlate**
 
@@ -194,7 +261,11 @@ public GamePartTime clutchCoverPlate { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **clutchPlate**
 
@@ -206,7 +277,11 @@ public GamePart clutchPlate { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart)<br>
+=======
+[GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **crankBearing1**
 
@@ -218,7 +293,11 @@ public GamePartTime crankBearing1 { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **crankBearing2**
 
@@ -230,7 +309,11 @@ public GamePartTime crankBearing2 { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **crankBearing3**
 
@@ -242,7 +325,11 @@ public GamePartTime crankBearing3 { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **carburator**
 
@@ -254,7 +341,11 @@ public Carburator carburator { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Carburator](./tommojproductions.modapi.gamedatabase.gameparts.carburator)<br>
+=======
+[Carburator](./tommojproductions.modapi.gamedatabase.gameparts.carburator.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **airFilter**
 
@@ -266,7 +357,11 @@ public GamePartTime airFilter { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **driveGear**
 
@@ -278,7 +373,11 @@ public GamePartTime driveGear { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **cylinderHead**
 
@@ -290,7 +389,11 @@ public GamePartTime cylinderHead { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **distributor**
 
@@ -302,7 +405,11 @@ public Distributor distributor { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Distributor](./tommojproductions.modapi.gamedatabase.gameparts.distributor)<br>
+=======
+[Distributor](./tommojproductions.modapi.gamedatabase.gameparts.distributor.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **enginePlate**
 
@@ -314,7 +421,11 @@ public GamePartTime enginePlate { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **fuelPump**
 
@@ -326,7 +437,11 @@ public GamePartTime fuelPump { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **fuelLine**
 
@@ -338,7 +453,11 @@ public GamePart fuelLine { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart)<br>
+=======
+[GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **flywheel**
 
@@ -350,7 +469,11 @@ public GamePartTime flywheel { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **timingChain**
 
@@ -362,7 +485,11 @@ public GamePartTime timingChain { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **camshaft**
 
@@ -374,7 +501,11 @@ public GamePartTime camshaft { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **camshaftGear**
 
@@ -386,7 +517,11 @@ public CamshaftGear camshaftGear { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [CamshaftGear](./tommojproductions.modapi.gamedatabase.gameparts.camshaftgear)<br>
+=======
+[CamshaftGear](./tommojproductions.modapi.gamedatabase.gameparts.camshaftgear.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **valveCover**
 
@@ -398,7 +533,11 @@ public GamePartTime valveCover { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **starter**
 
@@ -410,7 +549,11 @@ public GamePartTime starter { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **timingCover**
 
@@ -422,7 +565,11 @@ public GamePartTime timingCover { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **crankwheel**
 
@@ -434,7 +581,11 @@ public GamePartTime crankwheel { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **waterPumpPulley**
 
@@ -446,7 +597,11 @@ public GamePartTime waterPumpPulley { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **headers**
 
@@ -458,7 +613,11 @@ public GamePartTime headers { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ### **inspectionCover**
 
@@ -470,7 +629,11 @@ public GamePartTime inspectionCover { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime)<br>
+=======
+[GamePartTime](./tommojproductions.modapi.gamedatabase.gameparts.gameparttime.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Constructors
 
@@ -505,7 +668,10 @@ internal PropertyInfo[] getProperties()
 #### Returns
 
 [PropertyInfo[]](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.propertyinfo)<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

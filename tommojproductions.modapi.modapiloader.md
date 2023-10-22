@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # ModApiLoader
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +15,11 @@ Represents behaviour to load modapi stuff. eg bolt assets, load physics raycaste
 public static class ModApiLoader
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ModApiLoader](./tommojproductions.modapi.modapiloader)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ModApiLoader](./tommojproductions.modapi.modapiloader.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Methods
 
@@ -39,7 +46,10 @@ internal static void injectModApi()
 ```csharp
 internal static void addDevMode()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

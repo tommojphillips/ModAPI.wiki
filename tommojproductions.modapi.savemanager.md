@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # SaveManager
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +15,11 @@ Represents save and load logic.
 public static class SaveManager
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SaveManager](./tommojproductions.modapi.savemanager)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [SaveManager](./tommojproductions.modapi.savemanager.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Fields
 
@@ -103,7 +110,11 @@ The save type to load.
 
 #### Parameters
 
+<<<<<<< HEAD
 `part` [Part](./tommojproductions.modapi.attachable.part)<br>
+=======
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 The part to use its PartID.
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
@@ -126,7 +137,11 @@ public static T loadValue<T>(Part part, string id, ES2Reader reader)
 
 #### Parameters
 
+<<<<<<< HEAD
 `part` [Part](./tommojproductions.modapi.attachable.part)<br>
+=======
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
@@ -151,7 +166,11 @@ The save type to Save.
 
 #### Parameters
 
+<<<<<<< HEAD
 `part` [Part](./tommojproductions.modapi.attachable.part)<br>
+=======
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 The part to use its PartID.
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
@@ -172,7 +191,11 @@ public static void saveValue<T>(Part part, string id, T value, ES2Writer writer)
 
 #### Parameters
 
+<<<<<<< HEAD
 `part` [Part](./tommojproductions.modapi.attachable.part)<br>
+=======
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 `id` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
@@ -312,7 +335,11 @@ The identifier of the part save info to get.
 
 #### Returns
 
+<<<<<<< HEAD
 [PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo)<br>
+=======
+[PartSaveInfo](./tommojproductions.modapi.attachable.partsaveinfo.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 found part save info or .
 
 ### **readOrDefault&lt;T&gt;(String, ES2Reader)**
@@ -343,7 +370,11 @@ internal static void savePart(Part part, ES2Writer writer)
 
 #### Parameters
 
+<<<<<<< HEAD
 `part` [Part](./tommojproductions.modapi.attachable.part)<br>
+=======
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 `writer` ES2Writer<br>
 
@@ -355,7 +386,11 @@ internal static void saveTrigger(Trigger trigger, ES2Writer writer)
 
 #### Parameters
 
+<<<<<<< HEAD
 `trigger` [Trigger](./tommojproductions.modapi.attachable.trigger)<br>
+=======
+`trigger` [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 `writer` ES2Writer<br>
 
@@ -418,7 +453,10 @@ internal static void saveBolts(string id, Int32[] boltTightness, ES2Writer write
 `boltTightness` [Int32[]](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 `writer` ES2Writer<br>
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

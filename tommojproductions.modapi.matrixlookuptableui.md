@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 [`< Back`](./)
 
 ---
 
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 # MatrixLookUpTableUI
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +15,11 @@ Represents The Physics Collision Matrix look up table UI logic.
 public class MatrixLookUpTableUI : UnityEngine.MonoBehaviour
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [MatrixLookUpTableUI](./tommojproductions.modapi.matrixlookuptableui)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [MatrixLookUpTableUI](./tommojproductions.modapi.matrixlookuptableui.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
 
 ## Properties
 
@@ -103,7 +110,10 @@ HideFlags<br>
 ```csharp
 public MatrixLookUpTableUI()
 ```
+<<<<<<< HEAD
 
 ---
 
 [`< Back`](./)
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba

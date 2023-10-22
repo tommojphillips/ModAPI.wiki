@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents the Physics matrix UI
+
 ```csharp
 public class PhysicsMatrixUI : UnityEngine.MonoBehaviour
 ```
@@ -12,6 +14,10 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Obj
 
 ### **xLine**
 
+Represents the x line of toggles in a jaggered array.
+ Rank 1 represents all layers (0 - 31). 
+ Rank 2 represents all the toggles (UI Element) that are in the same layer (rank 1 index) and on the x axis.
+
 ```csharp
 public static Toggle[][] xLine { get; }
 ```
@@ -21,6 +27,10 @@ public static Toggle[][] xLine { get; }
 Toggle[][]<br>
 
 ### **yLine**
+
+Represents the y line of toggles in a jaggered array.
+ Rank 1 represents all layers (0 - 31). 
+ Rank 2 represents all the toggles (UI Element) that are in the same layer (rank 1 index) and on the y axis.
 
 ```csharp
 public static Toggle[][] yLine { get; }

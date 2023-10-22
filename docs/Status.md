@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase
 
+Represents the status database.
+
 ```csharp
 public class Status
 ```

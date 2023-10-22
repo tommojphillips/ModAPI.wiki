@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents supported assemble types.
+
 ```csharp
 public enum AssembleType
 ```
@@ -13,3 +15,6 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/IComparable
 
 | Name | Value | Description |
 | --- | --: | --- |
+| static_rigidbodyDelete | 0 | Represents a static assembly via, deleting parts rigidbody. |
+| static_rigidibodySetKinematic | 1 | Represents a static assembly via, setting the parts rigidbody to kinematic. |
+| joint | 2 | Represents a fixed joint assembly via, adding a fixed joint to connect two rigidbodies together. |

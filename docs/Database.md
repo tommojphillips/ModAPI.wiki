@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase
 
+Represents the game database.
+
 ```csharp
 public class Database
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Da
 ## Properties
 
 ### **databaseMotor**
+
+Represents all stock engine parts.
 
 ```csharp
 public static DatabaseMotor databaseMotor { get; }
@@ -22,6 +26,8 @@ public static DatabaseMotor databaseMotor { get; }
 
 ### **databaseMechanics**
 
+Represents all database mechanics
+
 ```csharp
 public static DatabaseMechanics databaseMechanics { get; }
 ```
@@ -31,6 +37,8 @@ public static DatabaseMechanics databaseMechanics { get; }
 [DatabaseMechanics](./DatabaseMechanics)<br>
 
 ### **databaseOrders**
+
+Represents all purchase-able parts.
 
 ```csharp
 public static DatabaseOrders databaseOrders { get; }
@@ -42,6 +50,8 @@ public static DatabaseOrders databaseOrders { get; }
 
 ### **partsStatus**
 
+Represents part stats for parts you have to buy. eg =&gt; battery, oil filters, etc.
+
 ```csharp
 public static Status partsStatus { get; }
 ```
@@ -51,6 +61,8 @@ public static Status partsStatus { get; }
 [Status](./Status)<br>
 
 ### **databaseVehicles**
+
+Represents the vehicle database. all vehicle references in the game.
 
 ```csharp
 public static DatabaseVehicles databaseVehicles { get; }

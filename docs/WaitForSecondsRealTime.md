@@ -2,6 +2,13 @@
 
 Namespace: TommoJProductions.ModApi.YieldInstructions
 
+Waits for seconds in real time.
+ USAGE:
+
+```csharp
+yield return StartCoroutine(new )
+```
+
 ```csharp
 public class WaitForSecondsRealTime : System.Collections.IEnumerator
 ```
@@ -13,6 +20,8 @@ Implements [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator
 
 ### **seconds**
 
+Represents the number of seconds to wait in realtime for.
+
 ```csharp
 public float seconds;
 ```
@@ -20,6 +29,8 @@ public float seconds;
 ## Properties
 
 ### **Current**
+
+Reps the current
 
 ```csharp
 public object Current { get; }

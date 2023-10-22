@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents different types of bolts.
+
 ```csharp
 public enum BoltType
 ```
@@ -13,3 +15,7 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/IComparable
 
 | Name | Value | Description |
 | --- | --: | --- |
+| nut | 0 | Represents a nut |
+| shortBolt | 1 | Represents a short bolt. |
+| longBolt | 2 | Represents a long bolt. |
+| screw | 3 | Represents a screw. |

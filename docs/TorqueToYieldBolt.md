@@ -2,6 +2,10 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents a Torque to yield bolt. When this bolt becomes completely tight, it can be tightened slightly more, - The bolt just rotates after being completly tight.
+ It can break and need repairing if torqued too much.
+ It can become loose over time if not torqued correctly.
+
 ```csharp
 public class TorqueToYieldBolt : Bolt
 ```
@@ -12,6 +16,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bo
 
 ### **ignoreInput**
 
+if , scrolling on this bolt will do nothing.
+
 ```csharp
 public bool ignoreInput;
 ```
@@ -19,6 +25,8 @@ public bool ignoreInput;
 ## Properties
 
 ### **settings**
+
+The base bolt settings for this bolt
 
 ```csharp
 public BoltSettings settings { get; }
@@ -30,6 +38,8 @@ public BoltSettings settings { get; }
 
 ### **torqueToYieldBolt**
 
+Bolt specific settings. derived from [BoltSettings](./BoltSettings).
+
 ```csharp
 public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
 ```
@@ -39,6 +49,9 @@ public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
 [TorqueToYieldBoltSettings](./TorqueToYieldBoltSettings)<br>
 
 ### **wait**
+
+The bolt waiting value. when true, the bolt has been tightened/loosened and is waiting for x amount of time base on the tool used before continuing to 
+ update the model transform, play the bolt audio, invoke events bolt tighten/loosen events.
 
 ```csharp
 public bool wait { get; set; }
@@ -50,6 +63,8 @@ public bool wait { get; set; }
 
 ### **scrollInput**
 
+The last scroll input.
+
 ```csharp
 public int scrollInput { get; set; }
 ```
@@ -59,6 +74,8 @@ public int scrollInput { get; set; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **tightness**
+
+The bolts tightness (0 - 8)
 
 ```csharp
 public int tightness { get; set; }
@@ -70,6 +87,8 @@ public int tightness { get; set; }
 
 ### **isTight**
 
+Returns true if this bolt is tight.
+
 ```csharp
 public bool isTight { get; }
 ```
@@ -79,6 +98,8 @@ public bool isTight { get; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isLoose**
+
+Returns true if this bolt is loose.
 
 ```csharp
 public bool isLoose { get; }
@@ -90,6 +111,8 @@ public bool isLoose { get; }
 
 ### **startPosition**
 
+The start position of the bolt.
+
 ```csharp
 public Vector3 startPosition { get; set; }
 ```
@@ -99,6 +122,8 @@ public Vector3 startPosition { get; set; }
 Vector3<br>
 
 ### **startEulerAngles**
+
+The start rotation of the bolt.
 
 ```csharp
 public Vector3 startEulerAngles { get; set; }
@@ -110,6 +135,8 @@ Vector3<br>
 
 ### **positionVectorStep**
 
+The position vector step (direction * step). How much and in what direction does the bolt move per tightness step.
+
 ```csharp
 public Vector3 positionVectorStep { get; }
 ```
@@ -119,6 +146,8 @@ public Vector3 positionVectorStep { get; }
 Vector3<br>
 
 ### **rotationVectorStep**
+
+The rotation vector (direction * step). How much and in what direction does the bolt rotate per tightness step.
 
 ```csharp
 public Vector3 rotationVectorStep { get; }
@@ -130,6 +159,8 @@ Vector3<br>
 
 ### **maxTightness**
 
+The max tightness of the bolt.
+
 ```csharp
 public int maxTightness { get; }
 ```
@@ -139,6 +170,8 @@ public int maxTightness { get; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **boltID**
+
+The Bolts ID
 
 ```csharp
 public string boltID { get; }
@@ -150,6 +183,8 @@ public string boltID { get; }
 
 ### **model**
 
+The bolt model
+
 ```csharp
 public GameObject model { get; }
 ```
@@ -160,6 +195,8 @@ GameObject<br>
 
 ### **callback**
 
+The callback
+
 ```csharp
 public BoltCallback callback { get; }
 ```
@@ -169,6 +206,8 @@ public BoltCallback callback { get; }
 [BoltCallback](./BoltCallback)<br>
 
 ### **routine**
+
+the bolt func routine.
 
 ```csharp
 public Coroutine routine { get; }
@@ -190,11 +229,15 @@ public TorqueToYieldBolt()
 
 ### **onScrew**
 
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./Bolt#onloose), [Bolt.onTight](./Bolt#ontight).
+
 ```csharp
 public event Action onScrew;
 ```
 
 ### **onLoose**
+
+Represents the on loose event. occurs when this bolt becomes loose (screwed to loose state)
 
 ```csharp
 public event Action onLoose;
@@ -202,17 +245,23 @@ public event Action onLoose;
 
 ### **onTight**
 
+Represents the on tight event. occurs when this bolt becomes tight (screwed to tight state)
+
 ```csharp
 public event Action onTight;
 ```
 
 ### **outLoose**
 
+Represents the out loose event. occurs when this bolt was loose but was screw in (screwed from loose state)
+
 ```csharp
 public event Action outLoose;
 ```
 
 ### **outTight**
+
+Represents the out tight event. occurs when this bolt was tight but was screw out. (screwed from tight state)
 
 ```csharp
 public event Action outTight;

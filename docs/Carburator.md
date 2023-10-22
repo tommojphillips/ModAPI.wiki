@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase.GameParts
 
+Represents the Stock Carburator game part.
+
 ```csharp
 public class Carburator : GamePart
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Ga
 ## Properties
 
 ### **dirt**
+
+How much dirt is in the caburator.
 
 ```csharp
 public FsmFloat dirt { get; set; }
@@ -22,6 +26,8 @@ FsmFloat<br>
 
 ### **idleAdjust**
 
+The idle adjust value.
+
 ```csharp
 public FsmFloat idleAdjust { get; set; }
 ```
@@ -31,6 +37,8 @@ public FsmFloat idleAdjust { get; set; }
 FsmFloat<br>
 
 ### **adjustMax**
+
+The max adjust value.
 
 ```csharp
 public FsmFloat adjustMax { get; set; }
@@ -42,6 +50,8 @@ FsmFloat<br>
 
 ### **adjustMin**
 
+The min adjust value
+
 ```csharp
 public FsmFloat adjustMin { get; set; }
 ```
@@ -51,6 +61,8 @@ public FsmFloat adjustMin { get; set; }
 FsmFloat<br>
 
 ### **bolted**
+
+reps if the game part is bolted
 
 ```csharp
 public FsmBool bolted { get; set; }
@@ -62,6 +74,8 @@ FsmBool<br>
 
 ### **installed**
 
+reps if the game part is installed
+
 ```csharp
 public FsmBool installed { get; set; }
 ```
@@ -71,6 +85,8 @@ public FsmBool installed { get; set; }
 FsmBool<br>
 
 ### **damaged**
+
+reps if the game part is damaged
 
 ```csharp
 public FsmBool damaged { get; set; }
@@ -82,6 +98,8 @@ FsmBool<br>
 
 ### **thisPart**
 
+reps the ingame gameobject reference.
+
 ```csharp
 public FsmGameObject thisPart { get; set; }
 ```
@@ -91,6 +109,8 @@ public FsmGameObject thisPart { get; set; }
 FsmGameObject<br>
 
 ### **newMesh**
+
+reps the 'not broken' mesh for the game part.
 
 ```csharp
 public FsmGameObject newMesh { get; set; }
@@ -102,6 +122,8 @@ FsmGameObject<br>
 
 ### **damagedMesh**
 
+reps the 'broken' mesh for the game part.
+
 ```csharp
 public FsmGameObject damagedMesh { get; set; }
 ```
@@ -111,6 +133,8 @@ public FsmGameObject damagedMesh { get; set; }
 FsmGameObject<br>
 
 ### **trigger**
+
+reps the trigger gameobject for the game part.
 
 ```csharp
 public FsmGameObject trigger { get; set; }

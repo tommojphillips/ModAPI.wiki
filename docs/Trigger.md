@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents a trigger for a part.
+
 ```csharp
 public class Trigger : IHasBolts
 ```
@@ -13,11 +15,15 @@ Implements [IHasBolts](./IHasBolts)
 
 ### **loadedTriggers**
 
+Represents all loaded/created triggers. in GAME
+
 ```csharp
 public static List<Trigger> loadedTriggers;
 ```
 
 ### **triggerDictionary**
+
+Represents All [Trigger](./Trigger)s that are in game. by trigger type ([TriggerData](./TriggerData)) then by key ([Trigger.triggerID](./Trigger#triggerid))
 
 ```csharp
 public static Dictionary<TriggerData, Dictionary<string, Trigger>> triggerDictionary;
@@ -25,7 +31,21 @@ public static Dictionary<TriggerData, Dictionary<string, Trigger>> triggerDictio
 
 ## Properties
 
+### **triggerID**
+
+Represents the triggers name.
+
+```csharp
+public string triggerID { get; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
+
 ### **gameObject**
+
+Represents the trigger game object.
 
 ```csharp
 public GameObject gameObject { get; }
@@ -37,6 +57,8 @@ GameObject<br>
 
 ### **callback**
 
+Represents the trigger callback reference on the triggers gameobject.
+
 ```csharp
 public TriggerCallback callback { get; }
 ```
@@ -46,6 +68,8 @@ public TriggerCallback callback { get; }
 [TriggerCallback](./TriggerCallback)<br>
 
 ### **installPoint**
+
+Represents the install point gameobject. the trigger and part pivot are children of this gameobject.
 
 ```csharp
 public GameObject installPoint { get; }
@@ -57,6 +81,8 @@ GameObject<br>
 
 ### **partPivot**
 
+Represents the parts pivot. parts that are installed to this trigger will be parented here when installed.
+
 ```csharp
 public GameObject partPivot { get; }
 ```
@@ -66,6 +92,8 @@ public GameObject partPivot { get; }
 GameObject<br>
 
 ### **boltParent**
+
+Represents the triggers bolt parent. all bolts on the part that are only relevant to this trigger are parented to this gameobject. Null if no bolts are assigned to this trigger.
 
 ```csharp
 public GameObject boltParent { get; }
@@ -77,6 +105,8 @@ GameObject<br>
 
 ### **bolts**
 
+Represents all for the trigger.
+
 ```csharp
 public Bolt[] bolts { get; }
 ```
@@ -86,6 +116,8 @@ public Bolt[] bolts { get; }
 [Bolt[]](./Bolt[])<br>
 
 ### **hasBolts**
+
+Represents if this trigger has any bolts!
 
 ```csharp
 public bool hasBolts { get; }
@@ -97,6 +129,8 @@ public bool hasBolts { get; }
 
 ### **triggerPosition**
 
+Represents the triggers position.
+
 ```csharp
 public Vector3 triggerPosition { get; }
 ```
@@ -106,6 +140,8 @@ public Vector3 triggerPosition { get; }
 Vector3<br>
 
 ### **triggerEuler**
+
+Represents the triggers rotation.
 
 ```csharp
 public Vector3 triggerEuler { get; }
@@ -117,6 +153,8 @@ Vector3<br>
 
 ### **triggerSize**
 
+Represents the triggers scale.
+
 ```csharp
 public Vector3 triggerSize { get; }
 ```
@@ -126,6 +164,8 @@ public Vector3 triggerSize { get; }
 Vector3<br>
 
 ### **pivotPosition**
+
+Represents the pivot position.
 
 ```csharp
 public Vector3 pivotPosition { get; }
@@ -137,6 +177,8 @@ Vector3<br>
 
 ### **pivotEuler**
 
+Represents the pivot rotation.
+
 ```csharp
 public Vector3 pivotEuler { get; }
 ```
@@ -145,17 +187,9 @@ public Vector3 pivotEuler { get; }
 
 Vector3<br>
 
-### **triggerID**
-
-```csharp
-public string triggerID { get; }
-```
-
-#### Property Value
-
-[String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
-
 ### **collider**
+
+Represents the triggers collider.
 
 ```csharp
 public SphereCollider collider { get; }
@@ -166,6 +200,8 @@ public SphereCollider collider { get; }
 SphereCollider<br>
 
 ### **settings**
+
+Represents settings for the trigger.
 
 ```csharp
 public TriggerSettings settings { get; }
@@ -328,11 +364,15 @@ internal static void refreshCache()
 
 ### **onPartAssembledToTrigger**
 
+Represents the on part assembled event. occurs when a part is assembled to this trigger (instance). occurs after assembly logic executes
+
 ```csharp
 public event Action<Trigger, Part> onPartAssembledToTrigger;
 ```
 
 ### **onPartDisassembledFromTrigger**
+
+Represents the on part disassembled event. occurs when a part is disassembled from this trigger (instance). occurs after disassembly logic executes
 
 ```csharp
 public event Action<Trigger, Part> onPartDisassembledFromTrigger;
@@ -340,11 +380,15 @@ public event Action<Trigger, Part> onPartDisassembledFromTrigger;
 
 ### **onPartPreAssembledToTrigger**
 
+Represents the on part pre assembled event. occurs when a part is assembled to this trigger (instance). occurs after index of trigger is evaluated but before any assembly logic executes.
+
 ```csharp
 public event Action<Trigger, Part> onPartPreAssembledToTrigger;
 ```
 
 ### **onPartPreDisassembledFromTrigger**
+
+Represents the on part pre disassembled event. occurs when a part is disassembled from this trigger (instance). occurs before any disassembly logic executes.
 
 ```csharp
 public event Action<Trigger, Part> onPartPreDisassembledFromTrigger;

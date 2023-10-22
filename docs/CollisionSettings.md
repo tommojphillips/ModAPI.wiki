@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents the parts collision settings.
+
 ```csharp
 public class CollisionSettings
 ```
@@ -12,11 +14,15 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Co
 
 ### **installedCollisionDetectionMode**
 
+Represents the collision detection mode on installed parts.
+
 ```csharp
 public CollisionDetectionMode installedCollisionDetectionMode;
 ```
 
 ### **notInstalledCollisionDetectionMode**
+
+Represents the collision detection mode on not installed parts. (pickable items)
 
 ```csharp
 public CollisionDetectionMode notInstalledCollisionDetectionMode;
@@ -24,11 +30,15 @@ public CollisionDetectionMode notInstalledCollisionDetectionMode;
 
 ### **physicMaterial**
 
+Represents the physic material.
+
 ```csharp
 public PhysicMaterial physicMaterial;
 ```
 
 ### **physicMaterialType**
+
+Represents the current physic material type setting.
 
 ```csharp
 public PhysicMaterialType physicMaterialType;
@@ -36,11 +46,16 @@ public PhysicMaterialType physicMaterialType;
 
 ### **providedColliders**
 
+Provided colliders. used to set physic mat on initailizePart if [PartSettings.setPhysicsMaterialOnInitialisePart](./PartSettings#setphysicsmaterialoninitialisepart) is true.
+ and [CollisionSettings.physicMaterialType](./CollisionSettings#physicmaterialtype) is set to .
+
 ```csharp
 public Collider[] providedColliders;
 ```
 
 ### **defaultPhysicMaterial**
+
+Represents the default part physic material.
 
 ```csharp
 public static PhysicMaterial defaultPhysicMaterial;

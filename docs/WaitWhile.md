@@ -2,6 +2,12 @@
 
 Namespace: TommoJProductions.ModApi.YieldInstructions
 
+USAGE:
+
+```csharp
+yield return StartCoroutine(new )
+```
+
 ```csharp
 public class WaitWhile : System.Collections.IEnumerator
 ```
@@ -12,6 +18,8 @@ Implements [IEnumerator](https://docs.microsoft.com/en-us/dotnet/api/IEnumerator
 ## Properties
 
 ### **Current**
+
+current
 
 ```csharp
 public object Current { get; }

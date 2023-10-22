@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.StateMachine
 
+Represents the ModAPI Transition. Transitions the state machine from one state to another.
+
 ```csharp
 public class Transition
 ```
@@ -12,11 +14,15 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Tr
 
 ### **condition**
 
+The condition that needs to be met before transitioning to [Transition.toState](./Transition#tostate)
+
 ```csharp
 public Func<bool> condition;
 ```
 
 ### **toState**
+
+The [IState](./IState) to transition to.
 
 ```csharp
 public IState toState;

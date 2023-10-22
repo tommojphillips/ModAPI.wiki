@@ -20,6 +20,8 @@ public Part part;
 
 ### **guiCheck**
 
+Represents the gui check.
+
 ```csharp
 public static bool guiCheck { get; }
 ```
@@ -29,6 +31,8 @@ public static bool guiCheck { get; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **interactionString**
+
+Represents the string to use.
 
 ```csharp
 public string interactionString { get; }

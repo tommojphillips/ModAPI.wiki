@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents The Physics Collision Matrix look up table UI logic.
+
 ```csharp
 public class MatrixLookUpTableUI : UnityEngine.MonoBehaviour
 ```

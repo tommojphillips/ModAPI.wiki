@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase
 
+Represents the battery status.
+
 ```csharp
 public class Battery
 ```
@@ -12,6 +14,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Ba
 
 ### **positiveBoltTightness**
 
+The positive terminal bolt tightness.
+
 ```csharp
 public FsmFloat positiveBoltTightness { get; }
 ```
@@ -21,6 +25,8 @@ public FsmFloat positiveBoltTightness { get; }
 FsmFloat<br>
 
 ### **negativeBoltTightness**
+
+The negative terminal bolt tightness
 
 ```csharp
 public FsmFloat negativeBoltTightness { get; }

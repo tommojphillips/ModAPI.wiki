@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents The Cardboard Box ([Package](./Package)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
+
 ```csharp
 public class CardboardBox : Package
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Pa
 ## Properties
 
 ### **opened**
+
+Has the cardboard box been opened.
 
 ```csharp
 public bool opened { get; }
@@ -22,6 +26,8 @@ public bool opened { get; }
 
 ### **foldingBox**
 
+The folding box instance. (cardboard box with physics)
+
 ```csharp
 public GameObject foldingBox { get; }
 ```
@@ -31,6 +37,8 @@ public GameObject foldingBox { get; }
 GameObject<br>
 
 ### **sheets**
+
+The folding box sheet parent. all sheets are a child of this transform.
 
 ```csharp
 public Transform sheets { get; }
@@ -42,6 +50,8 @@ Transform<br>
 
 ### **behaviour**
 
+The cardboard box behaviour.
+
 ```csharp
 public CardboardBoxBehaviour behaviour { get; }
 ```
@@ -51,6 +61,8 @@ public CardboardBoxBehaviour behaviour { get; }
 [CardboardBoxBehaviour](./CardboardBoxBehaviour)<br>
 
 ### **packagePrefab**
+
+The cardboard box prefab.
 
 ```csharp
 public GameObject packagePrefab { get; }
@@ -62,6 +74,8 @@ GameObject<br>
 
 ### **packedObjects**
 
+All the parts inside the package.
+
 ```csharp
 public GameObject[] packedObjects { get; }
 ```
@@ -71,6 +85,8 @@ public GameObject[] packedObjects { get; }
 GameObject[]<br>
 
 ### **package**
+
+The package gameobject. The carboard box.
 
 ```csharp
 public GameObject package { get; }
@@ -82,6 +98,8 @@ GameObject<br>
 
 ### **model**
 
+The packages model.
+
 ```csharp
 public GameObject model { get; }
 ```
@@ -91,6 +109,8 @@ public GameObject model { get; }
 GameObject<br>
 
 ### **settings**
+
+The package settings. pos, rot, size, part pos, rot.
 
 ```csharp
 public PackageSettings settings { get; }
@@ -102,6 +122,8 @@ public PackageSettings settings { get; }
 
 ### **packageRigidBody**
 
+The packages rigidbody.
+
 ```csharp
 public Rigidbody packageRigidBody { get; }
 ```
@@ -111,6 +133,8 @@ public Rigidbody packageRigidBody { get; }
 Rigidbody<br>
 
 ### **packageMass**
+
+The total calculated mass of the package.
 
 ```csharp
 public float packageMass { get; }

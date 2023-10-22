@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents the bolt save info class object.
+
 ```csharp
 public class BoltSaveInfo
 ```
@@ -12,6 +14,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bo
 
 ### **boltTightness**
 
+Represents the tightness of this bolt. range: 0 - 8.
+
 ```csharp
 public int boltTightness { get; set; }
 ```
@@ -21,6 +25,8 @@ public int boltTightness { get; set; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/Int32)<br>
 
 ### **addNutTightness**
+
+Represents the tightness of the nut if  is true. range: 0 - 8
 
 ```csharp
 public int addNutTightness { get; set; }

@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase
 
+Represents the Database Motor.
+
 ```csharp
 public class DatabaseMotor
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Da
 ## Properties
 
 ### **instance**
+
+Represents the Database Motor instance. (Links to [Database.databaseMotor](./Database#databasemotor))
 
 ```csharp
 public static DatabaseMotor instance { get; }
@@ -22,6 +26,8 @@ public static DatabaseMotor instance { get; }
 
 ### **block**
 
+The block gamepart.
+
 ```csharp
 public Block block { get; }
 ```
@@ -31,6 +37,8 @@ public Block block { get; }
 [Block](./Block)<br>
 
 ### **oilPan**
+
+The oilpan gamepart.
 
 ```csharp
 public OilPan oilPan { get; }
@@ -42,6 +50,8 @@ public OilPan oilPan { get; }
 
 ### **headgasket**
 
+The head gasket gamepart.
+
 ```csharp
 public GamePartTime headgasket { get; }
 ```
@@ -51,6 +61,8 @@ public GamePartTime headgasket { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **piston1**
+
+The piston 1 gamepart.
 
 ```csharp
 public GamePartWear piston1 { get; }
@@ -62,6 +74,8 @@ public GamePartWear piston1 { get; }
 
 ### **piston2**
 
+The piston 2 gamepart.
+
 ```csharp
 public GamePartWear piston2 { get; }
 ```
@@ -71,6 +85,8 @@ public GamePartWear piston2 { get; }
 [GamePartWear](./GamePartWear)<br>
 
 ### **piston3**
+
+The piston 3 gamepart.
 
 ```csharp
 public GamePartWear piston3 { get; }
@@ -82,6 +98,8 @@ public GamePartWear piston3 { get; }
 
 ### **piston4**
 
+The piston 4 gamepart.
+
 ```csharp
 public GamePartWear piston4 { get; }
 ```
@@ -91,6 +109,8 @@ public GamePartWear piston4 { get; }
 [GamePartWear](./GamePartWear)<br>
 
 ### **crankshaft**
+
+The crankshaft gamepart.
 
 ```csharp
 public GamePartTime crankshaft { get; }
@@ -102,6 +122,8 @@ public GamePartTime crankshaft { get; }
 
 ### **rockershaft**
 
+The rockershaft gamepart.
+
 ```csharp
 public RockerShaft rockershaft { get; }
 ```
@@ -111,6 +133,8 @@ public RockerShaft rockershaft { get; }
 [RockerShaft](./RockerShaft)<br>
 
 ### **alternator**
+
+The alternator gamepart.
 
 ```csharp
 public GamePartTime alternator { get; }
@@ -122,6 +146,8 @@ public GamePartTime alternator { get; }
 
 ### **gearbox**
 
+The gearbox gamepart.
+
 ```csharp
 public GamePart gearbox { get; }
 ```
@@ -131,6 +157,8 @@ public GamePart gearbox { get; }
 [GamePart](./GamePart)<br>
 
 ### **waterpump**
+
+The water pump gamepart.
 
 ```csharp
 public GamePart waterpump { get; }
@@ -142,6 +170,8 @@ public GamePart waterpump { get; }
 
 ### **clutchPressurePlate**
 
+The clutch pressure plate gamepart.
+
 ```csharp
 public GamePartTime clutchPressurePlate { get; }
 ```
@@ -151,6 +181,8 @@ public GamePartTime clutchPressurePlate { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **clutchCoverPlate**
+
+The clutch cover plate gamepart.
 
 ```csharp
 public GamePartTime clutchCoverPlate { get; }
@@ -162,6 +194,8 @@ public GamePartTime clutchCoverPlate { get; }
 
 ### **clutchPlate**
 
+The clutch friction plate gamepart.
+
 ```csharp
 public GamePart clutchPlate { get; }
 ```
@@ -171,6 +205,8 @@ public GamePart clutchPlate { get; }
 [GamePart](./GamePart)<br>
 
 ### **crankBearing1**
+
+The crank bearing 1 gamepart.
 
 ```csharp
 public GamePartTime crankBearing1 { get; }
@@ -182,6 +218,8 @@ public GamePartTime crankBearing1 { get; }
 
 ### **crankBearing2**
 
+The crank bearing 2 gamepart.
+
 ```csharp
 public GamePartTime crankBearing2 { get; }
 ```
@@ -191,6 +229,8 @@ public GamePartTime crankBearing2 { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **crankBearing3**
+
+The crank bearing 3 gamepart.
 
 ```csharp
 public GamePartTime crankBearing3 { get; }
@@ -202,6 +242,8 @@ public GamePartTime crankBearing3 { get; }
 
 ### **carburator**
 
+The stock carburator gamepart.
+
 ```csharp
 public Carburator carburator { get; }
 ```
@@ -211,6 +253,8 @@ public Carburator carburator { get; }
 [Carburator](./Carburator)<br>
 
 ### **airFilter**
+
+The stock air filter gamepart.
 
 ```csharp
 public GamePartTime airFilter { get; }
@@ -222,6 +266,8 @@ public GamePartTime airFilter { get; }
 
 ### **driveGear**
 
+The drive gear gamepart.
+
 ```csharp
 public GamePartTime driveGear { get; }
 ```
@@ -231,6 +277,8 @@ public GamePartTime driveGear { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **cylinderHead**
+
+The cylinder head gamepart.
 
 ```csharp
 public GamePartTime cylinderHead { get; }
@@ -242,6 +290,8 @@ public GamePartTime cylinderHead { get; }
 
 ### **distributor**
 
+The distributor gamepart.
+
 ```csharp
 public Distributor distributor { get; }
 ```
@@ -251,6 +301,8 @@ public Distributor distributor { get; }
 [Distributor](./Distributor)<br>
 
 ### **enginePlate**
+
+The engine plate gamepart.
 
 ```csharp
 public GamePartTime enginePlate { get; }
@@ -262,6 +314,8 @@ public GamePartTime enginePlate { get; }
 
 ### **fuelPump**
 
+The fuel pump gamepart.
+
 ```csharp
 public GamePartTime fuelPump { get; }
 ```
@@ -271,6 +325,8 @@ public GamePartTime fuelPump { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **fuelLine**
+
+The fuel line gamepart.
 
 ```csharp
 public GamePart fuelLine { get; }
@@ -282,6 +338,8 @@ public GamePart fuelLine { get; }
 
 ### **flywheel**
 
+The flywheel gamepart.
+
 ```csharp
 public GamePartTime flywheel { get; }
 ```
@@ -291,6 +349,8 @@ public GamePartTime flywheel { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **timingChain**
+
+The timing chain gamepart.
 
 ```csharp
 public GamePartTime timingChain { get; }
@@ -302,6 +362,8 @@ public GamePartTime timingChain { get; }
 
 ### **camshaft**
 
+The camshaft gamepart.
+
 ```csharp
 public GamePartTime camshaft { get; }
 ```
@@ -311,6 +373,8 @@ public GamePartTime camshaft { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **camshaftGear**
+
+The camshaft gear gamepart.
 
 ```csharp
 public CamshaftGear camshaftGear { get; }
@@ -322,6 +386,8 @@ public CamshaftGear camshaftGear { get; }
 
 ### **valveCover**
 
+The vavle cover gamepart.
+
 ```csharp
 public GamePartTime valveCover { get; }
 ```
@@ -331,6 +397,8 @@ public GamePartTime valveCover { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **starter**
+
+The starter gamepart.
 
 ```csharp
 public GamePartTime starter { get; }
@@ -342,6 +410,8 @@ public GamePartTime starter { get; }
 
 ### **timingCover**
 
+The timing cover gamepart.
+
 ```csharp
 public GamePartTime timingCover { get; }
 ```
@@ -351,6 +421,8 @@ public GamePartTime timingCover { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **crankwheel**
+
+The crank pulley gamepart.
 
 ```csharp
 public GamePartTime crankwheel { get; }
@@ -362,6 +434,8 @@ public GamePartTime crankwheel { get; }
 
 ### **waterPumpPulley**
 
+The water pump pulley gamepart.
+
 ```csharp
 public GamePartTime waterPumpPulley { get; }
 ```
@@ -372,6 +446,8 @@ public GamePartTime waterPumpPulley { get; }
 
 ### **headers**
 
+The stock exhaust headers gamepart.
+
 ```csharp
 public GamePartTime headers { get; }
 ```
@@ -381,6 +457,8 @@ public GamePartTime headers { get; }
 [GamePartTime](./GamePartTime)<br>
 
 ### **inspectionCover**
+
+The clutch inspection cover gamepart.
 
 ```csharp
 public GamePartTime inspectionCover { get; }

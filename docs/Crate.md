@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents The Crate ([Package](./Package)). Can hold multiple parts. Can be unpacked. Use the Digging Bar to pry open the crate!
+
 ```csharp
 public class Crate : Package
 ```
@@ -12,6 +14,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Pa
 
 ### **behaviour**
 
+
+
 ```csharp
 public PryBehaviour behaviour;
 ```
@@ -19,6 +23,8 @@ public PryBehaviour behaviour;
 ## Properties
 
 ### **packagePrefab**
+
+The wooden crate prefab.
 
 ```csharp
 public GameObject packagePrefab { get; }
@@ -30,6 +36,8 @@ GameObject<br>
 
 ### **packedObjects**
 
+All the parts inside the package.
+
 ```csharp
 public GameObject[] packedObjects { get; }
 ```
@@ -39,6 +47,8 @@ public GameObject[] packedObjects { get; }
 GameObject[]<br>
 
 ### **package**
+
+The package gameobject. The carboard box.
 
 ```csharp
 public GameObject package { get; }
@@ -50,6 +60,8 @@ GameObject<br>
 
 ### **model**
 
+The packages model.
+
 ```csharp
 public GameObject model { get; }
 ```
@@ -59,6 +71,8 @@ public GameObject model { get; }
 GameObject<br>
 
 ### **settings**
+
+The package settings. pos, rot, size, part pos, rot.
 
 ```csharp
 public PackageSettings settings { get; }
@@ -70,6 +84,8 @@ public PackageSettings settings { get; }
 
 ### **packageRigidBody**
 
+The packages rigidbody.
+
 ```csharp
 public Rigidbody packageRigidBody { get; }
 ```
@@ -79,6 +95,8 @@ public Rigidbody packageRigidBody { get; }
 Rigidbody<br>
 
 ### **packageMass**
+
+The total calculated mass of the package.
 
 ```csharp
 public float packageMass { get; }

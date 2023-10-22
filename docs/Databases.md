@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents all databases in game.
+
 ```csharp
 public enum Databases
 ```
@@ -13,3 +15,7 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/IComparable
 
 | Name | Value | Description |
 | --- | --: | --- |
+| motor | 0 | Represents the motor database. |
+| mechanics | 1 | Represents the mechanics database. |
+| orders | 2 | Represents the orders database. |
+| body | 3 | Represents the body database. |

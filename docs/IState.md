@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.StateMachine
 
+The ModAPI State Interface. States should inherent from this.
+
 ```csharp
 public interface IState
 ```

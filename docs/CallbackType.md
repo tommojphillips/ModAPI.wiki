@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents callback types for playmaker action injection any of the action extention methods: append, prepend, replace, insert. see [InjectType](./InjectType).
+
 ```csharp
 public enum CallbackType
 ```
@@ -13,3 +15,7 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/IComparable
 
 | Name | Value | Description |
 | --- | --: | --- |
+| onEnter | 0 | Represents the on enter callback. |
+| onFixedUpdate | 1 | Represents the on fixed update callback. |
+| onUpdate | 2 | Represents the on update callback. |
+| onGui | 3 | Represents the on gui callback. |

@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+used for mod api loader starting coroutine.
+
 ```csharp
 public class LevelManager : UnityEngine.MonoBehaviour
 ```

@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase
 
+Represents all vehicles in the game.
+
 ```csharp
 public class DatabaseVehicles
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Da
 ## Properties
 
 ### **satsuma**
+
+Represents the satsuma.
 
 ```csharp
 public Satsuma satsuma { get; }
@@ -22,6 +26,8 @@ public Satsuma satsuma { get; }
 
 ### **jonnez**
 
+Represents the jonnez
+
 ```csharp
 public DatabaseVehicle jonnez { get; }
 ```
@@ -31,6 +37,8 @@ public DatabaseVehicle jonnez { get; }
 [DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **kekmet**
+
+Represents the kekment.
 
 ```csharp
 public DatabaseVehicle kekmet { get; }
@@ -42,6 +50,8 @@ public DatabaseVehicle kekmet { get; }
 
 ### **hayosiko**
 
+Represents the hayosiko.
+
 ```csharp
 public DatabaseVehicle hayosiko { get; }
 ```
@@ -51,6 +61,8 @@ public DatabaseVehicle hayosiko { get; }
 [DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **ruscko**
+
+Represents the Ruscko
 
 ```csharp
 public DatabaseVehicle ruscko { get; }
@@ -62,6 +74,8 @@ public DatabaseVehicle ruscko { get; }
 
 ### **ferndale**
 
+Represents the Ferndale.
+
 ```csharp
 public DatabaseVehicle ferndale { get; }
 ```
@@ -71,6 +85,8 @@ public DatabaseVehicle ferndale { get; }
 [DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **combine**
+
+Represents the Combine Harvester.
 
 ```csharp
 public DatabaseVehicle combine { get; }
@@ -82,6 +98,8 @@ public DatabaseVehicle combine { get; }
 
 ### **gifu**
 
+Represents the GIFU poop truck.
+
 ```csharp
 public DatabaseVehicle gifu { get; }
 ```
@@ -91,6 +109,8 @@ public DatabaseVehicle gifu { get; }
 [DatabaseVehicle](./DatabaseVehicle)<br>
 
 ### **databaseVehicles**
+
+Represents the all vehicles in game as an array. (includes mod vehicles)
 
 ```csharp
 public DatabaseVehicle[] databaseVehicles { get; }

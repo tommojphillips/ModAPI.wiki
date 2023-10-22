@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase
 
+Represents vehicle data.
+
 ```csharp
 public class DatabaseVehicle
 ```
@@ -12,6 +14,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Da
 
 ### **gameObject**
 
+Represents the vehicles root game object.
+
 ```csharp
 public GameObject gameObject;
 ```
@@ -19,6 +23,8 @@ public GameObject gameObject;
 ## Properties
 
 ### **drivetrain**
+
+Represents the vehicles drivetrain.
 
 ```csharp
 public Drivetrain drivetrain { get; }
@@ -29,6 +35,8 @@ public Drivetrain drivetrain { get; }
 Drivetrain<br>
 
 ### **carDynamics**
+
+Represents the vehicles car dynamics.
 
 ```csharp
 public CarDynamics carDynamics { get; }

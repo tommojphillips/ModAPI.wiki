@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+reps a save data not found error
+
 ```csharp
 public class saveDataNotFoundException : System.Exception, System.Runtime.Serialization.ISerializable
 ```

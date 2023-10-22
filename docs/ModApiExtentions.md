@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents common extention methods.
+
 ```csharp
 public static class ModApiExtentions
 ```

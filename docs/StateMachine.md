@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.StateMachine
 
+Represents the ModAPI State Machine.
+
 ```csharp
 public class StateMachine
 ```

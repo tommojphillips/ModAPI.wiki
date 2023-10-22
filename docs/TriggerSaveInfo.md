@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents trigger save info.
+
 ```csharp
 public class TriggerSaveInfo
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Tr
 ## Properties
 
 ### **boltTightness**
+
+Represents the bolt save infos.
 
 ```csharp
 public Int32[] boltTightness { get; set; }

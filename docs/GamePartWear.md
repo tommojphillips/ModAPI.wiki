@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase.GameParts
 
+reps a game part that has a wear member.
+
 ```csharp
 public class GamePartWear : GamePartTime
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Ga
 ## Properties
 
 ### **wear**
+
+wear
 
 ```csharp
 public FsmFloat wear { get; set; }
@@ -22,6 +26,8 @@ FsmFloat<br>
 
 ### **time**
 
+time
+
 ```csharp
 public FsmFloat time { get; set; }
 ```
@@ -31,6 +37,8 @@ public FsmFloat time { get; set; }
 FsmFloat<br>
 
 ### **bolted**
+
+reps if the game part is bolted
 
 ```csharp
 public FsmBool bolted { get; set; }
@@ -42,6 +50,8 @@ FsmBool<br>
 
 ### **installed**
 
+reps if the game part is installed
+
 ```csharp
 public FsmBool installed { get; set; }
 ```
@@ -51,6 +61,8 @@ public FsmBool installed { get; set; }
 FsmBool<br>
 
 ### **damaged**
+
+reps if the game part is damaged
 
 ```csharp
 public FsmBool damaged { get; set; }
@@ -62,6 +74,8 @@ FsmBool<br>
 
 ### **thisPart**
 
+reps the ingame gameobject reference.
+
 ```csharp
 public FsmGameObject thisPart { get; set; }
 ```
@@ -71,6 +85,8 @@ public FsmGameObject thisPart { get; set; }
 FsmGameObject<br>
 
 ### **newMesh**
+
+reps the 'not broken' mesh for the game part.
 
 ```csharp
 public FsmGameObject newMesh { get; set; }
@@ -82,6 +98,8 @@ FsmGameObject<br>
 
 ### **damagedMesh**
 
+reps the 'broken' mesh for the game part.
+
 ```csharp
 public FsmGameObject damagedMesh { get; set; }
 ```
@@ -91,6 +109,8 @@ public FsmGameObject damagedMesh { get; set; }
 FsmGameObject<br>
 
 ### **trigger**
+
+reps the trigger gameobject for the game part.
 
 ```csharp
 public FsmGameObject trigger { get; set; }

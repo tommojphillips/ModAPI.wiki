@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents all console commands for modapi.
+
 ```csharp
 public class ConsoleCommands : MSCLoader.ConsoleCommand
 ```
@@ -12,6 +14,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Con
 
 ### **Name**
 
+Represents the name of the base command.
+
 ```csharp
 public string Name { get; }
 ```
@@ -21,6 +25,8 @@ public string Name { get; }
 [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **Help**
+
+Represents the base help message.
 
 ```csharp
 public string Help { get; }

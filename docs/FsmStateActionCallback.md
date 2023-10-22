@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.PlaymakerExtentions
 
+
+
 ```csharp
 public abstract class FsmStateActionCallback : HutongGames.PlayMaker.FsmStateAction, HutongGames.PlayMaker.IFsmStateAction
 ```
@@ -13,17 +15,23 @@ Implements IFsmStateAction
 
 ### **action**
 
+The current delegate.
+
 ```csharp
 public Delegate action;
 ```
 
 ### **everyFrame**
 
+Represents if should loop this untill state is inactive.
+
 ```csharp
 public bool everyFrame;
 ```
 
 ### **debugActionName**
+
+caches the action method name that is subbed to this action callback.
 
 ```csharp
 public string debugActionName;
@@ -32,6 +40,8 @@ public string debugActionName;
 ## Properties
 
 ### **callbackType**
+
+The callback type.
 
 ```csharp
 public abstract CallbackType callbackType { get; }
@@ -191,11 +201,15 @@ public string ToString()
 
 ### **onInvokeAction**
 
+The action to invoke.
+
 ```csharp
 public event Action onInvokeAction;
 ```
 
 ### **inInvokeAction**
+
+The func to invoke.
 
 ```csharp
 public event Func<bool> inInvokeAction;

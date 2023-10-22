@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents the cardboard box package behaviour.
+
 ```csharp
 public class CardboardBoxBehaviour : TommoJProductions.ModApi.Interactions.InteractionRaycast
 ```
@@ -12,6 +14,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Obj
 
 ### **cardboardBox**
 
+The package.
+
 ```csharp
 public CardboardBox cardboardBox;
 ```
@@ -19,6 +23,8 @@ public CardboardBox cardboardBox;
 ## Properties
 
 ### **interactionString**
+
+Represents the string to use.
 
 ```csharp
 public string interactionString { get; }

@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents an installable and boltable part.
+
 ```csharp
 public class Part : UnityEngine.MonoBehaviour, IHasBolts
 ```
@@ -13,6 +15,8 @@ Implements [IHasBolts](./IHasBolts)
 
 ### **defaultSaveInfo**
 
+Represents the default save info for this part.
+
 ```csharp
 public PartSaveInfo defaultSaveInfo { get; set; }
 ```
@@ -22,6 +26,8 @@ public PartSaveInfo defaultSaveInfo { get; set; }
 [PartSaveInfo](./PartSaveInfo)<br>
 
 ### **partSettings**
+
+Represents the parts settings.
 
 ```csharp
 public PartSettings partSettings { get; }
@@ -33,6 +39,8 @@ public PartSettings partSettings { get; }
 
 ### **partID**
 
+Represents the runtime id of this part.
+
 ```csharp
 public string partID { get; }
 ```
@@ -42,6 +50,8 @@ public string partID { get; }
 [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **bolted**
+
+Represents if the part is completely bolted or not.
 
 ```csharp
 public bool bolted { get; }
@@ -53,6 +63,8 @@ public bool bolted { get; }
 
 ### **installed**
 
+Represents if the part is installed or not.
+
 ```csharp
 public bool installed { get; }
 ```
@@ -62,6 +74,8 @@ public bool installed { get; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **hasBolts**
+
+Represents if this part has any bolts!
 
 ```csharp
 public bool hasBolts { get; }
@@ -73,6 +87,8 @@ public bool hasBolts { get; }
 
 ### **hasAnyBolts**
 
+if this part or the install point its installed to has bolts.
+
 ```csharp
 public bool hasAnyBolts { get; }
 ```
@@ -82,6 +98,8 @@ public bool hasAnyBolts { get; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **inherentlyPickedUp**
+
+Represents if this part is inherently picked up. (is a child of a part that is currently picked up)
 
 ```csharp
 public bool inherentlyPickedUp { get; internal set; }
@@ -93,6 +111,8 @@ public bool inherentlyPickedUp { get; internal set; }
 
 ### **pickedUp**
 
+Represents if this part is currently picked up.
+
 ```csharp
 public bool pickedUp { get; internal set; }
 ```
@@ -102,6 +122,8 @@ public bool pickedUp { get; internal set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **inTrigger**
+
+Represents if the part is in a trigger.
 
 ```csharp
 public bool inTrigger { get; }
@@ -113,6 +135,8 @@ public bool inTrigger { get; }
 
 ### **tightnessStep**
 
+Represents the tightness step. calculated in . how much the breakforce of the install point joint increases per bolt screw.
+
 ```csharp
 public float tightnessStep { get; }
 ```
@@ -122,6 +146,8 @@ public float tightnessStep { get; }
 [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **maxTightnessTotal**
+
+Represents max tightness of all bolts.(8 * [Part.bolts](./Part#bolts).Length). if any present on part. ([Part.hasBolts](./Part#hasbolts))
 
 ```csharp
 public float maxTightnessTotal { get; }
@@ -133,6 +159,8 @@ public float maxTightnessTotal { get; }
 
 ### **tightnessTotal**
 
+Represents tightness of all bolts ([BoltSaveInfo.boltTightness](./BoltSaveInfo#bolttightness) * [Part.bolts](./Part#bolts).Length). if any present on part. ([Part.hasBolts](./Part#hasbolts))
+
 ```csharp
 public float tightnessTotal { get; }
 ```
@@ -142,6 +170,8 @@ public float tightnessTotal { get; }
 [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **cachedMass**
+
+Represents the cachedMass. Cached on initPart, assemble and disassemble.
 
 ```csharp
 public float cachedMass { get; }
@@ -153,6 +183,8 @@ public float cachedMass { get; }
 
 ### **bolts**
 
+Represents all bolts for the part.
+
 ```csharp
 public Bolt[] bolts { get; }
 ```
@@ -162,6 +194,8 @@ public Bolt[] bolts { get; }
 [Bolt[]](./Bolt[])<br>
 
 ### **boltParent**
+
+Represents the bolt parent. all bolts will be a child of this game object. NOTE null if no bolts are on this part or the part has bolts but none of them are relevant to the part alone. bolts could be assigned to a trigger.
 
 ```csharp
 public GameObject boltParent { get; }
@@ -173,6 +207,8 @@ GameObject<br>
 
 ### **triggerData**
 
+Represents the Parts Trigger type. The part will be installable to any Trigger with the same trigger type. ([TriggerData](./TriggerData))
+
 ```csharp
 public TriggerData triggerData { get; }
 ```
@@ -182,6 +218,8 @@ public TriggerData triggerData { get; }
 [TriggerData](./TriggerData)<br>
 
 ### **joint**
+
+Represents the fixed joint when using [AssembleType.joint](./AssembleType#joint) and installed.
 
 ```csharp
 public FixedJoint joint { get; }
@@ -193,6 +231,8 @@ FixedJoint<br>
 
 ### **cachedRigidBody**
 
+Represents the cached rigidbody.
+
 ```csharp
 public Rigidbody cachedRigidBody { get; }
 ```
@@ -202,6 +242,8 @@ public Rigidbody cachedRigidBody { get; }
 Rigidbody<br>
 
 ### **installPoint**
+
+Represents the install point that the part is installed to. (Trigger).
 
 ```csharp
 public Trigger installPoint { get; }
@@ -213,6 +255,8 @@ public Trigger installPoint { get; }
 
 ### **transform**
 
+Cached part transform
+
 ```csharp
 public Transform transform { get; }
 ```
@@ -222,6 +266,8 @@ public Transform transform { get; }
 Transform<br>
 
 ### **gameObject**
+
+Cached part gameobject
 
 ```csharp
 public GameObject gameObject { get; }
@@ -696,11 +742,15 @@ internal static bool <disassemble>g__func|117_1(Bolt b)
 
 ### **onAssemble**
 
+Represents the on assemble event.invoked after assembly logic executes
+
 ```csharp
 public event Action onAssemble;
 ```
 
 ### **onDisassemble**
+
+Represents the on disassemble event. invoked after disassembly logic executes
 
 ```csharp
 public event Action onDisassemble;
@@ -708,11 +758,15 @@ public event Action onDisassemble;
 
 ### **onPreAssemble**
 
+Represents the on pre assemble event. invoked before assembly logic executes
+
 ```csharp
 public event Action onPreAssemble;
 ```
 
 ### **onPreDisassemble**
+
+Represents the on pre disassemble event. invoked before disassembly logic executes
 
 ```csharp
 public event Action onPreDisassemble;
@@ -720,11 +774,15 @@ public event Action onPreDisassemble;
 
 ### **onPreInitPart**
 
+Represents the on pre init part event. invoked after fields are assigned but before init part logic has run.
+
 ```csharp
 public event Action onPreInitPart;
 ```
 
 ### **onPostInitPart**
+
+Represents the on post init part event. invoked after init part logic has run.
 
 ```csharp
 public event Action onPostInitPart;
@@ -732,11 +790,15 @@ public event Action onPostInitPart;
 
 ### **onPartBolted**
 
+Represents the on part bolted. invoked when the part has been completely bolted..
+
 ```csharp
 public event Action onPartBolted;
 ```
 
 ### **onPartUnBolted**
+
+Represents the on part unbolted. invoked when the part has been completely unbolted.
 
 ```csharp
 public event Action onPartUnBolted;
@@ -744,11 +806,15 @@ public event Action onPartUnBolted;
 
 ### **onBoltScrew**
 
+Represents the on bolt screwed. occurs when any of the bolts have been screwed (up or down).
+
 ```csharp
 public event Action onBoltScrew;
 ```
 
 ### **onPartPickUp**
+
+Represents the on part picked up event. occurs when this part has been picked up.
 
 ```csharp
 public event Action onPartPickUp;
@@ -756,11 +822,15 @@ public event Action onPartPickUp;
 
 ### **onPartThrow**
 
+Represents the on part thrown event. occurs when this part has been thrown.
+
 ```csharp
 public event Action onPartThrow;
 ```
 
 ### **onPartDrop**
+
+Represents the on part dropped event. occurs when this part has been dropped.
 
 ```csharp
 public event Action onPartDrop;
@@ -768,17 +838,8 @@ public event Action onPartDrop;
 
 ### **onJointBreak**
 
+Represents the on joint break event. occurs when this parts Joint breaks. invoked after disassembly logic executes.
+
 ```csharp
 public event Action<float> onJointBreak;
 ```
-
-## Example
-
-```csharp
-
-GameObject gameobject = UnityEngine.Object.Instantiate(prefab);
-Part part = gameobject.AddComponent<Part>();
-part.initPart(triggerData, settings);
-
-```
-- See [Creating a Part](Creating-a-Part)

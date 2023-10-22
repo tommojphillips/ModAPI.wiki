@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents behaviour to load modapi stuff. eg bolt assets, load physics raycaster behaviour
+
 ```csharp
 public static class ModApiLoader
 ```

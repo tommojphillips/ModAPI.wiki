@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents a player mode.
+
 ```csharp
 public enum PlayerMode
 ```
@@ -13,3 +15,6 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/IComparable
 
 | Name | Value | Description |
 | --- | --: | --- |
+| OnFoot | 0 | Represents that the player is on foot. |
+| InSatsuma | 1 | Represents that the player is driving the satsuma. |
+| InOther | 2 | Represents the the player is driving other. |

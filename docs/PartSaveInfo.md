@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents save info about a particluar part.
+
 ```csharp
 public class PartSaveInfo
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Pa
 ## Properties
 
 ### **position**
+
+Represents the parts world position.
 
 ```csharp
 public Vector3 position { get; set; }
@@ -22,6 +26,8 @@ Vector3<br>
 
 ### **rotation**
 
+Represents the parts world rotation (euler angles)
+
 ```csharp
 public Vector3 rotation { get; set; }
 ```
@@ -31,6 +37,8 @@ public Vector3 rotation { get; set; }
 Vector3<br>
 
 ### **installed**
+
+Represents whether or not the part is installed.
 
 ```csharp
 public bool installed { get; set; }
@@ -42,6 +50,8 @@ public bool installed { get; set; }
 
 ### **installPointId**
 
+Represents the install point id
+
 ```csharp
 public string installPointId { get; set; }
 ```
@@ -51,6 +61,8 @@ public string installPointId { get; set; }
 [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **boltTightness**
+
+Represents all bolt save infos.  if part has no bolts.
 
 ```csharp
 public Int32[] boltTightness { get; set; }

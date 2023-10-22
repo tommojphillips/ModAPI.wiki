@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase
 
+Represents the database orders.
+
 ```csharp
 public class DatabaseOrders
 ```

@@ -12,6 +12,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Ph
 
 ### **jaggeredMatrix**
 
+Represents the physics layer matrix as a jaggered array.
+
 ```csharp
 public static Boolean[][] jaggeredMatrix { get; }
 ```

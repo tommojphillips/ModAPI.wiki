@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase
 
+Represents the satsuma.
+
 ```csharp
 public class Satsuma : DatabaseVehicle
 ```
@@ -12,6 +14,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Da
 
 ### **gameObject**
 
+Represents the vehicles root game object.
+
 ```csharp
 public GameObject gameObject;
 ```
@@ -19,6 +23,8 @@ public GameObject gameObject;
 ## Properties
 
 ### **engine**
+
+Represents the satsumas engine gameobject. if the engine is on, this gameobject is active.
 
 ```csharp
 public GameObject engine { get; }
@@ -30,6 +36,8 @@ GameObject<br>
 
 ### **carSimulation**
 
+Represents the satsuma car simulatin game object.
+
 ```csharp
 public GameObject carSimulation { get; }
 ```
@@ -40,6 +48,8 @@ GameObject<br>
 
 ### **drivetrain**
 
+Represents the vehicles drivetrain.
+
 ```csharp
 public Drivetrain drivetrain { get; }
 ```
@@ -49,6 +59,8 @@ public Drivetrain drivetrain { get; }
 Drivetrain<br>
 
 ### **carDynamics**
+
+Represents the vehicles car dynamics.
 
 ```csharp
 public CarDynamics carDynamics { get; }

@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents a package that can hold multiple parts. Can be unpacked.
+
 ```csharp
 public abstract class Package
 ```
@@ -10,7 +12,21 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Pa
 
 ## Properties
 
+### **packagePrefab**
+
+The package prefab.
+
+```csharp
+public abstract GameObject packagePrefab { get; }
+```
+
+#### Property Value
+
+GameObject<br>
+
 ### **packedObjects**
+
+All the parts inside the package.
 
 ```csharp
 public GameObject[] packedObjects { get; }
@@ -22,6 +38,8 @@ GameObject[]<br>
 
 ### **package**
 
+The package gameobject. The carboard box.
+
 ```csharp
 public GameObject package { get; }
 ```
@@ -31,6 +49,8 @@ public GameObject package { get; }
 GameObject<br>
 
 ### **model**
+
+The packages model.
 
 ```csharp
 public GameObject model { get; }
@@ -42,6 +62,8 @@ GameObject<br>
 
 ### **settings**
 
+The package settings. pos, rot, size, part pos, rot.
+
 ```csharp
 public PackageSettings settings { get; }
 ```
@@ -51,6 +73,8 @@ public PackageSettings settings { get; }
 [PackageSettings](./PackageSettings)<br>
 
 ### **packageRigidBody**
+
+The packages rigidbody.
 
 ```csharp
 public Rigidbody packageRigidBody { get; }
@@ -62,6 +86,8 @@ Rigidbody<br>
 
 ### **packageMass**
 
+The total calculated mass of the package.
+
 ```csharp
 public float packageMass { get; }
 ```
@@ -69,16 +95,6 @@ public float packageMass { get; }
 #### Property Value
 
 [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
-
-### **packagePrefab**
-
-```csharp
-public abstract GameObject packagePrefab { get; }
-```
-
-#### Property Value
-
-GameObject<br>
 
 ## Constructors
 

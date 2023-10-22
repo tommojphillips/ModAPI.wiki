@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents call back for triggers.
+
 ```csharp
 public class TriggerCallback : UnityEngine.MonoBehaviour
 ```
@@ -12,6 +14,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Obj
 
 ### **triggerData**
 
+Represents The Trigger Data. any part can install onto a trigger with the same trigger data.
+
 ```csharp
 public TriggerData triggerData;
 ```
@@ -19,6 +23,8 @@ public TriggerData triggerData;
 ## Properties
 
 ### **part**
+
+Represents the part that is currently installed to this trigger. note null if no installed part.
 
 ```csharp
 public Part part { get; }
@@ -29,6 +35,8 @@ public Part part { get; }
 [Part](./Part)<br>
 
 ### **trigger**
+
+Represents the trigger that is instance is linked to.
 
 ```csharp
 public Trigger trigger { get; internal set; }
@@ -188,11 +196,15 @@ the collider that invoked this
 
 ### **onTriggerExit**
 
+Represents the on trigger exit event.
+
 ```csharp
 public event Action<Part, Trigger> onTriggerExit;
 ```
 
 ### **onTriggerEnter**
+
+Represents the on trigger enter event.
 
 ```csharp
 public event Action<Part, Trigger> onTriggerEnter;

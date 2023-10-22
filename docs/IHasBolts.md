@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents the Has Bolts interface.
+
 ```csharp
 public interface IHasBolts
 ```
@@ -9,6 +11,8 @@ public interface IHasBolts
 ## Properties
 
 ### **bolts**
+
+The bolts.
 
 ```csharp
 public abstract Bolt[] bolts { get; }
@@ -19,6 +23,8 @@ public abstract Bolt[] bolts { get; }
 [Bolt[]](./Bolt[])<br>
 
 ### **hasBolts**
+
+if this object has bolts.
 
 ```csharp
 public abstract bool hasBolts { get; }

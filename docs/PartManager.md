@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents the Parts Manager. Handles Part AutoSave, Drop, Throw and Pick up Logic.
+
 ```csharp
 public class PartManager
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Pa
 ## Properties
 
 ### **inherentlyPickedParts**
+
+All parts that were set in . Reps all [Part](./Part) children in root [PartManager.pickedPart](./PartManager#pickedpart).
 
 ```csharp
 public Part[] inherentlyPickedParts { get; }
@@ -22,6 +26,8 @@ public Part[] inherentlyPickedParts { get; }
 
 ### **pickedPart**
 
+The root picked part. the part that the player is currently holding.
+
 ```csharp
 public Part pickedPart { get; }
 ```
@@ -31,6 +37,8 @@ public Part pickedPart { get; }
 [Part](./Part)<br>
 
 ### **pickedObject**
+
+The picked object. the object that the player is currently holding.
 
 ```csharp
 public GameObject pickedObject { get; }
@@ -42,6 +50,8 @@ GameObject<br>
 
 ### **cardboardBoxPrefab**
 
+The Cardboard Box prefab.
+
 ```csharp
 public GameObject cardboardBoxPrefab { get; }
 ```
@@ -51,6 +61,8 @@ public GameObject cardboardBoxPrefab { get; }
 GameObject<br>
 
 ### **foldingBoxPrefab**
+
+The Folding Cardboard Box prefab.
 
 ```csharp
 public GameObject foldingBoxPrefab { get; }
@@ -62,6 +74,8 @@ GameObject<br>
 
 ### **cratePrefab**
 
+The Wooden Crate prefab.
+
 ```csharp
 public GameObject cratePrefab { get; }
 ```
@@ -72,6 +86,8 @@ GameObject<br>
 
 ### **matrixUIPrefab**
 
+The Matrix UI prefab.
+
 ```csharp
 public GameObject matrixUIPrefab { get; }
 ```
@@ -81,6 +97,8 @@ public GameObject matrixUIPrefab { get; }
 GameObject<br>
 
 ### **assetsLoaded**
+
+Represents if part assets have been loaded.
 
 ```csharp
 public bool assetsLoaded { get; }

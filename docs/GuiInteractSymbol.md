@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents gui interact symbols.
+
 ```csharp
 public enum GuiInteractSymbol
 ```
@@ -13,3 +15,7 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/IComparable
 
 | Name | Value | Description |
 | --- | --: | --- |
+| None | 0 | Represents no symbol. |
+| Hand | 1 | Represents the hand symbol. |
+| Disassemble | 2 | Represents the disassemble symbol. |
+| Assemble | 3 | Represents the assemble symbol. |

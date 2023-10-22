@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents settings for assembly type, joint
+
 ```csharp
 public class AssemblyTypeJointSettings
 ```
@@ -12,11 +14,15 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [As
 
 ### **breakForce**
 
+Represents the break force to break this joint. NOTE: unbreakable joints are [Single.PositiveInfinity](https://docs.microsoft.com/en-us/dotnet/api/Single.positiveinfinity).
+
 ```csharp
 public float breakForce;
 ```
 
 ### **boltTightnessEffectsBreakforce**
+
+represents if the bolts tightness effects the joints breakforce.
 
 ```csharp
 public bool boltTightnessEffectsBreakforce;
@@ -25,6 +31,10 @@ public bool boltTightnessEffectsBreakforce;
 ## Properties
 
 ### **breakForceMin**
+
+Represents the breakforce min limit. Relevant only to boltable parts that have the [AssemblyTypeJointSettings.boltTightnessEffectsBreakforce](./AssemblyTypeJointSettings#bolttightnesseffectsbreakforce) setting set to .
+ Used as an inital  value so that the part being installed doesn't fall off before the player can tighten bolts. 
+ This value must be high enough to support the part's weight but lower then [AssemblyTypeJointSettings.breakForce](./AssemblyTypeJointSettings#breakforce).
 
 ```csharp
 public float breakForceMin { get; set; }

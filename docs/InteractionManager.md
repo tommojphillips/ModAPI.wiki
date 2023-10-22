@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Interactions
 
+Represents the interaction manager.
+
 ```csharp
 public class InteractionManager
 ```

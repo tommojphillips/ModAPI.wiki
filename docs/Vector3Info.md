@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents a only x, y, z from a Vector3
+
 ```csharp
 public class Vector3Info
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Ve
 ## Properties
 
 ### **x**
+
+represents the x cord.
 
 ```csharp
 public float x { get; set; }
@@ -22,6 +26,8 @@ public float x { get; set; }
 
 ### **y**
 
+represents the y cord.
+
 ```csharp
 public float y { get; set; }
 ```
@@ -31,6 +37,8 @@ public float y { get; set; }
 [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **z**
+
+represents the z cord.
 
 ```csharp
 public float z { get; set; }

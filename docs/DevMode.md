@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents debug behaviour for mod api.
+
 ```csharp
 public class DevMode : UnityEngine.MonoBehaviour
 ```

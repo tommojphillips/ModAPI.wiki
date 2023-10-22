@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi
 
+Represents save and load logic.
+
 ```csharp
 public static class SaveManager
 ```
@@ -12,11 +14,15 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Sa
 
 ### **positionTag**
 
+The position Identifier (Tag)
+
 ```csharp
 public static string positionTag;
 ```
 
 ### **rotationTag**
+
+The rotation Identiifer (Tag)
 
 ```csharp
 public static string rotationTag;
@@ -24,11 +30,15 @@ public static string rotationTag;
 
 ### **installedTag**
 
+The installed Identiifer (Tag)
+
 ```csharp
 public static string installedTag;
 ```
 
 ### **installPointIDTag**
+
+The install point id Identiifer (Tag)
 
 ```csharp
 public static string installPointIDTag;
@@ -36,17 +46,23 @@ public static string installPointIDTag;
 
 ### **boltTag**
 
+The bolts Identiifer (Tag)
+
 ```csharp
 public static string boltTag;
 ```
 
 ### **noneTag**
 
+The none (null) Identiifer (Tag)
+
 ```csharp
 public static string noneTag;
 ```
 
 ### **saveFile**
+
+The save file name including the file extention.
 
 ```csharp
 public static string saveFile;
@@ -55,6 +71,8 @@ public static string saveFile;
 ## Properties
 
 ### **identifier**
+
+Represents the pre identifier.
 
 ```csharp
 public static string identifier { get; }

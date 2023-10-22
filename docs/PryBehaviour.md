@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents the crate pry behaviour.
+
 ```csharp
 public class PryBehaviour : TommoJProductions.ModApi.Interactions.InteractionRaycast
 ```
@@ -12,17 +14,23 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Obj
 
 ### **crate**
 
+The crate package.
+
 ```csharp
 public Crate crate;
 ```
 
 ### **panelIndex**
 
+The panel index (0 - 5)
+
 ```csharp
 public int panelIndex;
 ```
 
 ### **index**
+
+The pry interaction index (0 - 3)
 
 ```csharp
 public int index;
@@ -31,6 +39,8 @@ public int index;
 ## Properties
 
 ### **interactionString**
+
+Represents the string to use.
 
 ```csharp
 public string interactionString { get; }

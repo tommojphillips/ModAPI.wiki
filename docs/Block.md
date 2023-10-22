@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase.GameParts
 
+reps the block game part.
+
 ```csharp
 public class Block : GamePart
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Ga
 ## Properties
 
 ### **inHoist**
+
+reps if the block is currently in the hoist.
 
 ```csharp
 public FsmBool inHoist { get; set; }
@@ -22,6 +26,8 @@ FsmBool<br>
 
 ### **bolted**
 
+reps if the game part is bolted
+
 ```csharp
 public FsmBool bolted { get; set; }
 ```
@@ -31,6 +37,8 @@ public FsmBool bolted { get; set; }
 FsmBool<br>
 
 ### **installed**
+
+reps if the game part is installed
 
 ```csharp
 public FsmBool installed { get; set; }
@@ -42,6 +50,8 @@ FsmBool<br>
 
 ### **damaged**
 
+reps if the game part is damaged
+
 ```csharp
 public FsmBool damaged { get; set; }
 ```
@@ -51,6 +61,8 @@ public FsmBool damaged { get; set; }
 FsmBool<br>
 
 ### **thisPart**
+
+reps the ingame gameobject reference.
 
 ```csharp
 public FsmGameObject thisPart { get; set; }
@@ -62,6 +74,8 @@ FsmGameObject<br>
 
 ### **newMesh**
 
+reps the 'not broken' mesh for the game part.
+
 ```csharp
 public FsmGameObject newMesh { get; set; }
 ```
@@ -72,6 +86,8 @@ FsmGameObject<br>
 
 ### **damagedMesh**
 
+reps the 'broken' mesh for the game part.
+
 ```csharp
 public FsmGameObject damagedMesh { get; set; }
 ```
@@ -81,6 +97,8 @@ public FsmGameObject damagedMesh { get; set; }
 FsmGameObject<br>
 
 ### **trigger**
+
+reps the trigger gameobject for the game part.
 
 ```csharp
 public FsmGameObject trigger { get; set; }

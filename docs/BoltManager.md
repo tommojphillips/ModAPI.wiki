@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents Bolt Manager. Logic.
+
 ```csharp
 public class BoltManager
 ```
@@ -12,11 +14,15 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Bo
 
 ### **shortBoltPrefab**
 
+Represents the short bolt prefab.
+
 ```csharp
 public GameObject shortBoltPrefab;
 ```
 
 ### **longBoltPrefab**
+
+Represents the long bolt prefab.
 
 ```csharp
 public GameObject longBoltPrefab;
@@ -24,11 +30,15 @@ public GameObject longBoltPrefab;
 
 ### **screwPrefab**
 
+Represents the screw prefab.
+
 ```csharp
 public GameObject screwPrefab;
 ```
 
 ### **nutPrefab**
+
+Represents the nut prefab.
 
 ```csharp
 public GameObject nutPrefab;

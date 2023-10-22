@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.GameDatabase
 
+Represents the Database Mechanics
+
 ```csharp
 public class DatabaseMechanics
 ```

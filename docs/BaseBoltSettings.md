@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents base bolt settings eg =&gt; the size of the bolt.
+
 ```csharp
 public class BaseBoltSettings
 ```
@@ -12,11 +14,15 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Ba
 
 ### **size**
 
+Represents the tool size required to un/tighten this fastener.
+
 ```csharp
 public BoltSize size;
 ```
 
 ### **customPrefab**
+
+Represents the custom prefab to use. set this to the prefab you want the fastener to be. leave null if you want modapi to handle model creation.
 
 ```csharp
 public GameObject customPrefab;

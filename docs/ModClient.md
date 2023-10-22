@@ -2,6 +2,10 @@
 
 Namespace: TommoJProductions.ModApi
 
+Caches references for interacting with My Summer Car and PlayMaker. via Lazy Initialization. Many helpful functions to help mod developers make mods, 
+ GUI functions, extended Mathf functions, raycast functions, sound functions.
+ ModAPI Cache gets reset on GAME load.
+
 ```csharp
 public class ModClient
 ```
@@ -12,6 +16,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → [Mo
 
 ### **VERSION**
 
+Represents the complied runtime version of the api.
+
 ```csharp
 public static string VERSION;
 ```
@@ -19,6 +25,8 @@ public static string VERSION;
 ## Properties
 
 ### **instance**
+
+Gets the current [ModClient](./ModClient) instance.
 
 ```csharp
 public static ModClient instance { get; }
@@ -30,6 +38,8 @@ public static ModClient instance { get; }
 
 ### **assembleAudio**
 
+Cache. Represents the assemble assemble audio source.
+
 ```csharp
 public static AudioSource assembleAudio { get; }
 ```
@@ -39,6 +49,8 @@ public static AudioSource assembleAudio { get; }
 AudioSource<br>
 
 ### **disassembleAudio**
+
+Cache. Represents the disassemble audio source.
 
 ```csharp
 public static AudioSource disassembleAudio { get; }
@@ -50,6 +62,8 @@ AudioSource<br>
 
 ### **screwAudio**
 
+Cache. Represents the bolt screw audio source.
+
 ```csharp
 public static AudioSource screwAudio { get; }
 ```
@@ -59,6 +73,8 @@ public static AudioSource screwAudio { get; }
 AudioSource<br>
 
 ### **guiDisassemble**
+
+Cache. Represents whether the gui disassemble icon is shown or not. (Circle with line through it.)
 
 ```csharp
 public static FsmBool guiDisassemble { get; }
@@ -70,6 +86,8 @@ FsmBool<br>
 
 ### **guiDisassembleBool**
 
+Represents whether the gui disassemble icon is shown or not. (Circle with line through it.)
+
 ```csharp
 public static bool guiDisassembleBool { get; set; }
 ```
@@ -79,6 +97,8 @@ public static bool guiDisassembleBool { get; set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **guiAssemble**
+
+Represents whether the gui assemble icon is shown or not. (Tick Symbol)
 
 ```csharp
 public static FsmBool guiAssemble { get; }
@@ -90,6 +110,8 @@ FsmBool<br>
 
 ### **guiAssembleBool**
 
+Represents whether the gui assemble icon is shown or not. (Tick Symbol)
+
 ```csharp
 public static bool guiAssembleBool { get; set; }
 ```
@@ -99,6 +121,8 @@ public static bool guiAssembleBool { get; set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **guiUse**
+
+Represents whether or not the gui use icon is shown. (Hand Symbol)
 
 ```csharp
 public static FsmBool guiUse { get; }
@@ -110,6 +134,8 @@ FsmBool<br>
 
 ### **guiUseBool**
 
+Represents whether or not the gui use icon is shown. (Hand Symbol)
+
 ```csharp
 public static bool guiUseBool { get; set; }
 ```
@@ -119,6 +145,8 @@ public static bool guiUseBool { get; set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **guiInteraction**
+
+Represents whether or not to display gui interaction text.
 
 ```csharp
 public static FsmString guiInteraction { get; }
@@ -130,6 +158,8 @@ FsmString<br>
 
 ### **guiInteractionBool**
 
+Represents whether or not to display gui interaction text.
+
 ```csharp
 public static string guiInteractionBool { get; set; }
 ```
@@ -139,6 +169,8 @@ public static string guiInteractionBool { get; set; }
 [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **guiDrive**
+
+Represents whether or not to display gui drive icon.
 
 ```csharp
 public static FsmBool guiDrive { get; }
@@ -150,6 +182,8 @@ FsmBool<br>
 
 ### **guiDriveBool**
 
+Represents whether or not to display gui drive icon.
+
 ```csharp
 public static bool guiDriveBool { get; set; }
 ```
@@ -159,6 +193,8 @@ public static bool guiDriveBool { get; set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **playerInMenu**
+
+Represents whether or not the player is in the menu in GAME. (controls the cursor)
 
 ```csharp
 public static FsmBool playerInMenu { get; }
@@ -170,6 +206,8 @@ FsmBool<br>
 
 ### **playerInMenuBool**
 
+Represents whether or not the player is in the menu in GAME. (controls the cursor)
+
 ```csharp
 public static bool playerInMenuBool { get; set; }
 ```
@@ -179,6 +217,8 @@ public static bool playerInMenuBool { get; set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **playerCurrentVehicle**
+
+Represents the player current vehicle state.
 
 ```csharp
 public static FsmString playerCurrentVehicle { get; }
@@ -190,6 +230,8 @@ FsmString<br>
 
 ### **getMode**
 
+Gets the current player mode,
+
 ```csharp
 public static PlayerMode getMode { get; }
 ```
@@ -199,6 +241,9 @@ public static PlayerMode getMode { get; }
 [PlayerMode](./PlayerMode)<br>
 
 ### **loadedParts**
+
+Represents all parts in the current instance of my summer car. (msc mods that use MODAPI.Attachable.Part
+ will be listed here)
 
 ```csharp
 public static List<Part> loadedParts { get; }
@@ -210,6 +255,8 @@ public static List<Part> loadedParts { get; }
 
 ### **loadedBolts**
 
+Represents all bolts in the current instance of my summer car. (Parts that use bolts will be listed here)
+
 ```csharp
 public static List<Bolt> loadedBolts { get; }
 ```
@@ -219,6 +266,8 @@ public static List<Bolt> loadedBolts { get; }
 [List&lt;Bolt&gt;](https://docs.microsoft.com/en-us/dotnet/api/List`1)<br>
 
 ### **getHandPickUpFsm**
+
+Cache. Gets the pickup playmakerfsm from the hand gameobject.
 
 ```csharp
 public static PlayMakerFSM getHandPickUpFsm { get; }
@@ -230,6 +279,8 @@ PlayMakerFSM<br>
 
 ### **getPickedUpGameObject**
 
+Cache. Gets the gameobject that the player is holding.
+
 ```csharp
 public static FsmGameObject getPickedUpGameObject { get; }
 ```
@@ -239,6 +290,8 @@ public static FsmGameObject getPickedUpGameObject { get; }
 FsmGameObject<br>
 
 ### **getRaycastHitGameObject**
+
+Cache. Gets the gameobject that the player is looking at.
 
 ```csharp
 public static FsmGameObject getRaycastHitGameObject { get; }
@@ -250,6 +303,8 @@ FsmGameObject<br>
 
 ### **isInHandMode**
 
+Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./ModClient#gethandpickupfsm).Active.
+
 ```csharp
 public static bool isInHandMode { get; }
 ```
@@ -259,6 +314,8 @@ public static bool isInHandMode { get; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **isHandEmpty**
+
+Cache. Returns true if player is not holding anything
 
 ```csharp
 public static bool isHandEmpty { get; }
@@ -270,6 +327,8 @@ public static bool isHandEmpty { get; }
 
 ### **getModsFolderFi**
 
+Cache. Gets modloaer mods folder field info.
+
 ```csharp
 public static FieldInfo getModsFolderFi { get; }
 ```
@@ -279,6 +338,8 @@ public static FieldInfo getModsFolderFi { get; }
 [FieldInfo](https://docs.microsoft.com/en-us/dotnet/api/FieldInfo)<br>
 
 ### **getModsFolder**
+
+Cache. Gets the currently used mods folder path.
 
 ```csharp
 public static string getModsFolder { get; }
@@ -290,6 +351,8 @@ public static string getModsFolder { get; }
 
 ### **getToolWrenchSize_boltSize**
 
+Cache. gets the currently used wrench size casted to a [BoltSize](./BoltSize)
+
 ```csharp
 public static BoltSize getToolWrenchSize_boltSize { get; }
 ```
@@ -299,6 +362,8 @@ public static BoltSize getToolWrenchSize_boltSize { get; }
 [BoltSize](./BoltSize)<br>
 
 ### **getToolWrenchSize_float**
+
+Cache. gets the currently used wrench size
 
 ```csharp
 public static float getToolWrenchSize_float { get; }
@@ -310,6 +375,8 @@ public static float getToolWrenchSize_float { get; }
 
 ### **getSpannerBoltingSpeed**
 
+Gets the spanner bolting speed wait time.
+
 ```csharp
 public static float getSpannerBoltingSpeed { get; }
 ```
@@ -319,6 +386,8 @@ public static float getSpannerBoltingSpeed { get; }
 [Single](https://docs.microsoft.com/en-us/dotnet/api/Single)<br>
 
 ### **getRachetBoltingSpeed**
+
+Gets the rachet bolting speed wait time.
 
 ```csharp
 public static float getRachetBoltingSpeed { get; }
@@ -330,6 +399,8 @@ public static float getRachetBoltingSpeed { get; }
 
 ### **getActiveBoltMaterial**
 
+Cache. Gets the active bolt material. (green bolt texture)
+
 ```csharp
 public static Material getActiveBoltMaterial { get; }
 ```
@@ -339,6 +410,8 @@ public static Material getActiveBoltMaterial { get; }
 Material<br>
 
 ### **getMasterAudioGameObject**
+
+Cache. gets the master audio gameobject and caches a reference.
 
 ```csharp
 public static GameObject getMasterAudioGameObject { get; }
@@ -350,6 +423,8 @@ GameObject<br>
 
 ### **getPOV**
 
+Cache. gets and stores a reference to the player camera gameobject (parent of player camera). PATH: "PLAYER/Pivot/AnimPivot/Camera/FPSCamera/FPSCamera"
+
 ```csharp
 public static GameObject getPOV { get; }
 ```
@@ -359,6 +434,8 @@ public static GameObject getPOV { get; }
 GameObject<br>
 
 ### **getPlayer**
+
+Cache. gets and stores a reference to the player gameobject. PATH: "PLAYER"
 
 ```csharp
 public static GameObject getPlayer { get; }
@@ -370,6 +447,8 @@ GameObject<br>
 
 ### **getFPS**
 
+Cache. gets and stores a reference to the player fps gameobject. PATH: "PLAYER/Pivot/AnimPivot/Camera/FPSCamera"
+
 ```csharp
 public static GameObject getFPS { get; }
 ```
@@ -379,6 +458,8 @@ public static GameObject getFPS { get; }
 GameObject<br>
 
 ### **getPlayerCamera**
+
+cache. gets and stores a reference to the player camera.
 
 ```csharp
 public static Camera getPlayerCamera { get; }
@@ -390,6 +471,8 @@ Camera<br>
 
 ### **getGameFolder**
 
+Cache. Gets the full game directory path on the user system.
+
 ```csharp
 public static string getGameFolder { get; }
 ```
@@ -399,6 +482,8 @@ public static string getGameFolder { get; }
 [String](https://docs.microsoft.com/en-us/dotnet/api/String)<br>
 
 ### **getPlayerHasRatchet**
+
+Cache. Represents if the player is using the ratchet.
 
 ```csharp
 public static FsmBool getPlayerHasRatchet { get; }
@@ -410,6 +495,8 @@ FsmBool<br>
 
 ### **getRatchetSwitch**
 
+Cache. Represents if the ratchet is switched. (direction)
+
 ```csharp
 public static FsmBool getRatchetSwitch { get; }
 ```
@@ -419,6 +506,8 @@ public static FsmBool getRatchetSwitch { get; }
 FsmBool<br>
 
 ### **devModeBehaviour**
+
+Represents the dev mode behaviour instance. null if  is .
 
 ```csharp
 public static DevMode devModeBehaviour { get; internal set; }
@@ -430,6 +519,8 @@ public static DevMode devModeBehaviour { get; internal set; }
 
 ### **levelManager**
 
+Represents modapi behaviour
+
 ```csharp
 public static LevelManager levelManager { get; internal set; }
 ```
@@ -439,6 +530,8 @@ public static LevelManager levelManager { get; internal set; }
 [LevelManager](./LevelManager)<br>
 
 ### **getBoltManager**
+
+Cache. Gets The Bolt Manager.
 
 ```csharp
 public static BoltManager getBoltManager { get; }
@@ -450,6 +543,8 @@ public static BoltManager getBoltManager { get; }
 
 ### **getInteractionManager**
 
+Cache. Gets The Interaction Manager.
+
 ```csharp
 public static InteractionManager getInteractionManager { get; }
 ```
@@ -459,6 +554,8 @@ public static InteractionManager getInteractionManager { get; }
 [InteractionManager](./InteractionManager)<br>
 
 ### **getPartManager**
+
+Cache. Gets The Part Manager.
 
 ```csharp
 public static PartManager getPartManager { get; }
@@ -470,6 +567,8 @@ public static PartManager getPartManager { get; }
 
 ### **modapiGo**
 
+Represents the gameobject that holds the dev mode behaviour. gameobject is used to detect if game has been re-loaded/changed. used to inject mod api related stuff.
+
 ```csharp
 public static GameObject modapiGo { get; }
 ```
@@ -479,6 +578,8 @@ public static GameObject modapiGo { get; }
 GameObject<br>
 
 ### **loaded**
+
+Represents if ModAPI is Loaded or not.
 
 ```csharp
 public static bool loaded { get; }

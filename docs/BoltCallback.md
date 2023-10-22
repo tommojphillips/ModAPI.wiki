@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+Represents a callback for bolts.
+
 ```csharp
 public class BoltCallback : UnityEngine.MonoBehaviour
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Obj
 ## Properties
 
 ### **bolt**
+
+Represents the bolt that this callback is linked to.
 
 ```csharp
 public Bolt bolt { get; internal set; }
@@ -22,6 +26,8 @@ public Bolt bolt { get; internal set; }
 
 ### **boltSize**
 
+The bolt size for this callback.
+
 ```csharp
 public BoltSize boltSize { get; internal set; }
 ```
@@ -32,6 +38,8 @@ public BoltSize boltSize { get; internal set; }
 
 ### **highlighted**
 
+
+
 ```csharp
 public bool highlighted { get; set; }
 ```
@@ -41,6 +49,8 @@ public bool highlighted { get; set; }
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/Boolean)<br>
 
 ### **boltCheck**
+
+Represents the bolt check. checks if in the correct mode based on [BoltCallback.boltSize](./BoltCallback#boltsize) (if [BoltSize.hand](./BoltSize#hand) player would need to be in HandMode otherwise tool mode would be required) and that the player is holding the correct tool for the fastener.
 
 ```csharp
 public bool boltCheck { get; }
@@ -204,11 +214,15 @@ public void highlight(bool highlight)
 
 ### **onMouseExit**
 
+Represents the on bolt exit event.
+
 ```csharp
 public event Action<BoltCallback> onMouseExit;
 ```
 
 ### **onMouseEnter**
+
+Represents the on bolt enter event.
 
 ```csharp
 public event Action<BoltCallback> onMouseEnter;

@@ -2,6 +2,8 @@
 
 Namespace: TommoJProductions.ModApi.Interactions
 
+Represents a base interaction.
+
 ```csharp
 public abstract class Interaction : UnityEngine.MonoBehaviour
 ```
@@ -11,6 +13,8 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/Object) → Obj
 ## Properties
 
 ### **interactionString**
+
+Represents the string to use.
 
 ```csharp
 public string interactionString { get; }

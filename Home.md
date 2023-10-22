@@ -1,9 +1,9 @@
 ## Welcome to the Mod API wiki!
 
-- [Mod API Installation](../../tree/master#installation)
-- [Mod API Documentation](../Index)
-- [Matrix Layer Collision UI](https://github.com/tommojphillips/ModAPI/wiki/Matrix-Layer-Collision-UI)
-- [Getting Started](../Creating-a-Part)
+- [Mod API Installation](../tree/master#installation)
+- [Mod API Documentation](Index)
+- [Matrix Layer Collision UI](Matrix-Layer-Collision-UI)
+- [Getting Started](Creating-a-Part)
 
 ### Debugging with ModAPI
 

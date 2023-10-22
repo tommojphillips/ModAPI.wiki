@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # Satsuma
 
 Namespace: TommoJProductions.ModApi.GameDatabase
@@ -12,7 +21,15 @@ Represents the satsuma.
 public class Satsuma : DatabaseVehicle
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md) → [Satsuma](./tommojproductions.modapi.gamedatabase.satsuma.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle) → [Satsuma](./tommojproductions.modapi.gamedatabase.satsuma)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md) → [Satsuma](./tommojproductions.modapi.gamedatabase.satsuma.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -88,7 +105,16 @@ public Satsuma(GameObject vehicleReference)
 
 `vehicleReference` GameObject<br>
 the reference to the root of a vehicle.
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # PartSettings
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +21,15 @@ Represents settings for the part class.
 public class PartSettings
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSettings](./tommojproductions.modapi.attachable.partsettings)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -34,7 +51,15 @@ public AssembleType assembleType;
 
 ### **assemblyTypeJointSettings**
 
+<<<<<<< HEAD
 Represents '[AssembleType.joint](./tommojproductions.modapi.attachable.assembletype.md#joint)' settings.
+=======
+<<<<<<< HEAD
+Represents '[AssembleType.joint](./tommojproductions.modapi.attachable.assembletype#joint)' settings.
+=======
+Represents '[AssembleType.joint](./tommojproductions.modapi.attachable.assembletype.md#joint)' settings.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public AssemblyTypeJointSettings assemblyTypeJointSettings;
@@ -58,7 +83,15 @@ public LayerMasks notInstalledPartToLayer;
 
 ### **setPositionRotationOnInitialisePart**
 
+<<<<<<< HEAD
 Represents if [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./tommojproductions.modapi.attachable.part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt) will set pos and rot of part if NOT installed.
+=======
+<<<<<<< HEAD
+Represents if [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./tommojproductions.modapi.attachable.part#initpartpartsaveinfo-triggerdata-partsettings-bolt) will set pos and rot of part if NOT installed.
+=======
+Represents if [Part.initPart(PartSaveInfo, TriggerData, PartSettings, Bolt[])](./tommojproductions.modapi.attachable.part.md#initpartpartsaveinfo-triggerdata-partsettings-bolt) will set pos and rot of part if NOT installed.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public bool setPositionRotationOnInitialisePart;
@@ -132,9 +165,21 @@ public PartSettings(PartSettings s)
 
 #### Parameters
 
+<<<<<<< HEAD
 `s` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+=======
+<<<<<<< HEAD
+`s` [PartSettings](./tommojproductions.modapi.attachable.partsettings)<br>
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 The Setting instance to rep.
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+`s` [PartSettings](./tommojproductions.modapi.attachable.partsettings.md)<br>
+The Setting instance to rep.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

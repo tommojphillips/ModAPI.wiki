@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # DatabaseVehicles
 
 Namespace: TommoJProductions.ModApi.GameDatabase
@@ -12,7 +21,15 @@ Represents all vehicles in the game.
 public class DatabaseVehicles
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DatabaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Properties
 
@@ -26,7 +43,15 @@ public Satsuma satsuma { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Satsuma](./tommojproductions.modapi.gamedatabase.satsuma.md)<br>
+=======
+<<<<<<< HEAD
+[Satsuma](./tommojproductions.modapi.gamedatabase.satsuma)<br>
+=======
+[Satsuma](./tommojproductions.modapi.gamedatabase.satsuma.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **jonnez**
 
@@ -38,7 +63,15 @@ public DatabaseVehicle jonnez { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+=======
+<<<<<<< HEAD
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle)<br>
+=======
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **kekmet**
 
@@ -50,7 +83,15 @@ public DatabaseVehicle kekmet { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+=======
+<<<<<<< HEAD
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle)<br>
+=======
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **hayosiko**
 
@@ -62,7 +103,15 @@ public DatabaseVehicle hayosiko { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+=======
+<<<<<<< HEAD
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle)<br>
+=======
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **ruscko**
 
@@ -74,7 +123,15 @@ public DatabaseVehicle ruscko { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+=======
+<<<<<<< HEAD
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle)<br>
+=======
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **ferndale**
 
@@ -86,7 +143,15 @@ public DatabaseVehicle ferndale { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+=======
+<<<<<<< HEAD
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle)<br>
+=======
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **combine**
 
@@ -98,7 +163,15 @@ public DatabaseVehicle combine { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+=======
+<<<<<<< HEAD
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle)<br>
+=======
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **gifu**
 
@@ -110,7 +183,15 @@ public DatabaseVehicle gifu { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+=======
+<<<<<<< HEAD
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle)<br>
+=======
+[DatabaseVehicle](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **databaseVehicles**
 
@@ -122,7 +203,15 @@ public DatabaseVehicle[] databaseVehicles { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DatabaseVehicle[]](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+=======
+<<<<<<< HEAD
+[DatabaseVehicle[]](./tommojproductions.modapi.gamedatabase.databasevehicle)<br>
+=======
+[DatabaseVehicle[]](./tommojproductions.modapi.gamedatabase.databasevehicle.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Constructors
 
@@ -136,12 +225,29 @@ public DatabaseVehicles()
 
 ### **refreshVehicles()**
 
+<<<<<<< HEAD
 Refreshes data base vehicles. next call to [DatabaseVehicles.databaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md#databasevehicles) will refresh array.
+=======
+<<<<<<< HEAD
+Refreshes data base vehicles. next call to [DatabaseVehicles.databaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles#databasevehicles) will refresh array.
+=======
+Refreshes data base vehicles. next call to [DatabaseVehicles.databaseVehicles](./tommojproductions.modapi.gamedatabase.databasevehicles.md#databasevehicles) will refresh array.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public void refreshVehicles()
 ```
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

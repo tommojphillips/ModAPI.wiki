@@ -1,18 +1,43 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # CardboardBox
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+<<<<<<< HEAD
 Represents The Cardboard Box ([Package](./tommojproductions.modapi.attachable.package.md)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
+=======
+<<<<<<< HEAD
+Represents The Cardboard Box ([Package](./tommojproductions.modapi.attachable.package)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
+=======
+Represents The Cardboard Box ([Package](./tommojproductions.modapi.attachable.package.md)). Can hold multiple parts. Can be unpacked. Press the use button while looking at the package to open it.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public class CardboardBox : Package
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md) → [CardboardBox](./tommojproductions.modapi.attachable.cardboardbox.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package) → [CardboardBox](./tommojproductions.modapi.attachable.cardboardbox)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md) → [CardboardBox](./tommojproductions.modapi.attachable.cardboardbox.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Properties
 
@@ -62,7 +87,15 @@ public CardboardBoxBehaviour behaviour { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour.md)<br>
+=======
+<<<<<<< HEAD
+[CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour)<br>
+=======
+[CardboardBoxBehaviour](./tommojproductions.modapi.attachable.cardboardboxbehaviour.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **packagePrefab**
 
@@ -122,7 +155,15 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+=======
+<<<<<<< HEAD
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **packageRigidBody**
 
@@ -203,7 +244,15 @@ public CardboardBox(PackageSettings packageSettings)
 
 #### Parameters
 
+<<<<<<< HEAD
 `packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+=======
+<<<<<<< HEAD
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Methods
 
@@ -239,7 +288,16 @@ public void createPackage(GameObject[] objects)
 #### Parameters
 
 `objects` GameObject[]<br>
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

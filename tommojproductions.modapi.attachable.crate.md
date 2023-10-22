@@ -1,18 +1,43 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # Crate
 
 Namespace: TommoJProductions.ModApi.Attachable
 
+<<<<<<< HEAD
 Represents The Crate ([Package](./tommojproductions.modapi.attachable.package.md)). Can hold multiple parts. Can be unpacked. Use the Digging Bar to pry open the crate!
+=======
+<<<<<<< HEAD
+Represents The Crate ([Package](./tommojproductions.modapi.attachable.package)). Can hold multiple parts. Can be unpacked. Use the Digging Bar to pry open the crate!
+=======
+Represents The Crate ([Package](./tommojproductions.modapi.attachable.package.md)). Can hold multiple parts. Can be unpacked. Use the Digging Bar to pry open the crate!
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public class Crate : Package
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md) → [Crate](./tommojproductions.modapi.attachable.crate.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package) → [Crate](./tommojproductions.modapi.attachable.crate)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md) → [Crate](./tommojproductions.modapi.attachable.crate.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -84,7 +109,15 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+=======
+<<<<<<< HEAD
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **packageRigidBody**
 
@@ -165,7 +198,15 @@ public Crate(PackageSettings packageSettings)
 
 #### Parameters
 
+<<<<<<< HEAD
 `packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+=======
+<<<<<<< HEAD
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Methods
 
@@ -189,7 +230,16 @@ public void createPackage(GameObject[] objects)
 
 `objects` GameObject[]<br>
 The gameobjects to pack inside.
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

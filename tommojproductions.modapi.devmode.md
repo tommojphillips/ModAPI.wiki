@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # DevMode
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +21,15 @@ Represents debug behaviour for mod api.
 public class DevMode : UnityEngine.MonoBehaviour
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./tommojproductions.modapi.devmode.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./tommojproductions.modapi.devmode)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [DevMode](./tommojproductions.modapi.devmode.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Properties
 
@@ -114,7 +131,15 @@ internal void setInspectionPart(Part part)
 
 #### Parameters
 
+<<<<<<< HEAD
 `part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+=======
+<<<<<<< HEAD
+`part` [Part](./tommojproductions.modapi.attachable.part)<br>
+=======
+`part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **setInspectionBolt(Bolt)**
 
@@ -124,8 +149,19 @@ internal void setInspectionBolt(Bolt bolt)
 
 #### Parameters
 
+<<<<<<< HEAD
 `bolt` [Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+=======
+<<<<<<< HEAD
+`bolt` [Bolt](./tommojproductions.modapi.attachable.bolt)<br>
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+`bolt` [Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # OnUpdateCallback
 
 Namespace: TommoJProductions.ModApi.PlaymakerExtentions
@@ -12,7 +21,15 @@ Represents the on update fsm state action callback.
 public class OnUpdateCallback : FsmStateActionCallback, HutongGames.PlayMaker.IFsmStateAction
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md) → [OnUpdateCallback](./tommojproductions.modapi.playmakerextentions.onupdatecallback.md)<br>
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback) → [OnUpdateCallback](./tommojproductions.modapi.playmakerextentions.onupdatecallback)<br>
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md) → [OnUpdateCallback](./tommojproductions.modapi.playmakerextentions.onupdatecallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 Implements IFsmStateAction
 
 ## Fields
@@ -53,7 +70,15 @@ public CallbackType callbackType { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+=======
+<<<<<<< HEAD
+[CallbackType](./tommojproductions.modapi.callbacktype)<br>
+=======
+[CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **Name**
 
@@ -206,7 +231,16 @@ The func to invoke.
 ```csharp
 public event Func<bool> inInvokeAction;
 ```
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

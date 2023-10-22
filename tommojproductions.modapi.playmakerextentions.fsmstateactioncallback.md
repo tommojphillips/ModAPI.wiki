@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # FsmStateActionCallback
 
 Namespace: TommoJProductions.ModApi.PlaymakerExtentions
@@ -12,7 +21,15 @@ Namespace: TommoJProductions.ModApi.PlaymakerExtentions
 public abstract class FsmStateActionCallback : HutongGames.PlayMaker.FsmStateAction, HutongGames.PlayMaker.IFsmStateAction
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback)<br>
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → FsmStateAction → [FsmStateActionCallback](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 Implements IFsmStateAction
 
 ## Fields
@@ -53,7 +70,15 @@ public abstract CallbackType callbackType { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+=======
+<<<<<<< HEAD
+[CallbackType](./tommojproductions.modapi.callbacktype)<br>
+=======
+[CallbackType](./tommojproductions.modapi.callbacktype.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **Name**
 
@@ -183,7 +208,15 @@ call action every frame?
 
 ### **invokeAction()**
 
+<<<<<<< HEAD
 exposes the event [FsmStateActionCallback.onInvokeAction](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md#oninvokeaction)
+=======
+<<<<<<< HEAD
+exposes the event [FsmStateActionCallback.onInvokeAction](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback#oninvokeaction)
+=======
+exposes the event [FsmStateActionCallback.onInvokeAction](./tommojproductions.modapi.playmakerextentions.fsmstateactioncallback.md#oninvokeaction)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 protected void invokeAction()
@@ -218,7 +251,16 @@ The func to invoke.
 ```csharp
 public event Func<bool> inInvokeAction;
 ```
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

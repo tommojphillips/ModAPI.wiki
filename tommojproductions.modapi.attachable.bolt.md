@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # Bolt
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +21,15 @@ The Base Bolt. All basic bolt function of a bolt. Overridable.
 public class Bolt
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -52,7 +69,15 @@ public BoltSettings settings { get; protected set; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+=======
+<<<<<<< HEAD
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+=======
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **wait**
 
@@ -209,7 +234,15 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+=======
+<<<<<<< HEAD
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+=======
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **routine**
 
@@ -241,7 +274,15 @@ public Bolt(BoltSettings settings, Vector3 position, Vector3 eulerAngles)
 
 #### Parameters
 
+<<<<<<< HEAD
 `settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+=======
+<<<<<<< HEAD
+`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+=======
+`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -263,7 +304,15 @@ public Bolt(int tightness, BoltSettings settings, Vector3 position, Vector3 eule
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 The the tightness of the bolt.
 
+<<<<<<< HEAD
 `settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+=======
+<<<<<<< HEAD
+`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+=======
+`settings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -305,7 +354,15 @@ The bolt logic. runs continuously while looking at the bolt. Stops every bolt fr
 
 #### Parameters
 
+<<<<<<< HEAD
 `bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+=======
+<<<<<<< HEAD
+`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+=======
+`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 The callback that invoked this.
 
 #### Returns
@@ -343,7 +400,15 @@ public void init(int tightness, BoltSettings baseSettings, Vector3 position, Vec
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 The tightness of the bolt.
 
+<<<<<<< HEAD
 `baseSettings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+=======
+<<<<<<< HEAD
+`baseSettings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+=======
+`baseSettings` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the bolt settings.
 
 `position` Vector3<br>
@@ -433,7 +498,15 @@ Set enabled or not
 
 ### **bcb_mouseEnter(BoltCallback)**
 
+<<<<<<< HEAD
 On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt.md#routine) to that coroutine.
+=======
+<<<<<<< HEAD
+On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt#routine) to that coroutine.
+=======
+On mouse enter. Starts the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt.md#routine) to that coroutine.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public void bcb_mouseEnter(BoltCallback bcb)
@@ -441,12 +514,28 @@ public void bcb_mouseEnter(BoltCallback bcb)
 
 #### Parameters
 
+<<<<<<< HEAD
 `bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+=======
+<<<<<<< HEAD
+`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+=======
+`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 The callback that invoked the bolt mouse enter event.
 
 ### **bcb_mouseExit(BoltCallback)**
 
+<<<<<<< HEAD
 On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt.md#routine) to .
+=======
+<<<<<<< HEAD
+On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt#routine) to .
+=======
+On mouse exit. Stops the bolt coroutine and sets [Bolt.routine](./tommojproductions.modapi.attachable.bolt.md#routine) to .
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public void bcb_mouseExit(BoltCallback bcb)
@@ -454,12 +543,28 @@ public void bcb_mouseExit(BoltCallback bcb)
 
 #### Parameters
 
+<<<<<<< HEAD
 `bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+=======
+<<<<<<< HEAD
+`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+=======
+`bcb` [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 The callback that invoked the mouse exit event.
 
 ### **invokeOnScrew()**
 
+<<<<<<< HEAD
 Invokes the [Bolt.onScrew](./tommojproductions.modapi.attachable.bolt.md#onscrew) event.
+=======
+<<<<<<< HEAD
+Invokes the [Bolt.onScrew](./tommojproductions.modapi.attachable.bolt#onscrew) event.
+=======
+Invokes the [Bolt.onScrew](./tommojproductions.modapi.attachable.bolt.md#onscrew) event.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public void invokeOnScrew()
@@ -467,7 +572,15 @@ public void invokeOnScrew()
 
 ### **invokeOnTight()**
 
+<<<<<<< HEAD
 Invokes the [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight) event.
+=======
+<<<<<<< HEAD
+Invokes the [Bolt.onTight](./tommojproductions.modapi.attachable.bolt#ontight) event.
+=======
+Invokes the [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight) event.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public void invokeOnTight()
@@ -475,7 +588,15 @@ public void invokeOnTight()
 
 ### **invokeOnLoose()**
 
+<<<<<<< HEAD
 Invokes the [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose) event.
+=======
+<<<<<<< HEAD
+Invokes the [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt#onloose) event.
+=======
+Invokes the [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose) event.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public void invokeOnLoose()
@@ -483,7 +604,15 @@ public void invokeOnLoose()
 
 ### **invokeOutTight()**
 
+<<<<<<< HEAD
 Invokes the [Bolt.outTight](./tommojproductions.modapi.attachable.bolt.md#outtight) event.
+=======
+<<<<<<< HEAD
+Invokes the [Bolt.outTight](./tommojproductions.modapi.attachable.bolt#outtight) event.
+=======
+Invokes the [Bolt.outTight](./tommojproductions.modapi.attachable.bolt.md#outtight) event.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public void invokeOutTight()
@@ -491,7 +620,15 @@ public void invokeOutTight()
 
 ### **invokeOutLoose()**
 
+<<<<<<< HEAD
 Invokes the [Bolt.outLoose](./tommojproductions.modapi.attachable.bolt.md#outloose) event.
+=======
+<<<<<<< HEAD
+Invokes the [Bolt.outLoose](./tommojproductions.modapi.attachable.bolt#outloose) event.
+=======
+Invokes the [Bolt.outLoose](./tommojproductions.modapi.attachable.bolt.md#outloose) event.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public void invokeOutLoose()
@@ -507,7 +644,15 @@ public static bool validateBolts(Bolt[] bolts)
 
 #### Parameters
 
+<<<<<<< HEAD
 `bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+=======
+<<<<<<< HEAD
+`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt)<br>
+=======
+`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 #### Returns
 
@@ -529,7 +674,15 @@ public static Int32[] getBoltSaveInfo(Bolt[] bolts, bool hasBolts)
 
 #### Parameters
 
+<<<<<<< HEAD
 `bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+=======
+<<<<<<< HEAD
+`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt)<br>
+=======
+`bolts` [Bolt[]](./tommojproductions.modapi.attachable.bolt.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 `hasBolts` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
@@ -542,7 +695,15 @@ All tightness values in an int array.
 
 ### **onScrew**
 
+<<<<<<< HEAD
 Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+=======
+<<<<<<< HEAD
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt#ontight).
+=======
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public event Action onScrew;
@@ -579,7 +740,16 @@ Represents the out loose event. occurs when this bolt was loose but was screw in
 ```csharp
 public event Action outLoose;
 ```
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # ModClient
 
 Namespace: TommoJProductions.ModApi
@@ -14,7 +23,15 @@ Caches references for interacting with My Summer Car and PlayMaker. via Lazy Ini
 public class ModClient
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ModClient](./tommojproductions.modapi.modclient.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ModClient](./tommojproductions.modapi.modclient)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ModClient](./tommojproductions.modapi.modclient.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -30,7 +47,15 @@ public static string VERSION;
 
 ### **instance**
 
+<<<<<<< HEAD
 Gets the current [ModClient](./tommojproductions.modapi.modclient.md) instance.
+=======
+<<<<<<< HEAD
+Gets the current [ModClient](./tommojproductions.modapi.modclient) instance.
+=======
+Gets the current [ModClient](./tommojproductions.modapi.modclient.md) instance.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public static ModClient instance { get; }
@@ -38,7 +63,15 @@ public static ModClient instance { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [ModClient](./tommojproductions.modapi.modclient.md)<br>
+=======
+<<<<<<< HEAD
+[ModClient](./tommojproductions.modapi.modclient)<br>
+=======
+[ModClient](./tommojproductions.modapi.modclient.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **assembleAudio**
 
@@ -242,7 +275,15 @@ public static PlayerMode getMode { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [PlayerMode](./tommojproductions.modapi.playermode.md)<br>
+=======
+<<<<<<< HEAD
+[PlayerMode](./tommojproductions.modapi.playermode)<br>
+=======
+[PlayerMode](./tommojproductions.modapi.playermode.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **loadedParts**
 
@@ -307,7 +348,15 @@ FsmGameObject<br>
 
 ### **isInHandMode**
 
+<<<<<<< HEAD
 Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./tommojproductions.modapi.modclient.md#gethandpickupfsm).Active.
+=======
+<<<<<<< HEAD
+Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./tommojproductions.modapi.modclient#gethandpickupfsm).Active.
+=======
+Cache. Returns true if in hand mode. determines state by [ModClient.getHandPickUpFsm](./tommojproductions.modapi.modclient.md#gethandpickupfsm).Active.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public static bool isInHandMode { get; }
@@ -355,7 +404,15 @@ public static string getModsFolder { get; }
 
 ### **getToolWrenchSize_boltSize**
 
+<<<<<<< HEAD
 Cache. gets the currently used wrench size casted to a [BoltSize](./tommojproductions.modapi.attachable.boltsize.md)
+=======
+<<<<<<< HEAD
+Cache. gets the currently used wrench size casted to a [BoltSize](./tommojproductions.modapi.attachable.boltsize)
+=======
+Cache. gets the currently used wrench size casted to a [BoltSize](./tommojproductions.modapi.attachable.boltsize.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public static BoltSize getToolWrenchSize_boltSize { get; }
@@ -363,7 +420,15 @@ public static BoltSize getToolWrenchSize_boltSize { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltSize](./tommojproductions.modapi.attachable.boltsize.md)<br>
+=======
+<<<<<<< HEAD
+[BoltSize](./tommojproductions.modapi.attachable.boltsize)<br>
+=======
+[BoltSize](./tommojproductions.modapi.attachable.boltsize.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **getToolWrenchSize_float**
 
@@ -519,7 +584,15 @@ public static DevMode devModeBehaviour { get; internal set; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [DevMode](./tommojproductions.modapi.devmode.md)<br>
+=======
+<<<<<<< HEAD
+[DevMode](./tommojproductions.modapi.devmode)<br>
+=======
+[DevMode](./tommojproductions.modapi.devmode.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **levelManager**
 
@@ -531,7 +604,15 @@ public static LevelManager levelManager { get; internal set; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [LevelManager](./tommojproductions.modapi.levelmanager.md)<br>
+=======
+<<<<<<< HEAD
+[LevelManager](./tommojproductions.modapi.levelmanager)<br>
+=======
+[LevelManager](./tommojproductions.modapi.levelmanager.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **getBoltManager**
 
@@ -543,7 +624,15 @@ public static BoltManager getBoltManager { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltManager](./tommojproductions.modapi.attachable.boltmanager.md)<br>
+=======
+<<<<<<< HEAD
+[BoltManager](./tommojproductions.modapi.attachable.boltmanager)<br>
+=======
+[BoltManager](./tommojproductions.modapi.attachable.boltmanager.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **getInteractionManager**
 
@@ -555,7 +644,15 @@ public static InteractionManager getInteractionManager { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [InteractionManager](./tommojproductions.modapi.interactions.interactionmanager.md)<br>
+=======
+<<<<<<< HEAD
+[InteractionManager](./tommojproductions.modapi.interactions.interactionmanager)<br>
+=======
+[InteractionManager](./tommojproductions.modapi.interactions.interactionmanager.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **getPartManager**
 
@@ -567,7 +664,15 @@ public static PartManager getPartManager { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [PartManager](./tommojproductions.modapi.attachable.partmanager.md)<br>
+=======
+<<<<<<< HEAD
+[PartManager](./tommojproductions.modapi.attachable.partmanager)<br>
+=======
+[PartManager](./tommojproductions.modapi.attachable.partmanager.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **modapiGo**
 
@@ -711,7 +816,15 @@ the reference of the property to draw.
 
 ### **guiInteract(String, GuiInteractSymbol)**
 
+<<<<<<< HEAD
 Displays Interaction text and an optional symbol. Use [ModClient.guiInteractReset()](./tommojproductions.modapi.modclient.md#guiinteractreset) to reset the gui.
+=======
+<<<<<<< HEAD
+Displays Interaction text and an optional symbol. Use [ModClient.guiInteractReset()](./tommojproductions.modapi.modclient#guiinteractreset) to reset the gui.
+=======
+Displays Interaction text and an optional symbol. Use [ModClient.guiInteractReset()](./tommojproductions.modapi.modclient.md#guiinteractreset) to reset the gui.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public static void guiInteract(string text, GuiInteractSymbol guiInteractSymbol)
@@ -722,7 +835,15 @@ public static void guiInteract(string text, GuiInteractSymbol guiInteractSymbol)
 `text` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 The text to display.
 
+<<<<<<< HEAD
 `guiInteractSymbol` [GuiInteractSymbol](./tommojproductions.modapi.guiinteractsymbol.md)<br>
+=======
+<<<<<<< HEAD
+`guiInteractSymbol` [GuiInteractSymbol](./tommojproductions.modapi.guiinteractsymbol)<br>
+=======
+`guiInteractSymbol` [GuiInteractSymbol](./tommojproductions.modapi.guiinteractsymbol.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 Whether or not to display a symbol.
 
 ### **guiInteractReset()**
@@ -757,7 +878,15 @@ public static int getMask(LayerMasks[] masks)
 
 #### Parameters
 
+<<<<<<< HEAD
 `masks` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+=======
+<<<<<<< HEAD
+`masks` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+=======
+`masks` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 layermasks
 
 #### Returns
@@ -779,7 +908,15 @@ the type of behaviour to raycast for.
 
 #### Parameters
 
+<<<<<<< HEAD
 `layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+=======
+<<<<<<< HEAD
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+=======
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -805,7 +942,15 @@ the type of behaviour to raycast for.
 `centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 if true. uses the center of the screen regardless where the mouse is.
 
+<<<<<<< HEAD
 `layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+=======
+<<<<<<< HEAD
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+=======
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -831,7 +976,15 @@ the type of behaviour to raycast for.
 `maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
 the max distance of the ray.
 
+<<<<<<< HEAD
 `layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+=======
+<<<<<<< HEAD
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+=======
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -860,7 +1013,15 @@ if true. uses the center of the screen regardless where the mouse is.
 `maxDistance` [Single](https://docs.microsoft.com/en-us/dotnet/api/system.single)<br>
 the max distance of the ray.
 
+<<<<<<< HEAD
 `layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+=======
+<<<<<<< HEAD
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+=======
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -870,7 +1031,15 @@ the instance of  if found. if not returns null.
 
 ### **raycast(RaycastHit&, Single, Boolean, LayerMasks[])**
 
+<<<<<<< HEAD
 raycasts. uses cached player camera (see: [ModClient.getPlayerCamera](./tommojproductions.modapi.modclient.md#getplayercamera)) for improved performace. mod developers using ModAPI are recommended to use this instead of their own  calls.
+=======
+<<<<<<< HEAD
+raycasts. uses cached player camera (see: [ModClient.getPlayerCamera](./tommojproductions.modapi.modclient#getplayercamera)) for improved performace. mod developers using ModAPI are recommended to use this instead of their own  calls.
+=======
+raycasts. uses cached player camera (see: [ModClient.getPlayerCamera](./tommojproductions.modapi.modclient.md#getplayercamera)) for improved performace. mod developers using ModAPI are recommended to use this instead of their own  calls.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public static bool raycast(RaycastHit& raycastHit, float maxDistance, bool centerOfScreen, LayerMasks[] layers)
@@ -887,7 +1056,15 @@ the max distance of the ray.
 `centerOfScreen` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 if true. uses the center of the screen regardless where the mouse is.
 
+<<<<<<< HEAD
 `layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+=======
+<<<<<<< HEAD
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks)<br>
+=======
+`layers` [LayerMasks[]](./tommojproductions.modapi.layermasks.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the layers to raycast on. Note: if nothing is passed, raycasts on all layers.
 
 #### Returns
@@ -923,7 +1100,15 @@ internal static void setModApiGo(GameObject gameObject)
 
 ### **refreshCache()**
 
+<<<<<<< HEAD
 sets  to null. thus next call to [ModClient.instance](./tommojproductions.modapi.modclient.md#instance) will create a new instance.
+=======
+<<<<<<< HEAD
+sets  to null. thus next call to [ModClient.instance](./tommojproductions.modapi.modclient#instance) will create a new instance.
+=======
+sets  to null. thus next call to [ModClient.instance](./tommojproductions.modapi.modclient.md#instance) will create a new instance.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 internal static void refreshCache()
@@ -1147,7 +1332,15 @@ public static void drawGamePartInfo(GamePart gp)
 
 #### Parameters
 
+<<<<<<< HEAD
 `gp` [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md)<br>
+=======
+<<<<<<< HEAD
+`gp` [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart)<br>
+=======
+`gp` [GamePart](./tommojproductions.modapi.gamedatabase.gameparts.gamepart.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **drawPropertyVector3(String, Vector3&)**
 
@@ -1454,7 +1647,16 @@ max length of textfield (number of letters.)
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 if  has changed.
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

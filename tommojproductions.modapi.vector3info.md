@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # Vector3Info
 
 Namespace: TommoJProductions.ModApi
@@ -12,7 +21,15 @@ Represents a only x, y, z from a Vector3
 public class Vector3Info
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Vector3Info](./tommojproductions.modapi.vector3info.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Vector3Info](./tommojproductions.modapi.vector3info)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Vector3Info](./tommojproductions.modapi.vector3info.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Properties
 
@@ -107,7 +124,15 @@ the vector3 to convert.
 
 #### Returns
 
+<<<<<<< HEAD
 [Vector3Info](./tommojproductions.modapi.vector3info.md)<br>
+=======
+<<<<<<< HEAD
+[Vector3Info](./tommojproductions.modapi.vector3info)<br>
+=======
+[Vector3Info](./tommojproductions.modapi.vector3info.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 new instance Vector3Info
 
 ### **Equals(Object)**
@@ -138,7 +163,16 @@ public int GetHashCode()
 #### Returns
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # TriggerSaveInfo
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +21,15 @@ Represents trigger save info.
 public class TriggerSaveInfo
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Properties
 
@@ -48,13 +65,32 @@ public static TriggerSaveInfo copy(TriggerSaveInfo save)
 
 #### Parameters
 
+<<<<<<< HEAD
 `save` [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)<br>
+=======
+<<<<<<< HEAD
+`save` [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo)<br>
+=======
+`save` [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 The save info to replicate
 
 #### Returns
 
+<<<<<<< HEAD
 [TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)<br>
+=======
+<<<<<<< HEAD
+[TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo)<br>
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+[TriggerSaveInfo](./tommojproductions.modapi.attachable.triggersaveinfo.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

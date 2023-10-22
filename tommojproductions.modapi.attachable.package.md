@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # Package
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +21,15 @@ Represents a package that can hold multiple parts. Can be unpacked.
 public abstract class Package
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Package](./tommojproductions.modapi.attachable.package.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Properties
 
@@ -74,7 +91,15 @@ public PackageSettings settings { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+=======
+<<<<<<< HEAD
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+[PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **packageRigidBody**
 
@@ -155,7 +180,15 @@ public Package(PackageSettings packageSettings)
 
 #### Parameters
 
+<<<<<<< HEAD
 `packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+=======
+<<<<<<< HEAD
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings)<br>
+=======
+`packageSettings` [PackageSettings](./tommojproductions.modapi.attachable.packagesettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Methods
 
@@ -199,7 +232,16 @@ Opens the package.
 ```csharp
 public abstract void openPackage()
 ```
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

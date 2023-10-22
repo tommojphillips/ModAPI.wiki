@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # BoltSettings
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +21,15 @@ Represents bolt settings eg =&gt; the size of ther bolt.
 public class BoltSettings : BaseBoltSettings
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings.md) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [BaseBoltSettings](./tommojproductions.modapi.attachable.baseboltsettings.md) → [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -42,7 +59,15 @@ public bool canUseRachet;
 
 ### **posStep**
 
+<<<<<<< HEAD
 Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings.md#posdirection). when un/tightening)
+=======
+<<<<<<< HEAD
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings#posdirection). when un/tightening)
+=======
+Represents the position step. (how quick the position of the bolt moves in [BoltSettings.posDirection](./tommojproductions.modapi.attachable.boltsettings.md#posdirection). when un/tightening)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public float posStep;
@@ -124,7 +149,15 @@ public BoltSettings(BoltSettings s)
 
 #### Parameters
 
+<<<<<<< HEAD
 `s` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+=======
+<<<<<<< HEAD
+`s` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+=======
+`s` [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the instance of bolt settings to copy.
 
 ## Methods
@@ -139,9 +172,21 @@ public BoltSettings copy()
 
 #### Returns
 
+<<<<<<< HEAD
 [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+=======
+<<<<<<< HEAD
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 A new instance with the same values
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
+A new instance with the same values
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

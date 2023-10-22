@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # TriggerCallback
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +21,15 @@ Represents call back for triggers.
 public class TriggerCallback : UnityEngine.MonoBehaviour
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [TriggerCallback](./tommojproductions.modapi.attachable.triggercallback.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [TriggerCallback](./tommojproductions.modapi.attachable.triggercallback)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [TriggerCallback](./tommojproductions.modapi.attachable.triggercallback.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -36,7 +53,15 @@ public Part part { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Part](./tommojproductions.modapi.attachable.part.md)<br>
+=======
+<<<<<<< HEAD
+[Part](./tommojproductions.modapi.attachable.part)<br>
+=======
+[Part](./tommojproductions.modapi.attachable.part.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **trigger**
 
@@ -48,7 +73,15 @@ public Trigger trigger { get; internal set; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+=======
+<<<<<<< HEAD
+[Trigger](./tommojproductions.modapi.attachable.trigger)<br>
+=======
+[Trigger](./tommojproductions.modapi.attachable.trigger.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **useGUILayout**
 
@@ -148,11 +181,25 @@ internal void setPart(Part part)
 
 #### Parameters
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+`part` [Part](./tommojproductions.modapi.attachable.part)<br>
+
+### **triggerCheck(Collider, Part&)**
+
+checks all parts that have this trigger to see if  is a [Part](./tommojproductions.modapi.attachable.part) and that it can be installed to this trigger.
+=======
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 `part` [Part](./tommojproductions.modapi.attachable.part.md)<br>
 
 ### **triggerCheck(Collider, Part&)**
 
 checks all parts that have this trigger to see if  is a [Part](./tommojproductions.modapi.attachable.part.md) and that it can be installed to this trigger.
+<<<<<<< HEAD
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 protected bool triggerCheck(Collider col, Part& part)
@@ -163,8 +210,18 @@ protected bool triggerCheck(Collider col, Part& part)
 `col` Collider<br>
 The collider that was in the trigger.
 
+<<<<<<< HEAD
 `part` [Part&](./tommojproductions.modapi.attachable.part&.md)<br>
 the [Part](./tommojproductions.modapi.attachable.part.md) that was in the trigger, null if  wasn't a [Part](./tommojproductions.modapi.attachable.part.md) or if the part can't be installed to this trigger.
+=======
+<<<<<<< HEAD
+`part` [Part&](./tommojproductions.modapi.attachable.part&)<br>
+the [Part](./tommojproductions.modapi.attachable.part) that was in the trigger, null if  wasn't a [Part](./tommojproductions.modapi.attachable.part) or if the part can't be installed to this trigger.
+=======
+`part` [Part&](./tommojproductions.modapi.attachable.part&.md)<br>
+the [Part](./tommojproductions.modapi.attachable.part.md) that was in the trigger, null if  wasn't a [Part](./tommojproductions.modapi.attachable.part.md) or if the part can't be installed to this trigger.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 #### Returns
 
@@ -213,7 +270,16 @@ Represents the on trigger enter event.
 ```csharp
 public event Action<Part, Trigger> onTriggerEnter;
 ```
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

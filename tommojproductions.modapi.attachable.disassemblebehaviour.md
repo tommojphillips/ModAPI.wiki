@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # DisassembleBehaviour
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -10,7 +19,15 @@ Namespace: TommoJProductions.ModApi.Attachable
 public class DisassembleBehaviour : TommoJProductions.ModApi.Interactions.InteractionRaycast
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./tommojproductions.modapi.interactions.interaction.md) → [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast.md) → [DisassembleBehaviour](./tommojproductions.modapi.attachable.disassemblebehaviour.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./tommojproductions.modapi.interactions.interaction) → [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast) → [DisassembleBehaviour](./tommojproductions.modapi.attachable.disassemblebehaviour)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → Object → Component → Behaviour → MonoBehaviour → [Interaction](./tommojproductions.modapi.interactions.interaction.md) → [InteractionRaycast](./tommojproductions.modapi.interactions.interactionraycast.md) → [DisassembleBehaviour](./tommojproductions.modapi.attachable.disassemblebehaviour.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -163,7 +180,15 @@ public void onInteractionExit()
 ### **colliderCheck()**
 
 Checks if the player is looking at a collider. (eg =&gt; parts collider). used for disassemble logic.
+<<<<<<< HEAD
  if [PartSettings.disassembleCollider](./tommojproductions.modapi.attachable.partsettings.md#disassemblecollider) does not equal , uses that collider, otherwise uses the parts collider.
+=======
+<<<<<<< HEAD
+ if [PartSettings.disassembleCollider](./tommojproductions.modapi.attachable.partsettings#disassemblecollider) does not equal , uses that collider, otherwise uses the parts collider.
+=======
+ if [PartSettings.disassembleCollider](./tommojproductions.modapi.attachable.partsettings.md#disassemblecollider) does not equal , uses that collider, otherwise uses the parts collider.
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 protected bool colliderCheck()
@@ -172,7 +197,16 @@ protected bool colliderCheck()
 #### Returns
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

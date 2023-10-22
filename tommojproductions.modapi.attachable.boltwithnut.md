@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # BoltWithNut
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -12,7 +21,15 @@ Namespace: TommoJProductions.ModApi.Attachable
 public class BoltWithNut : Bolt
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md) → [BoltWithNut](./tommojproductions.modapi.attachable.boltwithnut.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt) → [BoltWithNut](./tommojproductions.modapi.attachable.boltwithnut)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md) → [BoltWithNut](./tommojproductions.modapi.attachable.boltwithnut.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -36,7 +53,15 @@ public Bolt nut { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+=======
+<<<<<<< HEAD
+[Bolt](./tommojproductions.modapi.attachable.bolt)<br>
+=======
+[Bolt](./tommojproductions.modapi.attachable.bolt.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **settings**
 
@@ -48,11 +73,25 @@ public BoltSettings settings { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+
+### **boltWithNutSettings**
+
+Bolt with Nut specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings).
+=======
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
 
 ### **boltWithNutSettings**
 
 Bolt with Nut specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md).
+<<<<<<< HEAD
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public BoltWithNutSettings boltWithNutSettings { get; }
@@ -60,7 +99,15 @@ public BoltWithNutSettings boltWithNutSettings { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+=======
+<<<<<<< HEAD
+[BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+=======
+[BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **tightness**
 
@@ -217,7 +264,15 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+=======
+<<<<<<< HEAD
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+=======
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **routine**
 
@@ -243,7 +298,15 @@ public BoltWithNut(BoltWithNutSettings settings, Vector3 position, Vector3 euler
 
 #### Parameters
 
+<<<<<<< HEAD
 `settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+=======
+<<<<<<< HEAD
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+=======
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -265,7 +328,15 @@ public BoltWithNut(int tightness, BoltWithNutSettings settings, Vector3 position
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 The the tightness of the bolt.
 
+<<<<<<< HEAD
 `settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+=======
+<<<<<<< HEAD
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+=======
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -284,7 +355,15 @@ public BoltWithNut(BoltWithNutSettings settings, Vector3 position, Vector3 euler
 
 #### Parameters
 
+<<<<<<< HEAD
 `settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+=======
+<<<<<<< HEAD
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+=======
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -309,7 +388,15 @@ public BoltWithNut(int tightness, BoltWithNutSettings settings, Vector3 position
 `tightness` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 The the tightness of the bolt.
 
+<<<<<<< HEAD
 `settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+=======
+<<<<<<< HEAD
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+=======
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 the settings for the bolt.
 
 `position` Vector3<br>
@@ -334,7 +421,15 @@ Initializes this bolt. assigns field values with an option of setting a overload
 
 #### Parameters
 
+<<<<<<< HEAD
 `settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+=======
+<<<<<<< HEAD
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings)<br>
+=======
+`settings` [BoltWithNutSettings](./tommojproductions.modapi.attachable.boltwithnutsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 The settings for the bolt.
 
 `position` Vector3<br>
@@ -390,7 +485,15 @@ public void updateModelPosition()
 
 ### **onScrew**
 
+<<<<<<< HEAD
 Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+=======
+<<<<<<< HEAD
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt#ontight).
+=======
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public event Action onScrew;
@@ -427,7 +530,16 @@ Represents the out tight event. occurs when this bolt was tight but was screw ou
 ```csharp
 public event Action outTight;
 ```
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

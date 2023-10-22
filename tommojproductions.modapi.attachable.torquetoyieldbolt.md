@@ -1,7 +1,16 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [`< Back`](./)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 # TorqueToYieldBolt
 
 Namespace: TommoJProductions.ModApi.Attachable
@@ -14,7 +23,15 @@ Represents a Torque to yield bolt. When this bolt becomes completely tight, it c
 public class TorqueToYieldBolt : Bolt
 ```
 
+<<<<<<< HEAD
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md) → [TorqueToYieldBolt](./tommojproductions.modapi.attachable.torquetoyieldbolt.md)
+=======
+<<<<<<< HEAD
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt) → [TorqueToYieldBolt](./tommojproductions.modapi.attachable.torquetoyieldbolt)
+=======
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Bolt](./tommojproductions.modapi.attachable.bolt.md) → [TorqueToYieldBolt](./tommojproductions.modapi.attachable.torquetoyieldbolt.md)
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ## Fields
 
@@ -38,11 +55,25 @@ public BoltSettings settings { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+[BoltSettings](./tommojproductions.modapi.attachable.boltsettings)<br>
+
+### **torqueToYieldBolt**
+
+Bolt specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings).
+=======
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md)<br>
 
 ### **torqueToYieldBolt**
 
 Bolt specific settings. derived from [BoltSettings](./tommojproductions.modapi.attachable.boltsettings.md).
+<<<<<<< HEAD
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
@@ -50,7 +81,15 @@ public TorqueToYieldBoltSettings torqueToYieldBolt { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)<br>
+=======
+<<<<<<< HEAD
+[TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings)<br>
+=======
+[TorqueToYieldBoltSettings](./tommojproductions.modapi.attachable.torquetoyieldboltsettings.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **wait**
 
@@ -207,7 +246,15 @@ public BoltCallback callback { get; }
 
 #### Property Value
 
+<<<<<<< HEAD
 [BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+=======
+<<<<<<< HEAD
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback)<br>
+=======
+[BoltCallback](./tommojproductions.modapi.attachable.boltcallback.md)<br>
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ### **routine**
 
@@ -233,7 +280,15 @@ public TorqueToYieldBolt()
 
 ### **onScrew**
 
+<<<<<<< HEAD
 Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+=======
+<<<<<<< HEAD
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt#ontight).
+=======
+Represents the post onscrew event. occurs when this bolt is screwed in or out. called after all other bolt events are called. [Bolt.onLoose](./tommojproductions.modapi.attachable.bolt.md#onloose), [Bolt.onTight](./tommojproductions.modapi.attachable.bolt.md#ontight).
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ```csharp
 public event Action onScrew;
@@ -270,7 +325,16 @@ Represents the out tight event. occurs when this bolt was tight but was screw ou
 ```csharp
 public event Action outTight;
 ```
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e
 
 ---
 
 [`< Back`](./)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> d81d60782fd2b57977b0ea21c09acbc0549279ba
+>>>>>>> 9ae46d3e26174e1ef950acd6603f89233a1e700e

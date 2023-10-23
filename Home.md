@@ -4,7 +4,8 @@
 - [Mod API Documentation](Index)
 - [Matrix Layer Collision UI](Matrix-Layer-Collision-UI)
 - [Creating a Part](Creating-a-Part)
-- [Adding a Bolt](Adding-a-Bolt) 
+- [Creating a Bolt](Creating-a-Bolt) 
+- [Creating a Package](Creating-a-Package) 
 
 ### Debugging with ModAPI
 

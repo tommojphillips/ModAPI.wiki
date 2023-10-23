@@ -1,4 +1,4 @@
-## Creating a Bolt
+## Bolts
 - Bolts can be added to a part or a trigger. 
 - Currently, there are 2 types of bolts.
     - [Bolt](Bolt) - A bolt that can be screwed in/out. Range 0-8

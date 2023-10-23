@@ -3,7 +3,8 @@
 - [Mod API Installation](../tree/master#installation)
 - [Mod API Documentation](Index)
 - [Matrix Layer Collision UI](Matrix-Layer-Collision-UI)
-- [Getting Started](Creating-a-Part)
+- [Creating a Part](Creating-a-Part)
+- [Adding a Bolt](Adding-a-Bolt) 
 
 ### Debugging with ModAPI
 

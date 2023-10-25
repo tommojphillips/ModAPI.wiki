@@ -1,4 +1,4 @@
-# Getting started with ModAPI v0.2.1
+# Creating a Part
 - Contents
     - [Creating and importing an asset bundle](#Creating-and-importing-an-asset-bundle)
     - [Creating a Part](#Creating-a-Part)

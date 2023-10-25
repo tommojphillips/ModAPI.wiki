@@ -1,4 +1,4 @@
-# Creating a Part
+# Part
 - Contents
     - [Creating and importing an asset bundle](#Creating-and-importing-an-asset-bundle)
     - [Creating a Part](#Creating-a-Part)

@@ -3,7 +3,7 @@
 - [ModAPI Installation](../tree/master#installation) - How to install ModAPI
 - [ModAPI Documentation](Index) - Documentation for ModAPI contains all classes, members, etc.
 - [Matrix Layer Collision UI](Matrix-Layer-Collision-UI) - View what layers collide with what with this handy UI.
-- [Developer Mode UI](Dev-Mode) - Edit the parts, triggers and bolts transform info in game.
+- [Developer Mode UI](Dev-Mode-UI) - Edit the parts, triggers and bolts transform info in game.
 - [Creating a Part](Creating-a-Part) - Create an installable Part.
 - [Creating a Bolt](Creating-a-Bolt) - A Bolt for a Part.
 - [Creating a Package](Creating-a-Package) - A Package that can hold Many GameObjects.

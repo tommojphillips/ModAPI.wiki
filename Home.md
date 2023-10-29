@@ -3,6 +3,7 @@
 - [Mod API Installation](../tree/master#installation)
 - [Mod API Documentation](Index)
 - [Matrix Layer Collision UI](Matrix-Layer-Collision-UI)
+- [Developer Mode UI](Dev-Mode)
 - [Creating a Part](Creating-a-Part)
 - [Creating a Bolt](Creating-a-Bolt) 
 - [Creating a Package](Creating-a-Package) 
